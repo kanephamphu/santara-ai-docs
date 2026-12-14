@@ -14,6 +14,16 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Quản lý khách: khai báo lưu trú, hợp đồng thuê và chiến dịch
+
+**Khách** giờ có thanh tab: **Lượt lưu trú hiện tại** cho biết ai sắp đến, đang ở, vừa đi và ai cần
+bạn xử lý; **Trùng lặp** gộp các hồ sơ của cùng một người; **Chiến dịch** gửi ưu đãi qua email cho
+khách cũ đã đồng ý; và **Khai báo lưu trú** thu thông tin giấy tờ qua liên kết nhận phòng trực tuyến,
+in phiếu khai báo khách nước ngoài, và phát hành hợp đồng thuê để khách ký trực tuyến. Hồ sơ khách có
+thêm nhãn, VIP, ghi chú nội bộ, dòng thời gian và mục đồng ý nhận ưu đãi. Xem [Khách](/vi/daily/guests/),
+[Khai báo lưu trú](/vi/daily/guest-registration/) và
+[Chiến dịch email cho khách](/vi/daily/guest-campaigns/).
+
 ### Gói mới, dùng thử 1 tháng và thanh toán theo năm
 
 Từ ngày 30/11, workspace mới chọn một trong ba gói tính cố định theo listing: **Connect** ($5),

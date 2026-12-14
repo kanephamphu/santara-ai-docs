@@ -91,12 +91,12 @@ menyentuh kalender setelahnya.
 ## Tamu
 
 **Tamu** adalah orang, bukan booking. Buka seorang tamu untuk melihat setiap kali ia menginap,
-pesannya, ulasannya, dan skor yang merangkum pengalaman menerimanya. Tamu berulang dikenali lintas
+pesan dan ulasannya, serta catatan tim tentang mereka. Tamu berulang dikenali lintas
 channel bila channel memberi cukup data untuk mencocokkan.
 
 Gunakan ini sebelum membalas keluhan dari seseorang yang sedang menginap untuk keempat kalinya —
-jawabannya biasanya berbeda. Lihat **[Tamu](/id/daily/guests/)** untuk skor, urutan perhatian, dan
-trennya.
+jawabannya biasanya berbeda. Lihat **[Tamu](/id/daily/guests/)** untuk profil, segmen, dan
+menggabungkan catatan duplikat.
 
 ## Definisi uang
 

@@ -60,9 +60,13 @@ than in general.
 | Cancel a booking | Same place — and cancel on the channel too if it came from one |
 | Find one stay fast when a guest phones | Press <kbd>⌘K</kbd> and paste the confirmation code — [Finding things](/help/finding-things/) |
 | Ask Santi about a booking | Hover over the stay on the calendar and press **Ask Santi** — [Reading it](/daily/calendar/#reading-it) |
-| See everything about a repeat guest | [What a guest record holds](/daily/guests/#what-a-guest-record-holds) |
+| See everything about a repeat guest | [A guest's profile](/daily/guests/#a-guests-profile) |
 | Find the Guests page | Messages → **View guests** at the foot of the panel beside a thread — [Guests](/daily/guests/) |
-| Know whether a guest needs careful handling | [The guest score](/daily/guests/#the-guest-score) |
+| See who is arriving, staying or needs me this week | [Current stays](/daily/guests/#current-stays) |
+| Merge two records of the same guest | [Duplicates](/daily/guests/#duplicates) |
+| Declare foreign guests to the police or immigration | [Guest registration](/daily/guest-registration/) |
+| Have a guest sign a rental agreement | [The rental agreement](/daily/guest-registration/#the-rental-agreement) |
+| Email an offer to past guests | [Guest campaigns](/daily/guest-campaigns/) |
 | Understand which revenue number I am looking at | [Money definitions](/daily/bookings/#money-definitions) |
 
 ## Guests, messages and reviews

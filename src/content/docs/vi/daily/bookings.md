@@ -86,11 +86,11 @@ Một lượt hủy trên kênh đến đây trong vòng một phút, chuyển l
 ## Khách
 
 **Khách** là một con người, không phải một lượt đặt. Mở một khách để xem mọi lần họ ở, tin nhắn, đánh
-giá, và điểm tóm tắt trải nghiệm đón họ. Khách quay lại được nhận diện xuyên kênh khi kênh cung cấp đủ
+giá, và ghi chú nội bộ của nhóm về họ. Khách quay lại được nhận diện xuyên kênh khi kênh cung cấp đủ
 dữ liệu để đối chiếu.
 
 Hãy dùng nó trước khi trả lời lời phàn nàn của một người đang ở lần thứ tư — câu trả lời thường khác.
-Xem **[Khách](/vi/daily/guests/)** để biết điểm số, thứ tự ưu tiên và các xu hướng.
+Xem **[Khách](/vi/daily/guests/)** để biết về hồ sơ, nhóm khách và gộp hồ sơ trùng.
 
 ## Định nghĩa về tiền
 

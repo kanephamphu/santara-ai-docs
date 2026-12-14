@@ -1,6 +1,6 @@
 ---
 title: Guests
-description: The person rather than the booking — their history with you, what they need, and whether now is a good moment to sell them something.
+description: Every person who has stayed with you, with every stay, message and review, plus who is here now, records to merge, and who you may email offers to.
 sidebar:
   order: 7
 ---
@@ -14,74 +14,161 @@ the inbox, which shows on a wide screen (1280 pixels and up).
 A **guest** is a person, not a reservation. The same person across three stays is one record with
 a history, matched across channels wherever the channel gives us enough to match on.
 
-![The Guests page: the AI guest signal panel with Needs a look and Open complaints, the totals beside it, and the guest directory open on In-house.](/screens/guests.en.png)
+![The Guests page: the tab bar with Guests, Current stays, Duplicates, Campaigns and Guest registration, the suggestions, the segment chips and the guest list.](/screens/guests.en.png)
 
-## Needs your attention
+A tab bar runs across the top of every guest page:
 
-The page opens on the **AI guest signal** panel. Its two tiles are filters, not decoration:
-**Needs a look** counts guests who are flagged or high-risk, and **Open complaints** counts
-complaints nobody has marked resolved. Tap either and the directory below shows exactly those
-guests. Beside them sit **Total guests**, the **Avg guest score** across the view, and **Safe
-upsells** — guests it is safe to offer something to.
+| Tab | What it is for |
+| --- | --- |
+| **Guests** | The list of everyone, and each guest's profile. |
+| **Current stays** | Who is arriving, who is here and who just left, and who needs you. |
+| **Duplicates** | Records that look like the same person, to merge. A number shows how many are waiting. |
+| **Campaigns** | Email offers to past guests. See [Guest campaigns](/daily/guest-campaigns/). |
+| **Guest registration** | Guests' ID details, the online check-in link and the rental agreement. See [Guest registration](/daily/guest-registration/). |
 
-## The directory
+**Campaigns** only shows for people who can see the whole workspace. A member limited to some
+properties does not get it.
 
-The **Guest directory** narrows two ways at once:
+## The guest list
 
-- **By risk** — **All guests**, **High**, **Medium** and **Low**, each with its count.
-- **By stay** — **In-house**, **Upcoming**, **Checked out** and **All**. It opens on the first of
-  In-house, Upcoming and Checked out that has anyone in it.
+The page says how many guests you have, *with every stay they've had with you*. Each row shows:
 
-Search by name, intent, language or channel, and **Sort** by **Most recent stay** (the default),
-guest score, risk level, revenue or name, ascending or descending.
+- the guest, with a **VIP** crown when you marked them, and **Staying now** or the date of their
+  next stay;
+- **Stays**, **Nights** and **Total spend**;
+- **Last stay** and the **Channels** they booked through;
+- their **Tags**;
+- **Offers by email**: **Yes** if they agreed to hear from you, **Unsubscribed** if they said stop.
 
-Each row carries the guest with their score, their intent and tone, the reservation, their signals
-— **No red flags** when there are none — and whether they are **Safe to upsell** or need you to
-**Resolve first**. Open a row for the whole record.
+**Search** finds a guest by name, email or phone. **Sort** puts them by **Last stay** (the
+default: who is here first, then who arrives next, then the most recent stay), **Total spend**,
+**Stays** or **Name**. The list shows 50 at a time, with **Previous** and **Next**.
 
-The **Attention queue** lists the guests with a flag, an open complaint, high risk or a priority
-message. A complaint there has **Mark resolved** and **Create ticket**; **Mark handled** takes a
-guest off the list.
+### Segments and tags
 
-## What a guest record holds
+The chips above the list narrow it. Each one shows its count:
 
-- **Every stay** they have had with you, on any channel.
-- **Their messages**, across those stays.
-- **Their reviews**, and yours of them.
-- **Tone, intent and urgency** read from what they have written.
-- **Special needs and occasions** they have mentioned — an anniversary, a late flight, a
-  wheelchair.
-- **A guest score**, described below.
+| Segment | Who is in it |
+| --- | --- |
+| **All guests** | Everyone. |
+| **Repeat guests** | Guests with two or more stays, counting ones still to come. |
+| **Top spenders** | The top tenth of your guests by total spend. |
+| **Booked direct** | Guests who booked on your own [booking site](/setup/booking-site/). |
+| **Not back in 12 months** | Guests whose last stay was over a year ago and who have nothing booked. |
+| **Staying now** | Guests in the house today. |
+| **Arriving soon** | Guests with a stay coming up. |
+| **VIP** | Guests you marked as VIP. |
+| **Can be emailed** | Guests who agreed to offers by email and have an email address. |
 
-## The guest score
+After the segments come your own tags, as **# Family**, **# Business** and so on: tap one to see
+only the guests with that tag.
 
-A single number summarising how a guest has been to host: how they communicate, whether stays
-went smoothly, whether anything is unresolved.
+**New campaign** at the top starts an email to the segment or tag you are looking at.
 
-Two things it is for:
+### Suggestions
 
-1. **Prioritising your attention.** An unresolved complaint or an access issue outranks a routine
-   question.
-2. **Deciding whether to sell.** A guest in the middle of a complaint is not a guest to offer a
-   late checkout to, and [upsells](/money/upsells/) are suppressed for exactly that reason. The
-   record says *"suppressed by guest issue"* when that is why nothing is being offered.
+Above the chips, the page points out what is worth doing:
 
-It is a read on the stay so far, not a character judgement, and it is never shown to the guest.
+- **N guests may have several records**: the same email, phone or name on different records.
+  **Review** opens [Duplicates](#duplicates).
+- **N guests haven't been back in 12 months**: **Draft offer** starts a campaign for them. Only
+  guests who can be emailed receive it.
+- **N guests arriving soon**: **Check registration** opens
+  [Guest registration](/daily/guest-registration/), to see whether their details are ready.
 
-## The trends
+## A guest's profile
 
-At the foot of the page, **Numbers** opens the charts. They cover the last 30, 60 or 90 days — 30
-unless you pick another — for the guests currently in view:
+Open a guest from the list. At the top: their name, their tags (**VIP**, **Repeat**, **Flagged**
+and **Genius** for Booking.com Genius guests), when they first stayed and on which channel, and
+the language they speak. **Message** opens your latest conversation with them; **Mark as VIP** adds the
+crown, **Remove VIP** takes it off.
 
-- **Guest performance** — revenue, loyalty and quality signals across the guests in view.
-- **Guests in-house** — volume by date, which is what the score should be read against.
-- **Guest score trend** — the average score by stay date, so you can see whether the quality of
-  your bookings is moving.
-- **Guest distribution** by booking channel and score band. If one channel brings consistently
-  harder guests, this is where it shows.
+**Tag** adds your own label. It suggests **Family**, **Business**, **Long stay** and **Do not
+host**, or you can type your own. Tags show on the list and become chips you can filter by.
+
+Below that:
+
+- **The numbers**: **Stays** (and how many are upcoming), **Nights**, **Total spend** (your net
+  payout across every stay, with the amount per night), **Booked direct** and **Reviews given**.
+- **Stays by month**: a strip of the last 24 months, showing the months they stayed and the
+  months they booked.
+- **What Santi noticed**: a short summary written by AI from this guest's messages and stays.
+- **Timeline**: every stay, conversation, review, upsell and ticket in order. Filter it by
+  **Stays**, **Messages**, **Reviews**, **Upsells** or **Issues**.
+- **Team notes**: preferences, allergies, who to call. Only your team sees them, and Santi reads
+  them before replying to the guest. **Save note** keeps them.
+- **Stays**, **Contact** and **Booked through**. A role that cannot see contact details sees
+  *Your role can't see contact details.*
+- **Documents & registration**: the ID details from their
+  [registrations](/daily/guest-registration/), kept and filled in again next time they stay.
+
+### Offers by email
+
+Only email offers to guests who said yes. The **Offers by email** box on the profile records that:
+
+1. When the guest agrees, choose **Guest said yes**.
+2. Pick **How did they agree?**: **Told you**, **Booking site**, **Signed form** or **Other**.
+3. The box then reads *Opted in* with the date and how.
+
+**Stop offers** takes them off again. A guest needs an email address first; without one the box
+says *Add an email first.*
+
+Guests also opt in on their own: when they book or send a request on your
+[booking site](/setup/booking-site/), they can tick *Email me special offers from this property*,
+and the profile shows it. Every offer email carries an
+unsubscribe link; a guest who uses it shows as *Unsubscribed* with the date, and gets no more
+campaigns.
+
+:::note
+Airbnb and Booking.com do not share guests' real email addresses for marketing, so guests from
+those channels can only be emailed offers if they give you their address and agree.
+:::
+
+## Current stays
+
+**Current stays** is the short list of people who matter this week: **Arriving** in the next three
+days, **Staying now**, and **Just left** in the last three days. A line at the top counts each.
+
+**Needs you** comes first. A guest lands there for:
+
+- **Open complaint**,
+- **Reported something broken**,
+- **Can't get in**,
+- **Waiting for your reply**.
+
+Each has **Reply**, which opens the conversation. When nothing is waiting it reads *Nothing needs
+you right now.*
+
+Every other row shows the guest, the room and dates, and anything worth knowing: **More guests
+than booked**, **Special occasion**, **Leaving early**, and where their registration stands
+(**Registration link not sent**, **Waiting for guest's details**, **Registration ready to
+declare** or **Registration declared**). **Message** opens the chat; **Registration** opens their
+[registration](/daily/guest-registration/).
+
+## Duplicates
+
+The same person often arrives twice: once from Airbnb, once from a direct booking, with a slightly
+different name. **Duplicates** lists the records that look like one guest.
+
+Each group is marked **Strong match** or **Check first**, with the reason: **Same email**, **Same
+phone**, **Same name** or **Linked through another record**. A side-by-side table compares the
+name, email, phone, country, stays, channels and date added, with **Keep** for the record that
+stays and **Merge in** for the others.
+
+- **Merge into** *name* joins them. The guest then shows once on the list, on their profile and in
+  campaigns, with all their stays, messages and reviews together. A group of several records has
+  **Merge all**.
+- **Not the same person** keeps them as two guests and stops suggesting them.
+- **Undo** reverses a merge straight away. Later, open the guest's profile: **Merged records**
+  lists the joined records, each with **Split out**.
+
+When only the name matches, the page says so. Check their stays before you merge: two people can
+share a name.
+
+Merging needs a role that can edit stays. Others can look but not merge.
 
 ## Using it before you reply
 
 The most useful habit: open the guest before answering a complaint from someone on their fourth
-stay. The answer is usually different from the one you would give a first-timer, and the record
+stay. The answer is usually different from the one you would give a first-timer, and the profile
 tells you which you are dealing with in about two seconds.

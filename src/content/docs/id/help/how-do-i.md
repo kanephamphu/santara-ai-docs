@@ -60,9 +60,13 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Membatalkan sebuah booking | Tempat yang sama — batalkan juga di channel kalau asalnya dari sana |
 | Menemukan satu reservasi cepat saat tamu menelepon | Tekan <kbd>⌘K</kbd> lalu tempel kode konfirmasi — [Menemukan sesuatu](/id/help/finding-things/) |
 | Bertanya ke Santi tentang sebuah booking | Arahkan kursor ke masa menginap di kalender lalu tekan **Tanya Santi** — [Cara membacanya](/id/daily/calendar/#cara-membacanya) |
-| Melihat riwayat tamu yang kembali | [Isi sebuah catatan tamu](/id/daily/guests/#isi-sebuah-catatan-tamu) |
+| Melihat riwayat tamu yang kembali | [Profil tamu](/id/daily/guests/#profil-tamu) |
 | Menemukan halaman Tamu | Pesan → **Lihat tamu** di bagian bawah panel di samping utas — [Tamu](/id/daily/guests/) |
-| Tahu apakah tamu perlu penanganan hati-hati | [Skor tamu](/id/daily/guests/#skor-tamu) |
+| Melihat siapa yang tiba, menginap, atau perlu saya tangani minggu ini | [Masa menginap saat ini](/id/daily/guests/#masa-menginap-saat-ini) |
+| Menggabungkan dua catatan tamu yang sama | [Duplikat](/id/daily/guests/#duplikat) |
+| Melaporkan tamu asing ke polisi atau imigrasi | [Registrasi tamu](/id/daily/guest-registration/) |
+| Meminta tamu menandatangani perjanjian sewa | [Perjanjian sewa](/id/daily/guest-registration/#perjanjian-sewa) |
+| Mengirim penawaran via email ke tamu lama | [Kampanye tamu](/id/daily/guest-campaigns/) |
 | Memahami angka pendapatan mana yang saya lihat | [Definisi uang](/id/daily/bookings/#definisi-uang) |
 
 ## Pesan dan ulasan

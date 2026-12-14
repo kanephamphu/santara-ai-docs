@@ -13,6 +13,16 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Guest CRM: registration, rental agreements and campaigns
+
+**Guests** now has a tab bar: **Current stays** shows who is arriving, staying or just left and who
+needs you; **Duplicates** merges records of the same person; **Campaigns** emails offers to past
+guests who agreed to hear from you; and **Guest registration** collects ID details through an online
+check-in link, prints the forms to declare foreign guests, and issues a rental agreement the guest
+signs online. A guest's profile gained tags, VIP, team notes, a timeline and offers consent. See
+[Guests](/daily/guests/), [Guest registration](/daily/guest-registration/) and
+[Guest campaigns](/daily/guest-campaigns/).
+
 ### New plans, a 1-month trial and annual billing
 
 Since 30 November, new workspaces choose between three flat plans per listing: **Connect** ($5),

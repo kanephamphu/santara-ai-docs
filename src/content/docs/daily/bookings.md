@@ -89,11 +89,11 @@ calendar afterwards.
 ## Guests
 
 A **guest** is a person, not a booking. Open a guest to see every stay they have had with you,
-their messages, their reviews, and a score summarising how they have been to host. Repeat guests
+their messages and reviews, and your team's notes about them. Repeat guests
 are recognised across channels where the channel gives us enough to match on.
 
 Use it before replying to a complaint from someone on their fourth stay — the answer is usually
-different. See **[Guests](/daily/guests/)** for the score, the attention ordering and the trends.
+different. See **[Guests](/daily/guests/)** for the profile, segments and merging duplicate records.
 
 ## Money definitions
 

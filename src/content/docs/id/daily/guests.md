@@ -1,6 +1,6 @@
 ---
 title: Tamu
-description: Orangnya, bukan booking-nya — riwayat mereka dengan Anda, apa yang mereka butuhkan, dan apakah sekarang saat yang tepat untuk menawarkan sesuatu.
+description: Setiap orang yang pernah menginap di tempat Anda, dengan semua masa inap, pesan dan ulasannya; siapa yang sedang menginap, catatan mana yang perlu digabung, dan siapa yang setuju menerima penawaran via email.
 sidebar:
   order: 7
 ---
@@ -14,73 +14,166 @@ masuk, yang tampil di layar lebar (1280 piksel ke atas).
 **Tamu** adalah orang, bukan reservasi. Orang yang sama pada tiga kali menginap adalah satu catatan
 dengan riwayat, dicocokkan lintas channel bila channel memberi cukup data untuk mencocokkan.
 
-![Halaman Tamu: panel Sinyal tamu AI dengan Perlu dicek dan Keluhan terbuka, angka totalnya di samping, dan direktori tamu yang terbuka di Sedang menginap.](/screens/guests.id.png)
+![Halaman Tamu: bilah tab dengan Tamu, Masa menginap saat ini, Duplikat, Kampanye dan Registrasi tamu, saran-saran, segmen tamu dan daftar tamu.](/screens/guests.id.png)
 
-## Perlu perhatian Anda
+Bilah tab membentang di atas setiap halaman tamu:
 
-Halaman dibuka dengan panel **Sinyal tamu AI**. Dua kotaknya adalah filter, bukan hiasan:
-**Perlu dicek** menghitung tamu yang ditandai atau berisiko tinggi, dan **Keluhan terbuka** menghitung
-keluhan yang belum ditandai selesai. Ketuk salah satunya dan direktori di bawah hanya menampilkan tamu
-tersebut. Di sebelahnya ada **Total tamu**, **Skor tamu rata-rata** di tampilan ini, dan **Upsell
-aman** — tamu yang aman ditawari sesuatu.
+| Tab | Gunanya |
+| --- | --- |
+| **Tamu** | Daftar semua tamu, dan profil masing-masing. |
+| **Masa menginap saat ini** | Siapa yang akan tiba, sedang menginap dan baru pergi, dan siapa yang perlu Anda tangani. |
+| **Duplikat** | Catatan yang tampaknya orang yang sama, untuk digabungkan. Angka menunjukkan berapa yang menunggu. |
+| **Kampanye** | Penawaran via email untuk tamu lama. Lihat [Kampanye tamu](/id/daily/guest-campaigns/). |
+| **Registrasi tamu** | Data identitas tamu, tautan check-in online dan perjanjian sewa. Lihat [Registrasi tamu](/id/daily/guest-registration/). |
 
-## Direktori
+**Kampanye** hanya tampil untuk orang yang bisa melihat seluruh ruang kerja. Anggota yang dibatasi
+pada beberapa properti tidak mendapatkannya.
 
-**Direktori tamu** bisa dipersempit dengan dua cara sekaligus:
+## Daftar tamu
 
-- **Menurut risiko** — **Semua tamu**, **Tinggi**, **Sedang**, dan **Rendah**, masing-masing dengan
-  jumlahnya.
-- **Menurut masa menginap** — **Sedang menginap**, **Akan datang**, **Sudah check-out**, dan **Semua**.
-  Halaman terbuka di yang pertama dari Sedang menginap, Akan datang, dan Sudah check-out yang ada
-  tamunya.
+Halaman menyebutkan berapa tamu Anda, *dengan semua riwayat menginapnya bersama Anda*. Setiap baris
+menampilkan:
 
-Cari berdasarkan nama, niat, bahasa, atau saluran, lalu **Urutkan** menurut **Menginap terbaru**
-(bawaan), skor tamu, level risiko, pendapatan, atau nama, naik atau turun.
+- tamu, dengan mahkota **VIP** bila Anda menandainya, dan **Sedang menginap** atau tanggal masa inap
+  berikutnya;
+- **Menginap**, **Malam** dan **Total belanja**;
+- **Menginap terakhir** dan **Saluran** tempat mereka memesan;
+- **Label** mereka;
+- **Penawaran via email**: **Ya** bila mereka setuju mendengar kabar dari Anda, **Berhenti
+  berlangganan** bila mereka minta berhenti.
 
-Tiap baris memuat tamu dengan skornya, niat dan nadanya, reservasinya, sinyalnya — **Tidak ada tanda
-bahaya** bila tidak ada — dan apakah tamu itu **Aman untuk upsell** atau perlu **Selesaikan dulu**.
-Buka satu baris untuk melihat catatan lengkapnya.
+Kolom pencarian menemukan tamu lewat nama, email atau nomor telepon. **Urutkan** menurut **Menginap
+terakhir** (bawaan: yang sedang menginap dulu, lalu yang tiba berikutnya, lalu masa inap terbaru),
+**Total belanja**, **Menginap** atau **Nama**. Daftar menampilkan 50 tamu sekaligus, dengan
+**Sebelumnya** dan **Berikutnya**.
 
-**Antrean perhatian** menampilkan tamu yang ditandai, punya keluhan terbuka, berisiko tinggi, atau
-punya pesan prioritas. Keluhan di sana punya **Tandai selesai** dan **Buat tiket**; **Tandai
-ditangani** mengeluarkan tamu dari daftar.
+### Segmen dan label
 
-## Isi sebuah catatan tamu
+Tombol di atas daftar mempersempit isinya. Masing-masing menampilkan jumlahnya:
 
-- **Setiap kali menginap** bersama Anda, di channel mana pun.
-- **Pesan-pesan mereka**, lintas masa menginap tersebut.
-- **Ulasan mereka**, dan ulasan Anda tentang mereka.
-- **Nada, maksud, dan urgensi** yang dibaca dari tulisan mereka.
-- **Kebutuhan dan momen khusus** yang mereka sebutkan — hari jadi, penerbangan malam, kursi roda.
-- **Skor tamu**, dijelaskan di bawah.
+| Segmen | Siapa isinya |
+| --- | --- |
+| **Semua tamu** | Semua orang. |
+| **Tamu kembali** | Tamu dengan dua masa inap atau lebih, termasuk yang akan datang. |
+| **Belanja terbanyak** | Sepuluh persen tamu dengan total belanja tertinggi. |
+| **Pesan langsung** | Tamu yang memesan di [situs pemesanan](/id/setup/booking-site/) Anda. |
+| **Tidak kembali 12 bulan** | Tamu yang menginap terakhir lebih dari setahun lalu dan belum memesan lagi. |
+| **Sedang menginap** | Tamu yang menginap hari ini. |
+| **Segera datang** | Tamu dengan masa inap yang akan datang. |
+| **VIP** | Tamu yang Anda tandai VIP. |
+| **Bisa dikirimi email** | Tamu yang setuju menerima penawaran via email dan punya alamat email. |
 
-## Skor tamu
+Setelah segmen ada label Anda sendiri, seperti **# Keluarga**, **# Bisnis** dan seterusnya: ketuk
+salah satu untuk melihat tamu dengan label itu saja.
 
-Satu angka yang merangkum bagaimana seorang tamu sebagai tamu: cara mereka berkomunikasi, apakah
-masa menginapnya berjalan lancar, apakah ada yang belum terselesaikan.
+**Kampanye baru** di bagian atas memulai email untuk segmen atau label yang sedang Anda lihat.
 
-Dua kegunaannya:
+### Saran
 
-1. **Memprioritaskan perhatian Anda.** Keluhan yang belum selesai atau masalah akses lebih penting
-   daripada pertanyaan rutin.
-2. **Memutuskan apakah pantas menawarkan.** Tamu yang sedang mengeluh bukan tamu yang tepat untuk
-   ditawari late check-out, dan [upsell](/id/money/upsells/) memang ditekan karena alasan itu.
-   Catatannya berbunyi *"ditekan oleh masalah tamu"* saat itulah sebabnya tidak ada tawaran.
+Di atas segmen, halaman menunjukkan apa yang layak dikerjakan:
 
-Ini pembacaan atas masa menginap sejauh ini, bukan penilaian karakter, dan tidak pernah
-ditampilkan kepada tamu.
+- **N tamu mungkin punya beberapa catatan**: email, telepon atau nama yang sama di catatan berbeda.
+  **Tinjau** membuka [Duplikat](#duplikat).
+- **N tamu belum kembali dalam 12 bulan**: **Buat penawaran** memulai kampanye untuk mereka. Hanya
+  tamu yang bisa dikirimi email yang menerimanya.
+- **N tamu segera tiba**: **Periksa registrasi** membuka
+  [Registrasi tamu](/id/daily/guest-registration/), untuk melihat apakah data mereka sudah siap.
 
-## Trennya
+## Profil tamu
 
-Di bagian bawah halaman, **Angka** membuka grafiknya. Semuanya mencakup 30, 60, atau 90 hari terakhir
-— 30 kecuali Anda memilih yang lain — untuk tamu yang sedang ditampilkan:
+Buka tamu dari daftar. Di bagian atas: nama, label (**VIP**, **Tamu kembali**, **Perlu perhatian**,
+dan **Genius** untuk tamu Genius Booking.com), kapan pertama kali menginap dan lewat channel apa, dan
+bahasa yang mereka gunakan. **Kirim pesan** membuka percakapan terakhir Anda dengan mereka; **Tandai
+VIP** menambahkan mahkota, **Hapus VIP** melepasnya.
 
-- **Performa tamu** — pendapatan, loyalitas, dan sinyal kualitas di antara tamu yang ditampilkan.
-- **Tamu menginap** — volume per tanggal, yang menjadi pembanding skor tersebut.
-- **Tren skor tamu** — rata-rata skor per tanggal menginap, untuk melihat apakah kualitas booking
-  Anda bergerak.
-- **Distribusi tamu** berdasarkan channel booking dan pita skor. Jika satu channel konsisten membawa
-  tamu yang lebih sulit, di sinilah terlihat.
+**Label** menambahkan label Anda sendiri. Ada saran **Keluarga**, **Bisnis**, **Menginap lama** dan
+**Jangan terima**, atau ketik sendiri. Label tampil di daftar dan menjadi tombol penyaring.
+
+Di bawahnya:
+
+- **Angka-angka**: **Menginap** (dan berapa yang akan datang), **Malam**, **Total belanja**
+  (pembayaran bersih Anda dari semua masa inap, dengan jumlah per malam), **Pesan langsung** dan
+  **Ulasan diberikan**.
+- **Menginap per bulan**: deretan 24 bulan terakhir, menunjukkan bulan mereka menginap dan bulan
+  mereka memesan.
+- **Yang Santi perhatikan**: ringkasan singkat yang ditulis AI dari pesan dan masa inap tamu ini.
+- **Linimasa**: setiap masa inap, percakapan, ulasan, upsell dan tiket secara berurutan. Saring
+  menurut **Menginap**, **Pesan**, **Ulasan**, **Upsell** atau **Masalah**.
+- **Catatan tim**: preferensi, alergi, siapa yang harus dihubungi. Hanya tim Anda yang melihatnya,
+  dan Santi membacanya sebelum membalas tamu. **Simpan catatan** menyimpannya.
+- **Menginap**, **Kontak** dan **Dipesan lewat**. Peran yang tidak bisa melihat kontak melihat
+  *Peran Anda tidak dapat melihat detail kontak.*
+- **Dokumen & registrasi**: data identitas dari [registrasi](/id/daily/guest-registration/) mereka,
+  disimpan dan diisikan lagi saat mereka menginap berikutnya.
+
+### Penawaran via email
+
+Kirim penawaran via email hanya kepada tamu yang setuju. Kotak **Penawaran via email** di profil
+mencatatnya:
+
+1. Saat tamu setuju, pilih **Tamu setuju**.
+2. Pilih **Bagaimana mereka menyetujuinya?**: **Bilang langsung ke Anda**, **Situs pemesanan**,
+   **Formulir bertanda tangan** atau **Lainnya**.
+3. Kotak lalu menampilkan *Setuju pada* dengan tanggal dan caranya.
+
+**Hentikan penawaran** mengeluarkan mereka lagi. Tamu perlu alamat email dulu; tanpa itu kotak
+menampilkan *Tambahkan email terlebih dahulu.*
+
+Tamu juga bisa setuju sendiri: saat memesan atau mengirim permintaan di
+[situs pemesanan](/id/setup/booking-site/) Anda, mereka bisa mencentang *Kirimi saya penawaran
+khusus dari properti ini lewat email*, dan profil mencatatnya. Setiap email penawaran memuat tautan
+berhenti berlangganan; tamu yang memakainya tampil sebagai *Berhenti berlangganan* dengan tanggalnya,
+dan tidak menerima kampanye lagi.
+
+:::note
+Airbnb dan Booking.com tidak membagikan alamat email asli tamu untuk pemasaran, jadi tamu dari
+channel itu hanya bisa dikirimi penawaran bila mereka memberikan alamatnya kepada Anda dan setuju.
+:::
+
+## Masa menginap saat ini
+
+**Masa menginap saat ini** adalah daftar pendek orang yang penting minggu ini: **Akan tiba** dalam
+tiga hari ke depan, **Sedang menginap**, dan **Baru pergi** dalam tiga hari terakhir. Satu baris di
+atas menghitung masing-masing.
+
+**Perlu Anda** tampil paling atas. Tamu masuk ke sana karena:
+
+- **Keluhan terbuka**,
+- **Melaporkan ada yang rusak**,
+- **Tidak bisa masuk**,
+- **Menunggu balasan Anda**.
+
+Masing-masing punya **Balas**, yang membuka percakapan. Bila tidak ada yang menunggu, tertulis
+*Tidak ada yang perlu Anda tangani saat ini.*
+
+Baris lainnya menampilkan tamu, kamar dan tanggal, serta hal yang perlu diketahui: **Tamu lebih
+banyak dari pesanan**, **Acara spesial**, **Pulang lebih awal**, dan status registrasi mereka
+(**Tautan registrasi belum dikirim**, **Menunggu data tamu**, **Registrasi siap dilaporkan** atau
+**Registrasi sudah dilaporkan**). **Pesan** membuka obrolan; **Registrasi** membuka
+[registrasi](/id/daily/guest-registration/) mereka.
+
+## Duplikat
+
+Orang yang sama sering datang dua kali: sekali dari Airbnb, sekali dari pemesanan langsung, dengan
+nama yang sedikit berbeda. **Duplikat** mencantumkan catatan yang tampaknya satu tamu.
+
+Setiap kelompok ditandai **Cocok kuat** atau **Periksa dulu**, dengan alasannya: **Email sama**,
+**Telepon sama**, **Nama sama** atau **Terhubung lewat catatan lain**. Tabel berdampingan
+membandingkan nama, email, telepon, negara, masa inap, channel dan tanggal ditambahkan, dengan
+**Simpan** untuk catatan yang dipertahankan dan **Gabungkan** untuk lainnya.
+
+- **Gabungkan ke** *nama* menyatukannya. Tamu lalu tampil sekali di daftar, di profil dan di
+  kampanye, dengan semua masa inap, pesan dan ulasannya bersama. Kelompok beberapa catatan punya
+  **Gabungkan semua**.
+- **Bukan orang yang sama** mempertahankan mereka sebagai dua tamu dan berhenti menyarankannya.
+- **Batalkan** langsung membatalkan penggabungan. Belakangan, buka profil tamu: **Data yang
+  digabungkan** mencantumkan catatan yang disatukan, masing-masing dengan **Pisahkan**.
+
+Bila hanya namanya yang cocok, halaman menyebutkannya. Periksa masa inap mereka sebelum
+menggabungkan: dua orang bisa bernama sama.
+
+Menggabungkan butuh peran yang bisa mengubah masa inap. Yang lain bisa melihat tetapi tidak bisa
+menggabungkan.
 
 ## Memakainya sebelum membalas
 

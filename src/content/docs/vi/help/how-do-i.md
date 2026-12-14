@@ -60,9 +60,13 @@ không phải câu trả lời chung chung.
 | Hủy một lượt đặt | Cũng ở đó — và hủy cả trên kênh nếu nó đến từ kênh |
 | Tìm nhanh một lượt lưu trú khi khách gọi | Bấm <kbd>⌘K</kbd> rồi dán mã xác nhận — [Tìm mọi thứ](/vi/help/finding-things/) |
 | Hỏi Santi về một lượt đặt | Rê chuột lên lượt lưu trú trên lịch rồi bấm **Hỏi Santi** — [Cách đọc](/vi/daily/calendar/#cách-đọc) |
-| Xem lịch sử của khách quay lại | [Một hồ sơ khách chứa gì](/vi/daily/guests/#một-hồ-sơ-khách-chứa-gì) |
+| Xem lịch sử của khách quay lại | [Hồ sơ một khách](/vi/daily/guests/#hồ-sơ-một-khách) |
 | Tìm trang Khách | Tin nhắn → **Xem khách** ở cuối bảng bên cạnh luồng — [Khách](/vi/daily/guests/) |
-| Biết khách nào cần xử lý cẩn thận | [Điểm khách](/vi/daily/guests/#điểm-khách) |
+| Xem ai sắp đến, đang ở hoặc cần mình xử lý trong tuần | [Lượt lưu trú hiện tại](/vi/daily/guests/#lượt-lưu-trú-hiện-tại) |
+| Gộp hai hồ sơ của cùng một khách | [Trùng lặp](/vi/daily/guests/#trùng-lặp) |
+| Khai báo khách nước ngoài với công an hoặc xuất nhập cảnh | [Khai báo lưu trú](/vi/daily/guest-registration/) |
+| Cho khách ký hợp đồng thuê | [Hợp đồng thuê](/vi/daily/guest-registration/#hợp-đồng-thuê) |
+| Gửi ưu đãi qua email cho khách cũ | [Chiến dịch email cho khách](/vi/daily/guest-campaigns/) |
 | Hiểu con số doanh thu tôi đang nhìn là gì | [Định nghĩa về tiền](/vi/daily/bookings/#định-nghĩa-về-tiền) |
 
 ## Tin nhắn và đánh giá

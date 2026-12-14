@@ -14,6 +14,16 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### CRM tamu: registrasi, perjanjian sewa, dan kampanye
+
+**Tamu** kini punya bilah tab: **Masa menginap saat ini** menunjukkan siapa yang tiba, menginap atau
+baru pergi dan siapa yang perlu Anda tangani; **Duplikat** menggabungkan catatan orang yang sama;
+**Kampanye** mengirim penawaran via email ke tamu lama yang setuju; dan **Registrasi tamu**
+mengumpulkan data identitas lewat tautan check-in online, mencetak formulir untuk melaporkan tamu
+asing, dan menerbitkan perjanjian sewa yang ditandatangani tamu secara online. Profil tamu kini punya
+label, VIP, catatan tim, linimasa dan persetujuan penawaran. Lihat [Tamu](/id/daily/guests/),
+[Registrasi tamu](/id/daily/guest-registration/) dan [Kampanye tamu](/id/daily/guest-campaigns/).
+
 ### Paket baru, uji coba 1 bulan, dan tagihan tahunan
 
 Sejak 30 November, workspace baru memilih salah satu dari tiga paket tetap per listing: **Connect**
