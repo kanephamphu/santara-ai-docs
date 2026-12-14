@@ -11,6 +11,69 @@ bug fixes are left out unless they change what you see.
 This page starts in July 2026, when this manual was first published. Every page also carries its
 own **Last updated** date at the foot, which is the finer-grained answer to "has this changed?".
 
+## December 2026
+
+### Google sign-in, virtual walkthroughs, partners and Airbnb promotions
+
+- **[Sign in with Google](/setup/account/#signing-in-with-google)** — no password or code needed.
+- **[Virtual walkthrough](/setup/booking-site/#virtual-walkthrough)**: turn a listing's photos into a
+  tour guests step through on your booking site.
+- **[Santara AI partners](/channels/partners/)**: let partner marketplaces book your properties, and
+  answer requests from partners such as RUDI in Messages.
+- **[Airbnb promotions](/money/pricing/#airbnb-promotions)**: turn Airbnb's own promotions on or off
+  and keep them off on chosen dates, from the Pricing screen.
+
+### Booking site discounts, guest screening, LINE and more settings
+
+- **Booking site**: automatic discounts and [promo codes](/setup/booking-site/#discounts-and-promo-codes),
+  [guest screening](/setup/booking-site-requests/#guest-screening) that sends chosen instant-book stays
+  to you for approval, one-click [legal pages](/setup/booking-site/#legal-pages), and your own
+  [navigation](/setup/booking-site/#navigation) menu.
+- **[LINE Official Account](/channels/line/)**: guest chats on LINE arrive in Messages.
+- **[The whole place](/setup/properties/#the-whole-place)**: sell a building room by room and as a
+  whole, without selling it twice.
+- **Workspace settings**: [timed messages](/setup/workspace/#timed-messages) that Santi prepares at key
+  moments of a stay, and a switch for [tickets from guest messages](/setup/workspace/#tickets-from-guest-messages).
+- **[Sign in with a code](/setup/account/#signing-in-with-a-code)** sent to your email, instead of your
+  password.
+
+### Airbnb requests in the inbox, moving stays, and guest extras
+
+- **Airbnb requests** now arrive as a card on the thread: pre-approve or send a special offer on an
+  inquiry, accept or decline a request to book, with your own price and any clash with your calendar
+  shown first. See [Airbnb requests](/daily/messages/#airbnb-requests).
+- **Drag a direct booking** on the calendar to new dates, or drag an end to change its length. See
+  [Moving a stay](/daily/calendar/#moving-a-stay).
+- **Numbers** below the Reservations list sums up the stays in view, by channel and status, with a
+  revenue trend. See [Numbers](/daily/bookings/#numbers).
+- **Guest extras**: sell airport pickups, breakfast and other add-ons that guests order from the
+  guidebook. See [Guest extras](/money/upsells/#guest-extras).
+
+### Guided setup, Santi beside every step, and the Academy
+
+A new workspace now opens on a guided setup: it asks which booking sites you use and takes you
+through rooms, nights already taken, connecting and checking your bookings in the order that avoids
+double bookings. Santi sits beside every setup screen, checks your setup as you go and can do any
+step for you. You can upload bookings from a spreadsheet, and the **Academy** has short video
+lessons with a quiz. See [Guided setup](/start/guided-setup/).
+
+### Guest CRM: registration, rental agreements and campaigns
+
+**Guests** now has a tab bar: **Current stays** shows who is arriving, staying or just left and who
+needs you; **Duplicates** merges records of the same person; **Campaigns** emails offers to past
+guests who agreed to hear from you; and **Guest registration** collects ID details through an online
+check-in link, prints the forms to declare foreign guests, and issues a rental agreement the guest
+signs online. A guest's profile gained tags, VIP, team notes, a timeline and offers consent. See
+[Guests](/daily/guests/), [Guest registration](/daily/guest-registration/) and
+[Guest campaigns](/daily/guest-campaigns/).
+
+### New plans, a 1-month trial and annual billing
+
+Since 30 November, new workspaces choose between three flat plans per listing: **Connect** ($5),
+**Connect + Messaging** ($10) and **Full Package** ($19). The free trial is now **1 month** with no
+listing limit, and **Switch to annual billing** gives 12 months for the price of 10. Workspaces on
+Host, Operator or a country's own price keep it. See [Plans and billing](/setup/billing/).
+
 ## October and November 2026
 
 ### Issues, default cleaners and proof on Tasks
@@ -183,7 +246,7 @@ codes are accepted at checkout. See [Plans and billing](/setup/billing/).
 **Operator** adds insights, the tomorrow preview, the unified inbox, guest profiles, pricing
 insights and upsells, and its price falls per door as you grow. You choose the tier; only the band
 inside Operator follows your listing count. See
-[Choosing between Host and Operator](/setup/billing/#choosing-between-host-and-operator).
+[Plans we no longer sell](/setup/billing/#plans-we-no-longer-sell).
 
 ### Ask Santara AI
 

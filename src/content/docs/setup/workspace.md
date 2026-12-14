@@ -86,6 +86,30 @@ entered by hand.
 Changed dates do not send an email; they appear in the [bell](#notifications). Only the workspace
 owner or an admin can turn the alerts off.
 
+### Tickets from guest messages
+
+The **Tickets** card has one switch, **Create tickets from guest messages**. On, Santi reads each new
+guest message, opens a [ticket](/daily/tickets/) when something needs fixing, adds follow-ups to the
+same ticket, and suggests marking it done when the guest says it is solved. Nothing is closed without
+your team. Off, tickets are only suggested from simple keywords on the Tickets page.
+
+### Timed messages
+
+When you open a guest's thread at a key moment of the stay, Santi prepares a message for you to
+review. **Nothing is ever sent by itself.** **Prepare timed messages** is the master switch; under
+it, each moment has its own:
+
+- **Booking confirmation**
+- **3 days before arrival**
+- **Arrival day**
+- **Day 2 check-in**
+- **Checkout morning**
+- **Review request**
+
+Off, no messages are prepared, and you write replies yourself as usual.
+
+Only an owner or an admin can change these two cards.
+
 There is also the workspace's **name and avatar** — the logo shown in the sidebar and the workspace
 switcher, which is what stops two workspaces looking identical at a glance.
 

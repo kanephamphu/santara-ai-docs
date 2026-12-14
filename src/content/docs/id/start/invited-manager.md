@@ -2,7 +2,7 @@
 title: Diundang sebagai co-host atau manajer
 description: Anda menjalankan properti orang lain sehari-hari. Apa yang bisa Anda lakukan, apa yang tetap di tangan pemilik, dan jalan tercepat agar berguna sejak hari pertama.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 Anda ditambahkan ke sebuah workspace sebagai **co-host**. Dalam praktiknya itu berarti Anda

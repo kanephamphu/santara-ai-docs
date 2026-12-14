@@ -65,6 +65,22 @@ channels — *Synced to channels*, or that sync is pending or failed.
 - **Amenities** and the room's own description.
 - **Channel mappings**.
 
+### The whole place
+
+A property with several rooms can also sell **the whole place**: one room marked **Whole place** in
+its settings, which guests book to get the entire property. A booking on it closes every other room
+for those nights, and a booking on any other room closes it — so the place is never sold twice. The
+calendar marks those nights *Booked on* … *— the whole place can't be let these nights*.
+
+A property has only one whole place. Airbnb decides some of it for you: a listing Airbnb calls an
+entire home has to be the whole place, and one it calls a private or shared room cannot be. When you
+import an entire-home listing into an existing building, Santara AI sets it as the whole place and
+says so.
+
+Booking.com cannot be mapped to a whole place yet. When the Booking.com setup spots one, it asks you
+to skip it: mapping it to one room, or creating a room for it, would let the whole place and its rooms
+sell on the same night. For help selling it there, contact support.
+
 ## Stay information: wifi, door codes, access
 
 These exist at **both** levels. Set them on the property and every room inherits; set them on a

@@ -179,6 +179,57 @@ The quality of a reply depends on what the property knows. A property with no wi
 check-in time and no address produces vague replies. Fill those in under
 [Properties](/setup/properties/) and the replies get specific.
 
+## Airbnb requests
+
+When an Airbnb guest asks about dates or asks to book, a yellow card sits above the conversation, and
+the thread's row carries a chip with the kind of request and the time left — *Request to book · 19h*.
+Threads with an open request are lifted to the top of the list, the one closest to its deadline
+first.
+
+| Request | What it means | Your answers |
+| --- | --- | --- |
+| **Inquiry** | The guest asked about these dates but has not booked | **Pre-approve** or **Special offer** |
+| **Request to book** | The guest asked to book; Airbnb gives you 24 hours to answer | **Accept** or **Decline** |
+| **Change request** | The guest wants to change a booking they already have | **Accept** or **Decline** |
+
+The card shows the dates, nights, guests and amount, and a countdown — **Answer within 5h 12m**.
+Under it, **At your rates** is what those dates would cost at your own prices: the average night,
+the number of nights and the cleaning fee. If any of the nights is already booked or blocked in your
+calendar, a red line says so: *Already booked or blocked in your calendar … Accepting could
+double-book.*
+
+### Answering an inquiry
+
+- **Pre-approve** invites the guest to book at your listing price. **Hold these dates from Instant
+  Book while the guest decides** is ticked unless you untick it.
+- **Special offer** asks for the **Total for the whole stay**, starting from your own price for those
+  dates. Include every night and the cleaning fee, not taxes or a deposit; Airbnb's service fee comes
+  out of this amount. **Send offer**.
+
+Either way, the guest then has 24 hours to book. An inquiry cannot be declined: if you do not want the
+booking, leave it unanswered.
+
+### Accepting or declining a request
+
+**Accept** asks once more — *Accept and book this stay?* — because accepting books the stay and
+charges the guest. On a change request it asks *Apply this change to the booking?*
+
+**Decline** on a request to book asks for a **Reason** — **Dates not available**, **Not a good fit**,
+**Waiting for a better reservation** or **Not comfortable with this request** — and an optional
+**Message to the guest**. Declining because the dates are not available keeps them blocked on Airbnb
+until you open them again. A change request is declined without a reason.
+
+Once answered, the card shows what happened: **Pre-approved — the guest has 24 hours to book**,
+**Special offer sent**, **Accepted**, **Declined**, or **Answered on Airbnb** when you answered in
+Airbnb itself. A request nobody answers ends as **Expired**.
+
+Only people who can edit bookings get the buttons. On a phone the card shrinks to a one-line bar over
+the conversation; **Answer** opens it.
+
+Requests from your own [booking site](/setup/booking-site-requests/) arrive the same way, marked
+**Booking request · your site**. Approving one confirms the stay, or sends the guest a pay link if you
+take payment online; declining tells the guest by email.
+
 ## Auto-reply
 
 **Auto-reply** is the third tab of Messages, beside **Guest messages** and **Team**. It lets Santi

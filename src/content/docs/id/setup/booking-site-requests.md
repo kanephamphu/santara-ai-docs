@@ -40,6 +40,21 @@ lainnya. Tolak, dan tanggalnya tetap terbuka.
 Pilih mode permintaan per properti di bagian **Properti** situs booking. Ini pilihan tepat untuk vila
 yang tamunya ingin Anda saring, dan pilihan salah untuk apa pun yang bersaing pada kepraktisan.
 
+### Penyaringan tamu
+
+**Penyaringan tamu**, di tab Permintaan, menentukan apa yang wajib diberikan setiap tamu sebelum
+memesan, dan pemesanan instan mana yang ingin Anda setujui sendiri:
+
+- **Wajib nomor telepon** dan **Tamu wajib menyetujui aturan rumah**.
+- **Pertanyaan untuk tamu** — **Tambah pertanyaan**, dan tandai **Wajib** bila tamu harus menjawabnya.
+- **Kirim pemesanan ini ke saya untuk disetujui** — **Menginap satu malam mulai Jumat atau Sabtu**,
+  **Rombongan** sekian tamu atau lebih, dan **Check-in dalam** sekian jam. Ini hanya berlaku untuk
+  listing pesan instan: tamu melihat harga yang sama dan mengirim permintaan alih-alih memesan.
+
+Permintaan yang dikirim untuk ditinjau menyebutkan alasannya — *Menginap 1 malam akhir pekan*,
+*Rombongan besar* atau *Mendadak* — dan menunjukkan jawaban tamu serta apakah tamu **Menyetujui aturan
+rumah**.
+
 ### Uang
 
 Permintaan booking **tidak dibayar online** — tidak ada yang ditagih saat tamu meminta, dan

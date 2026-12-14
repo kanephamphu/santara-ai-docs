@@ -17,6 +17,9 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Saya ingin… | Lakukan ini |
 | --- | --- |
 | Menyiapkan semuanya dari nol | [Panduan cepat](/id/start/quickstart/) — empat langkah, sekitar setengah jam |
+| Menambahkan semua booking dari spreadsheet | [Unggah spreadsheet](/id/start/guided-setup/#unggah-spreadsheet) |
+| Pindah dari channel manager lain | [Pindah dari alat lain](/id/start/guided-setup/#pindah-dari-alat-lain) |
+| Belajar penyiapan lewat video singkat dan kuis | [Academy](/id/start/guided-setup/#academy) |
 | Memahami istilah di setiap layar | [Bagaimana Santara AI disusun](/id/start/concepts/) |
 | Mencoba tanpa menghubungkan channel | [Buat properti manual](/id/setup/properties/#membuatnya-manual) |
 | Tahu apa yang berubah saat menghubungkan Airbnb | Tidak ada, sampai Anda menekan Go live — [Go live](/id/channels/going-live/) |
@@ -29,6 +32,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | --- | --- |
 | Menutup tanggal untuk perbaikan atau dipakai sendiri | Klik atau seret malamnya, lalu Dijual → Ditutup — [Memblokir atau membuka tanggal](/id/daily/calendar/#memblokir-atau-membuka-tanggal) |
 | Berhenti menjual sebuah kamar untuk satu musim | Tutup rentangnya di kalender. **Jangan putuskan koneksi channel** |
+| Memindahkan booking langsung ke tanggal lain | Seret di kalender, lalu tekan **Pindahkan** — [Memindahkan masa inap](/id/daily/calendar/#memindahkan-masa-inap) |
 | Membuka lagi tanggal yang tertutup karena salah | Pilih lagi, Dijual → Buka — [Memblokir atau membuka tanggal](/id/daily/calendar/#memblokir-atau-membuka-tanggal) |
 | Tahu kenapa satu malam tampak tidak tersedia | [Blok yang berasal dari channel](/id/daily/calendar/#blok-yang-berasal-dari-channel) |
 | Menjual dua apartemen identik sebagai satu listing | Atur jumlah unit kamar — [Ketersediaan dan jumlah unit](/id/daily/calendar/#ketersediaan-dan-jumlah-unit) |
@@ -50,6 +54,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Tahu apakah pricing benar-benar bekerja | [Apakah berhasil?](/id/money/pricing/#apakah-berhasil) |
 | Tetap memakai PriceLabs | Pilih **PriceLabs** untuk kamar di **Siapa yang menetapkan harga** — [Jika Anda sudah memakai PriceLabs](/id/money/pricing/#jika-anda-sudah-memakai-pricelabs) |
 | Menagih lebih untuk tamu tambahan | Ada di rate plan — [Rate plan](/id/money/rates/#rate-plan) |
+| Mengaktifkan atau mematikan promosi bawaan Airbnb, atau melewati tanggal tertentu | [Promosi Airbnb](/id/money/pricing/#promosi-airbnb) |
 
 ## Booking dan tamu
 
@@ -60,9 +65,14 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Membatalkan sebuah booking | Tempat yang sama — batalkan juga di channel kalau asalnya dari sana |
 | Menemukan satu reservasi cepat saat tamu menelepon | Tekan <kbd>⌘K</kbd> lalu tempel kode konfirmasi — [Menemukan sesuatu](/id/help/finding-things/) |
 | Bertanya ke Santi tentang sebuah booking | Arahkan kursor ke masa menginap di kalender lalu tekan **Tanya Santi** — [Cara membacanya](/id/daily/calendar/#cara-membacanya) |
-| Melihat riwayat tamu yang kembali | [Isi sebuah catatan tamu](/id/daily/guests/#isi-sebuah-catatan-tamu) |
+| Melihat jumlah reservasi dan pendapatan yang tampil | Buka **Angka** di bawah daftar Reservasi — [Angka](/id/daily/bookings/#angka) |
+| Melihat riwayat tamu yang kembali | [Profil tamu](/id/daily/guests/#profil-tamu) |
 | Menemukan halaman Tamu | Pesan → **Lihat tamu** di bagian bawah panel di samping utas — [Tamu](/id/daily/guests/) |
-| Tahu apakah tamu perlu penanganan hati-hati | [Skor tamu](/id/daily/guests/#skor-tamu) |
+| Melihat siapa yang tiba, menginap, atau perlu saya tangani minggu ini | [Masa menginap saat ini](/id/daily/guests/#masa-menginap-saat-ini) |
+| Menggabungkan dua catatan tamu yang sama | [Duplikat](/id/daily/guests/#duplikat) |
+| Melaporkan tamu asing ke polisi atau imigrasi | [Registrasi tamu](/id/daily/guest-registration/) |
+| Meminta tamu menandatangani perjanjian sewa | [Perjanjian sewa](/id/daily/guest-registration/#perjanjian-sewa) |
+| Mengirim penawaran via email ke tamu lama | [Kampanye tamu](/id/daily/guest-campaigns/) |
 | Memahami angka pendapatan mana yang saya lihat | [Definisi uang](/id/daily/bookings/#definisi-uang) |
 
 ## Pesan dan ulasan
@@ -70,6 +80,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Saya ingin… | Lakukan ini |
 | --- | --- |
 | Membalas tamu | [Membalas](/id/daily/messages/#membalas) — AI membuat draf, Anda yang mengirim |
+| Menyetujui lebih dulu, mengirim penawaran khusus atau menerima permintaan Airbnb | Kartu di atas percakapan — [Permintaan dari Airbnb](/id/daily/messages/#permintaan-dari-airbnb) |
 | Bertanya ke Santi tentang utas tamu | **Tanya Santi** di kepala utas — [Kotak masuk](/id/daily/messages/#kotak-masuk) |
 | Membersihkan kotak masuk sekaligus | **Tandai semua selesai** di atas daftar — [Membersihkan daftar sekaligus](/id/daily/messages/#membersihkan-daftar-sekaligus) |
 | Mematikan suara pesan baru | **Pengaturan → Personal → Notifikasi di perangkat ini** → **Suara pesan** — [Suara](/id/daily/messages/#belum-dibaca-judul-tab-dan-suara) |
@@ -82,6 +93,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Mengulas tamu di Airbnb | [Mengulas tamu (Airbnb)](/id/daily/reviews/#mengulas-tamu-airbnb) — tidak bisa dibatalkan |
 | Menjual late checkout atau malam tambahan | [Upsell](/id/money/upsells/) |
 | Mengirim semua tawaran upsell yang siap sekaligus | **Kirim semua** di Upsell — [Mengirim beberapa sekaligus](/id/money/upsells/#mengirim-beberapa-sekaligus) |
+| Menjual jemputan bandara, sarapan atau ekstra lain | Tab **Ekstra** di Upsell — [Ekstra untuk tamu](/id/money/upsells/#ekstra-untuk-tamu) |
 | Mengubah harga, waktu, atau pesan tawaran upsell | Tab **Pengaturan** di Upsell — [Pengaturan](/id/money/upsells/#pengaturan) |
 
 ## Kebersihan dan perawatan
@@ -113,6 +125,8 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melepas satu listing dari Santara AI | [Hapus satu listing](/id/channels/listings/#hapus-satu-listing) |
 | Menghentikan sinkronisasi sepenuhnya | [Putuskan sebuah akun](/id/channels/listings/#putuskan-sebuah-akun) |
 | Tahu kenapa sebuah listing tidak mau live | [Jika gagal](/id/channels/going-live/#jika-gagal) |
+| Membalas tamu yang menulis lewat LINE | [LINE Official Account](/id/channels/line/) |
+| Membiarkan marketplace mitra memesan properti saya, atau menjawab permintaannya | [Mitra Santara AI](/id/channels/partners/) |
 
 ## Properti dan kamar
 
@@ -128,6 +142,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Membiarkan tamu melihat kode pintu tanpa mengirimkannya | [Cara tamu mengonfirmasi pemesanan](/id/setup/guidebook/#cara-tamu-mengonfirmasi-pemesanan) |
 | Menghentikan stiker yang hilang atau difoto orang | [Ganti kodenya](/id/setup/guidebook/#stiker-qr) |
 | Merekomendasikan restoran dan tempat wisata di sekitar properti | [Tempat sekitar](/id/setup/guidebook/#tempat-sekitar) — AI bisa membuat drafnya |
+| Menjual bangunan per kamar sekaligus sebagai satu tempat utuh | [Seluruh tempat](/id/setup/properties/#seluruh-tempat) |
 
 ## Booking langsung
 
@@ -139,6 +154,11 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melihat siapa yang mengisi formulir kontak | [Pertanyaan](/id/setup/booking-site-requests/#pertanyaan) |
 | Mengembalikan dana booking langsung | **Refund sesuai kebijakan** atau **Refund penuh** pada booking itu — [Uang](/id/setup/booking-site-requests/#uang) |
 | Menulis halaman atau tulisan blog untuk situs | [Halaman dan tulisan blog](/id/setup/booking-site/#halaman-dan-tulisan-blog) |
+| Memberi tamu kode promo atau diskon menginap lama | Tab **Harga** di Situs Booking — [Diskon dan kode promo](/id/setup/booking-site/#diskon-dan-kode-promo) |
+| Menambahkan halaman privasi, syarat, dan pembatalan | **Buat halaman awal** — [Halaman legal](/id/setup/booking-site/#halaman-legal) |
+| Memilih tautan di menu situs saya | Panel **Navigasi** — [Navigasi](/id/setup/booking-site/#navigasi) |
+| Menyetujui sendiri menginap satu malam akhir pekan atau rombongan besar | [Penyaringan tamu](/id/setup/booking-site-requests/#penyaringan-tamu) |
+| Menambahkan tur virtual listing ke situs saya | [Tur virtual](/id/setup/booking-site/#tur-virtual) |
 
 ## Uang dan laporan
 
@@ -177,6 +197,10 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Menghapus akun saya | Masuk di [santara.ai/delete-account](https://www.santara.ai/delete-account/?lang=id) — [Menghapus akun Anda](/id/setup/account/#menghapus-akun-anda) |
 | Mendapatkan aplikasi seluler | App Store untuk iPhone dan iPad, Google Play untuk Android — [Aplikasinya](/id/setup/mobile/#aplikasinya) |
 | Menjalankan dua portofolio yang tidak boleh tercampur | Dua workspace — [Berpindah workspace](/id/setup/workspace/#berpindah-workspace) |
+| Masuk tanpa kata sandi | **Kirim kode masuk lewat email** — [Masuk dengan kode](/id/setup/account/#masuk-dengan-kode) |
+| Meminta Santi menyiapkan pesan pada momen penting masa inap | [Pesan terjadwal](/id/setup/workspace/#pesan-terjadwal) |
+| Menghentikan Santi membuat tiket dari pesan tamu | [Tiket dari pesan tamu](/id/setup/workspace/#tiket-dari-pesan-tamu) |
+| Masuk dengan akun Google saya | [Masuk dengan Google](/id/setup/account/#masuk-dengan-google) |
 
 ## Penagihan
 
@@ -185,7 +209,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melihat berapa yang akan ditagih | [Paket dan penagihan](/id/setup/billing/) |
 | Memahami apa yang dihitung sebagai "listing" | [Apa yang ditagih](/id/setup/billing/#apa-yang-ditagih) |
 | Menambah listing melebihi cakupan paket | [Menambah listing di tengah bulan](/id/setup/billing/#menambah-listing-di-tengah-bulan) |
-| Mengganti paket | [Memilih antara Host dan Operator](/id/setup/billing/#memilih-antara-host-dan-operator) |
+| Mengganti paket | [Mengganti paket](/id/setup/billing/#mengganti-paket) |
 | Memperbarui kartu | **Kelola metode pembayaran** — [Mengelola pembayaran](/id/setup/billing/#mengelola-pembayaran) |
 | Melihat atau mengunduh faktur | Daftar **Faktur** di layar Tagihan — [Mengelola pembayaran](/id/setup/billing/#mengelola-pembayaran) |
 | Mengajak host lain | **Ajak & dapatkan** di menu akun — [Ajak & dapatkan](/id/setup/billing/#ajak--dapatkan) |
