@@ -107,7 +107,8 @@ alasannya, dan **Terapkan harga ini** menerbitkannya. Lihat
   [Notifikasi](/id/setup/workspace/#notifikasi).
 - **Hapus akun Anda sendiri** di santara.ai/delete-account —
   [Menghapus akun Anda](/id/setup/account/#menghapus-akun-anda).
-- **Aplikasinya ada di App Store** untuk iPhone dan iPad, selain Google Play —
+- **Aplikasinya ada di [App Store](https://apps.apple.com/app/id6829604736)** untuk iPhone dan iPad, selain
+  [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) —
   [Di ponsel Anda](/id/setup/mobile/).
 
 ### Kenalan dengan Santi dan kru AI Agents
