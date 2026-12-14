@@ -35,10 +35,10 @@ Phần [Hướng dẫn dùng App](/vi/mobile/getting-started/) của tài liệu
 | [Lịch & Đặt phòng](/vi/mobile/calendar/) | Lịch, danh sách đặt phòng, chi tiết đặt phòng, giá và tình trạng phòng |
 | [Cài đặt & Menu](/vi/mobile/settings/) | Menu Thêm, workspace, giao diện, tài khoản của bạn |
 | [Chuông Thông báo](/vi/mobile/notifications/) | Chuông và thông báo đẩy |
-| [Hỏi Santara](/vi/mobile/ai-assistant/) | Trợ lý có sẵn trong ứng dụng |
+| [Hỏi Santi](/vi/mobile/ai-assistant/) | Trợ lý có sẵn trong ứng dụng |
 | [Santi](/vi/mobile/santi/) | Trợ lý AI, bằng chữ hoặc giọng nói |
 
-Các tab bạn thấy tùy vào vai trò: nhân viên dọn phòng chỉ có **Hôm nay**, **Công việc** và **Thêm**.
+Các tab bạn thấy tùy vào vai trò: nhân viên dọn phòng chỉ có **Hôm nay**, **Công việc** và **Thêm**, cùng **Đặt phòng** trong **Thêm** để xem các lượt ở.
 
 ## Trên trình duyệt điện thoại: ứng dụng web
 

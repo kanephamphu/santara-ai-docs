@@ -36,11 +36,11 @@ layar:
 | [Kalender & Reservasi](/id/mobile/calendar/) | Kalender, daftar reservasi, detail pemesanan, harga, dan ketersediaan |
 | [Pengaturan & Menu](/id/mobile/settings/) | Menu Lainnya, workspace, tampilan, akun Anda |
 | [Pemberitahuan](/id/mobile/notifications/) | Lonceng dan notifikasi push |
-| [Tanya Santara](/id/mobile/ai-assistant/) | Asisten bawaan |
+| [Tanya Santi](/id/mobile/ai-assistant/) | Asisten bawaan |
 | [Santi](/id/mobile/santi/) | Agen AI, lewat teks atau suara |
 
 Tab yang Anda lihat bergantung pada peran Anda: petugas kebersihan hanya mendapat **Hari ini**,
-**Tugas**, dan **Lainnya**.
+**Tugas**, dan **Lainnya**, ditambah **Reservasi** di **Lainnya** untuk membaca masa inap.
 
 ## Di browser ponsel: aplikasi web
 
