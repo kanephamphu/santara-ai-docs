@@ -17,6 +17,9 @@ không phải câu trả lời chung chung.
 | Tôi muốn… | Làm thế này |
 | --- | --- |
 | Thiết lập toàn bộ từ đầu | [Hướng dẫn nhanh](/vi/start/quickstart/) — bốn bước, khoảng nửa tiếng |
+| Thêm mọi đặt phòng từ bảng tính | [Tải lên bảng tính](/vi/start/guided-setup/#tải-lên-bảng-tính) |
+| Chuyển sang từ một channel manager khác | [Chuyển từ công cụ khác](/vi/start/guided-setup/#chuyển-từ-công-cụ-khác) |
+| Học cách thiết lập qua video ngắn và câu đố | [Học viện](/vi/start/guided-setup/#học-viện) |
 | Hiểu các từ ngữ trên mọi màn hình | [Santara AI được cấu trúc thế nào](/vi/start/concepts/) |
 | Dùng thử mà chưa kết nối kênh nào | [Tạo bất động sản thủ công](/vi/setup/properties/#tạo-thủ-công) |
 | Biết điều gì thay đổi khi kết nối Airbnb | Không gì cả, cho tới khi bạn bấm Go live — [Go live](/vi/channels/going-live/) |

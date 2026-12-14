@@ -14,6 +14,14 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Thiết lập có hướng dẫn, Santi bên cạnh mọi bước, và Học viện
+
+Workspace mới giờ mở ra phần thiết lập có hướng dẫn: hỏi bạn dùng trang đặt phòng nào và đưa bạn qua
+các bước phòng, những đêm đã có khách, kết nối và kiểm tra đặt phòng theo thứ tự tránh trùng phòng.
+Santi nằm bên cạnh mọi màn hình thiết lập, kiểm tra trong lúc bạn làm và có thể làm giúp bất kỳ bước
+nào. Bạn có thể tải đặt phòng lên từ bảng tính, và **Học viện** có các bài video ngắn kèm câu đố. Xem
+[Thiết lập có hướng dẫn](/vi/start/guided-setup/).
+
 ### Quản lý khách: khai báo lưu trú, hợp đồng thuê và chiến dịch
 
 **Khách** giờ có thanh tab: **Lượt lưu trú hiện tại** cho biết ai sắp đến, đang ở, vừa đi và ai cần

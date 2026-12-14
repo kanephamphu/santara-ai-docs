@@ -2,7 +2,7 @@
 title: Minggu pertama Anda
 description: Apa yang dilihat setiap pagi, apa yang dikerjakan sekali seminggu, dan apa yang aman dibiarkan.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Setelah live, produk ini masuk ke ritme. Inilah ritmenya.

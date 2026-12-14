@@ -19,9 +19,11 @@ sidebar:
 ## 1. Tạo workspace
 
 Đăng ký, rồi nhập **mã 6 chữ số** chúng tôi gửi qua email. Tiếp theo là một khảo sát ngắn — vài câu
-hỏi về cách bạn cho thuê — rồi một tour giới thiệu các màn hình chính. Tour kết thúc ở **Cài đặt →
-Kênh**, nơi bước 2 bắt đầu. Bạn có thể xem lại tour bất cứ lúc nào từ danh sách **Thiết lập** trên
-**Hôm nay**; danh sách đó ghi nhận tiến độ, nên bạn có thể rời đi rồi quay lại.
+hỏi về cách bạn cho thuê và bạn dùng những trang đặt phòng nào — rồi
+[thiết lập có hướng dẫn](/vi/start/guided-setup/) mở ra: hỏi đặt phòng của bạn đến từ đâu và đưa bạn
+qua các bước dưới đây theo đúng thứ tự, có Santi bên cạnh mọi màn hình. Thẻ **Thiết lập ban đầu** trên
+**Hôm nay** ghi nhận tiến độ, nên bạn có thể rời đi rồi quay lại. Tour giới thiệu các màn hình chính
+bắt đầu khi bạn đã có chỗ nghỉ; **Dẫn tôi đi một vòng** để xem lại.
 
 Workspace của bạn bắt đầu với **1 tháng (30 ngày) dùng thử miễn phí**. Gồm những gì và khi nào kết thúc:
 [Thanh toán](/vi/setup/billing/).

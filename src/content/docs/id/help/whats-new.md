@@ -14,6 +14,15 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### Penyiapan terpandu, Santi di setiap langkah, dan Academy
+
+Workspace baru kini dibuka di penyiapan terpandu: menanyakan situs pemesanan yang Anda pakai dan
+membawa Anda melewati kamar, malam yang sudah terisi, menghubungkan dan memeriksa booking dengan
+urutan yang mencegah booking ganda. Santi ada di samping setiap layar penyiapan, memeriksa sambil
+berjalan dan bisa mengerjakan langkah mana pun. Anda bisa mengunggah booking dari spreadsheet, dan
+**Academy** berisi pelajaran video singkat dengan kuis. Lihat
+[Penyiapan terpandu](/id/start/guided-setup/).
+
 ### CRM tamu: registrasi, perjanjian sewa, dan kampanye
 
 **Tamu** kini punya bilah tab: **Masa menginap saat ini** menunjukkan siapa yang tiba, menginap atau

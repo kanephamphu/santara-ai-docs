@@ -17,6 +17,9 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Saya ingin… | Lakukan ini |
 | --- | --- |
 | Menyiapkan semuanya dari nol | [Panduan cepat](/id/start/quickstart/) — empat langkah, sekitar setengah jam |
+| Menambahkan semua booking dari spreadsheet | [Unggah spreadsheet](/id/start/guided-setup/#unggah-spreadsheet) |
+| Pindah dari channel manager lain | [Pindah dari alat lain](/id/start/guided-setup/#pindah-dari-alat-lain) |
+| Belajar penyiapan lewat video singkat dan kuis | [Academy](/id/start/guided-setup/#academy) |
 | Memahami istilah di setiap layar | [Bagaimana Santara AI disusun](/id/start/concepts/) |
 | Mencoba tanpa menghubungkan channel | [Buat properti manual](/id/setup/properties/#membuatnya-manual) |
 | Tahu apa yang berubah saat menghubungkan Airbnb | Tidak ada, sampai Anda menekan Go live — [Go live](/id/channels/going-live/) |

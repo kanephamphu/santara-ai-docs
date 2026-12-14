@@ -20,10 +20,11 @@ This is the short path. Every step has a page of its own if you want the detail.
 ## 1. Create your workspace
 
 Sign up, then enter the **6-digit code** we email you. A short signup survey follows — a few
-questions about how you host — and then a product tour of the main screens. The tour ends on
-**Settings → Channels**, which is where step 2 starts. You can replay it any time from the
-**Get set up** checklist on **Today**; the checklist tracks your progress, so you can leave and
-come back.
+questions about how you host and which booking sites you use — and then the
+[guided setup](/start/guided-setup/) opens: it asks where your bookings come from and takes you
+through the steps below in the right order, with Santi beside every screen. The **Get set up**
+card on **Today** tracks your progress, so you can leave and come back. A tour of the main screens
+starts once you have a property; **Show me around** replays it.
 
 Your workspace starts on a **1-month (30-day) free trial**. What it includes and when it ends:
 [Billing](/setup/billing/).

@@ -17,6 +17,9 @@ than in general.
 | I want to… | Do this |
 | --- | --- |
 | Set the whole thing up from scratch | [Quickstart](/start/quickstart/) — four steps, about half an hour |
+| Add all my bookings from a spreadsheet | [Upload a spreadsheet](/start/guided-setup/#upload-a-spreadsheet) |
+| Move over from another channel manager | [Moving from another tool](/start/guided-setup/#moving-from-another-tool) |
+| Learn the setup with short videos and a quiz | [The Academy](/start/guided-setup/#the-academy) |
 | Understand the words on every screen | [How Santara AI is put together](/start/concepts/) |
 | Try it without connecting a channel | [Create properties by hand](/setup/properties/#creating-one-by-hand) |
 | Know what changes when I connect Airbnb | Nothing, until you press Go live — [Going live](/channels/going-live/) |

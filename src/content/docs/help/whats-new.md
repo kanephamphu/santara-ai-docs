@@ -13,6 +13,14 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Guided setup, Santi beside every step, and the Academy
+
+A new workspace now opens on a guided setup: it asks which booking sites you use and takes you
+through rooms, nights already taken, connecting and checking your bookings in the order that avoids
+double bookings. Santi sits beside every setup screen, checks your setup as you go and can do any
+step for you. You can upload bookings from a spreadsheet, and the **Academy** has short video
+lessons with a quiz. See [Guided setup](/start/guided-setup/).
+
 ### Guest CRM: registration, rental agreements and campaigns
 
 **Guests** now has a tab bar: **Current stays** shows who is arriving, staying or just left and who
