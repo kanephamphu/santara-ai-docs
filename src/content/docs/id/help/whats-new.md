@@ -12,6 +12,16 @@ Halaman ini dimulai Juli 2026, saat manual ini pertama diterbitkan. Setiap halam
 tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih rinci untuk
 "apakah ini berubah?".
 
+## Desember 2026
+
+### Paket baru, uji coba 1 bulan, dan tagihan tahunan
+
+Sejak 30 November, workspace baru memilih salah satu dari tiga paket tetap per listing: **Connect**
+($5), **Connect + Messaging** ($10), dan **Full Package** ($19). Uji coba gratis kini **1 bulan**
+tanpa batas listing, dan **Pindah ke tagihan tahunan** memberi 12 bulan seharga 10. Workspace yang
+memakai Host, Operator, atau harga khusus sebuah negara tetap memakainya. Lihat
+[Paket dan penagihan](/id/setup/billing/).
+
 ## Oktober dan November 2026
 
 ### Masalah, petugas default, dan bukti di Tugas
@@ -196,7 +206,7 @@ Kode promo diterima saat pembayaran. Lihat [Paket dan penagihan](/id/setup/billi
 dan perawatan. **Operator** menambahkan wawasan, pratinjau besok, kotak masuk terpadu, profil tamu,
 wawasan harga, dan upsell, dan harganya turun per pintu seiring pertumbuhan. Anda memilih
 tingkatnya; hanya band di dalam Operator yang mengikuti jumlah listing. Lihat
-[Memilih antara Host dan Operator](/id/setup/billing/#memilih-antara-host-dan-operator).
+[Paket yang tidak dijual lagi](/id/setup/billing/#paket-yang-tidak-dijual-lagi).
 
 ### Tanya Santara AI
 

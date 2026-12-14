@@ -185,7 +185,7 @@ không phải câu trả lời chung chung.
 | Xem tôi sẽ bị tính bao nhiêu | [Gói và thanh toán](/vi/setup/billing/) |
 | Hiểu một "listing" được tính thế nào | [Bạn bị tính tiền cho cái gì](/vi/setup/billing/#bạn-bị-tính-tiền-cho-cái-gì) |
 | Thêm listing vượt mức gói của tôi | [Thêm listing giữa tháng](/vi/setup/billing/#thêm-listing-giữa-tháng) |
-| Đổi gói | [Chọn giữa Host và Operator](/vi/setup/billing/#chọn-giữa-host-và-operator) |
+| Đổi gói | [Đổi gói](/vi/setup/billing/#đổi-gói) |
 | Cập nhật thẻ | **Quản lý phương thức thanh toán** — [Quản lý thanh toán](/vi/setup/billing/#quản-lý-thanh-toán) |
 | Xem hoặc tải hóa đơn | Danh sách **Hóa đơn** trên màn hình Thanh toán — [Quản lý thanh toán](/vi/setup/billing/#quản-lý-thanh-toán) |
 | Giới thiệu chủ nhà khác | **Giới thiệu & nhận thưởng** trong menu tài khoản — [Giới thiệu & nhận thưởng](/vi/setup/billing/#giới-thiệu--nhận-thưởng) |

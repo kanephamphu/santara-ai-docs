@@ -107,11 +107,15 @@ sama dan atur **Dijual** ke **Buka**.
 
 ## Mengedit rentang
 
-Pilih rentang malam pada satu kamar dan panel **Tanggal dipilih** menawarkan dua tindakan:
+Pilih rentang malam pada satu kamar dan panel **Tanggal dipilih** menawarkan tiga tindakan:
 
 **Reservasi baru** — pesankan malam ini untuk tamu secara manual. Gunakan untuk booking langsung
 lewat telepon, tamu pemilik, atau teman. Reservasi manual memblokir malam di semua channel terhubung
 seperti reservasi asli.
+
+**Tiket baru** — *Jadwalkan perawatan atau pekerjaan* pada malam-malam itu: membuka
+[tiket](/id/daily/tickets/) baru untuk kamar itu dengan tanggal sudah terisi. Pekerjaan tiket yang
+terjadwal lalu tampil di kalender sebagai **Pekerjaan tiket**.
 
 **Tarif & ketersediaan** — editor tarif:
 

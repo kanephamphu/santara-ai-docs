@@ -105,11 +105,15 @@ and set **Selling** to **Open**.
 
 ## Editing a range
 
-Select a range of nights on a room and the **Selected dates** panel offers two actions:
+Select a range of nights on a room and the **Selected dates** panel offers three actions:
 
 **New reservation** — book these nights for a guest by hand. Use it for a direct booking taken
 over the phone, an owner stay, or a friend. Manual reservations block the nights on every connected
 channel just like a real one.
+
+**New ticket** — *Schedule maintenance or a job* on those nights: it opens a new
+[ticket](/daily/tickets/) for the room with the dates filled in. Scheduled ticket work then shows on
+the calendar under **Ticket work**.
 
 **Rates & availability** — the rate editor:
 

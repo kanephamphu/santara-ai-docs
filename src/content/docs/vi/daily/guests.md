@@ -6,9 +6,9 @@ sidebar:
 ---
 
 :::note[Cách mở trang này]
-**Khách** không có trên thanh bên. Mở từ [Tin nhắn](/vi/daily/messages/): nút **Xem khách** nằm ở
-cuối bảng thông tin khách bên phải hộp thư. Bảng này chỉ hiện trên màn hình rộng (từ 1280 pixel trở
-lên) — với cửa sổ nhỏ hơn hoặc trên điện thoại, hãy mở rộng cửa sổ hoặc dùng màn hình lớn hơn.
+**Khách** nằm trên thanh bên, ngay sau **Đặt phòng**. Bạn cũng có thể mở từ
+[Tin nhắn](/vi/daily/messages/): nút **Xem khách** nằm ở cuối bảng thông tin khách bên phải hộp thư,
+bảng này hiện trên màn hình rộng (từ 1280 pixel trở lên).
 :::
 
 **Khách** là một con người, không phải một lượt đặt. Cùng một người qua ba lượt lưu trú là một hồ sơ

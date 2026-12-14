@@ -14,8 +14,8 @@ Nothing is priced automatically until a room is set to **Automatic (Santara AI)*
 has an area. A room on **Manual — I set prices** keeps whatever price it has.
 
 The **Pricing** screen has three tabs — **Calendar**, **Channel prices** and **Who sets prices** —
-and is part of the **Operator** plan (and of the single plan in
-[markets with their own price](/setup/billing/#markets-with-their-own-price)). See
+and is part of the **Full Package** plan (and of the older plans that included pricing — see
+[Plans we no longer sell](/setup/billing/#plans-we-no-longer-sell)). See
 [Plans and billing](/setup/billing/).
 
 To set one night by hand — or a minimum stay, or how many units are sellable — see

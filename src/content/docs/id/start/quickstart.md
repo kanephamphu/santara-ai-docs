@@ -24,7 +24,7 @@ berakhir di **Pengaturan → Saluran**, tempat langkah 2 dimulai. Anda bisa meng
 dari checklist **Persiapan** di **Hari ini**; checklist itu mencatat kemajuan Anda, jadi boleh
 ditinggal dan dilanjutkan nanti.
 
-Workspace Anda dimulai dengan **uji coba gratis 90 hari**. Apa yang termasuk dan kapan berakhir:
+Workspace Anda dimulai dengan **uji coba gratis 1 bulan (30 hari)**. Apa yang termasuk dan kapan berakhir:
 [Tagihan](/id/setup/billing/).
 
 Dua jam yang perlu diatur sekarang:

@@ -185,7 +185,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melihat berapa yang akan ditagih | [Paket dan penagihan](/id/setup/billing/) |
 | Memahami apa yang dihitung sebagai "listing" | [Apa yang ditagih](/id/setup/billing/#apa-yang-ditagih) |
 | Menambah listing melebihi cakupan paket | [Menambah listing di tengah bulan](/id/setup/billing/#menambah-listing-di-tengah-bulan) |
-| Mengganti paket | [Memilih antara Host dan Operator](/id/setup/billing/#memilih-antara-host-dan-operator) |
+| Mengganti paket | [Mengganti paket](/id/setup/billing/#mengganti-paket) |
 | Memperbarui kartu | **Kelola metode pembayaran** — [Mengelola pembayaran](/id/setup/billing/#mengelola-pembayaran) |
 | Melihat atau mengunduh faktur | Daftar **Faktur** di layar Tagihan — [Mengelola pembayaran](/id/setup/billing/#mengelola-pembayaran) |
 | Mengajak host lain | **Ajak & dapatkan** di menu akun — [Ajak & dapatkan](/id/setup/billing/#ajak--dapatkan) |

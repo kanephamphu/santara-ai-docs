@@ -11,6 +11,15 @@ bug fixes are left out unless they change what you see.
 This page starts in July 2026, when this manual was first published. Every page also carries its
 own **Last updated** date at the foot, which is the finer-grained answer to "has this changed?".
 
+## December 2026
+
+### New plans, a 1-month trial and annual billing
+
+Since 30 November, new workspaces choose between three flat plans per listing: **Connect** ($5),
+**Connect + Messaging** ($10) and **Full Package** ($19). The free trial is now **1 month** with no
+listing limit, and **Switch to annual billing** gives 12 months for the price of 10. Workspaces on
+Host, Operator or a country's own price keep it. See [Plans and billing](/setup/billing/).
+
 ## October and November 2026
 
 ### Issues, default cleaners and proof on Tasks
@@ -183,7 +192,7 @@ codes are accepted at checkout. See [Plans and billing](/setup/billing/).
 **Operator** adds insights, the tomorrow preview, the unified inbox, guest profiles, pricing
 insights and upsells, and its price falls per door as you grow. You choose the tier; only the band
 inside Operator follows your listing count. See
-[Choosing between Host and Operator](/setup/billing/#choosing-between-host-and-operator).
+[Plans we no longer sell](/setup/billing/#plans-we-no-longer-sell).
 
 ### Ask Santara AI
 

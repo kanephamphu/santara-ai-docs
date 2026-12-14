@@ -12,6 +12,16 @@ Trang này bắt đầu từ tháng 7 năm 2026, khi bộ tài liệu này lần
 ngày **Cập nhật lần cuối** ở chân trang, đó là câu trả lời chi tiết hơn cho câu hỏi "cái này có đổi
 không?".
 
+## Tháng 12 năm 2026
+
+### Gói mới, dùng thử 1 tháng và thanh toán theo năm
+
+Từ ngày 30/11, workspace mới chọn một trong ba gói tính cố định theo listing: **Connect** ($5),
+**Connect + Messaging** ($10) và **Full Package** ($19). Dùng thử miễn phí giờ là **1 tháng** và
+không giới hạn số listing, còn **Chuyển sang thanh toán theo năm** trả 12 tháng với giá 10 tháng.
+Workspace đang dùng Host, Operator hoặc giá riêng của một quốc gia vẫn giữ nguyên. Xem
+[Gói và thanh toán](/vi/setup/billing/).
+
 ## Tháng 10 và tháng 11 năm 2026
 
 ### Sự cố, nhân viên mặc định và bằng chứng trong Công việc
@@ -185,7 +195,7 @@ toán. Xem [Gói và thanh toán](/vi/setup/billing/).
 **Operator** thêm phần insight, bản xem trước ngày mai, hộp thư hợp nhất, hồ sơ khách, insight về giá
 và upsell, và giá của nó giảm dần theo từng cửa khi bạn lớn lên. Bạn chọn bậc; chỉ có band bên trong
 Operator là chạy theo số listing. Xem
-[Chọn giữa Host và Operator](/vi/setup/billing/#chọn-giữa-host-và-operator).
+[Các gói không còn bán](/vi/setup/billing/#các-gói-không-còn-bán).
 
 ### Hỏi Santara AI
 

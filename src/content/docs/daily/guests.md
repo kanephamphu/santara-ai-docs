@@ -6,9 +6,9 @@ sidebar:
 ---
 
 :::note[How to get here]
-**Guests** is not in the sidebar. Open it from [Messages](/daily/messages/): **View guests** sits
-at the foot of the guest panel on the right of the inbox. That panel only shows on a wide screen
-(1280 pixels and up) — on a smaller window or a phone, widen the window or use a bigger display.
+**Guests** is in the sidebar, right after **Reservations**. You can also open it from
+[Messages](/daily/messages/): **View guests** sits at the foot of the guest panel on the right of
+the inbox, which shows on a wide screen (1280 pixels and up).
 :::
 
 A **guest** is a person, not a reservation. The same person across three stays is one record with

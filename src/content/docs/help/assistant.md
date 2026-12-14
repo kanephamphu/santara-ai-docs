@@ -122,10 +122,10 @@ It acts with **your** permissions: if you cannot do something on screen, it cann
 
 ## Conversations
 
-Santi in the dashboard keeps **no conversation history**. A chat lives only in the open tab:
-**Santi doesn't keep this chat — it clears when you reload or close the tab.** **New chat** clears
-it on purpose. There is no list of past conversations to reopen and nothing to delete — if an
-answer matters, copy it somewhere before you leave.
+Santi in the dashboard keeps **one chat per browser**: *This chat stays in this browser for 7 days
+after your last message.* Reloading or closing the tab does not lose it. **New chat** clears it on
+purpose. There is no list of past conversations to reopen — if an answer matters for longer, copy
+it somewhere.
 
 The [mobile app's assistant](/mobile/ai-assistant/) is the exception: it keeps your saved
 conversations, per person and per workspace, so a co-host never sees yours.

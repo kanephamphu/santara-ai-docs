@@ -14,8 +14,8 @@ Tidak ada yang diberi harga otomatis sampai sebuah kamar diatur ke **Otomatis (S
 propertinya sudah punya area. Kamar dengan **Manual — saya atur harga** mempertahankan harga yang ada.
 
 Layar **Harga** punya tiga tab — **Kalender**, **Harga saluran**, dan **Siapa yang menetapkan harga**
-— dan merupakan bagian dari paket **Operator** (dan dari paket tunggal di
-[pasar dengan harga sendiri](/id/setup/billing/#pasar-dengan-harga-sendiri)). Lihat
+— dan merupakan bagian dari paket **Full Package** (dan dari paket lama yang menyertakan harga — lihat
+[Paket yang tidak dijual lagi](/id/setup/billing/#paket-yang-tidak-dijual-lagi)). Lihat
 [Paket dan penagihan](/id/setup/billing/).
 
 Untuk menetapkan satu malam secara manual — atau minimum menginap, atau berapa unit yang bisa dijual —

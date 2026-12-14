@@ -185,7 +185,7 @@ than in general.
 | See what I will be charged | [Plans and billing](/setup/billing/) |
 | Understand what a "listing" costs | [What you are billed for](/setup/billing/#what-you-are-billed-for) |
 | Add a listing beyond what my plan covers | [Adding a listing mid-month](/setup/billing/#adding-a-listing-mid-month) |
-| Change plan | [Choosing between Host and Operator](/setup/billing/#choosing-between-host-and-operator) |
+| Change plan | [Changing plan](/setup/billing/#changing-plan) |
 | Update my card | **Manage payment method** — [Managing payment](/setup/billing/#managing-payment) |
 | See or download invoices | The **Invoices** list on the Billing screen — [Managing payment](/setup/billing/#managing-payment) |
 | Refer another host | **Refer & earn** in the account menu — [Refer & earn](/setup/billing/#refer--earn) |

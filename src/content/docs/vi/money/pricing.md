@@ -13,8 +13,8 @@ Không gì được định giá tự động cho tới khi một phòng đượ
 nghỉ của nó đã có khu vực. Phòng ở chế độ **Thủ công — tôi tự đặt giá** giữ nguyên giá hiện tại.
 
 Màn hình **Giá** có ba tab — **Lịch giá**, **Giá trên kênh** và **Ai đặt giá** — và thuộc gói
-**Operator** (và thuộc gói duy nhất ở các
-[thị trường có giá riêng](/vi/setup/billing/#thị-trường-có-giá-riêng)). Xem
+**Full Package** (và các gói cũ có tính năng giá — xem
+[Các gói không còn bán](/vi/setup/billing/#các-gói-không-còn-bán)). Xem
 [Gói và thanh toán](/vi/setup/billing/).
 
 Để đặt một đêm cụ thể bằng tay — hoặc số đêm tối thiểu, hoặc bao nhiêu đơn vị bán được — xem

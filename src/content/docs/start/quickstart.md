@@ -25,7 +25,7 @@ questions about how you host — and then a product tour of the main screens. Th
 **Get set up** checklist on **Today**; the checklist tracks your progress, so you can leave and
 come back.
 
-Your workspace starts on a **90-day free trial**. What it includes and when it ends:
+Your workspace starts on a **1-month (30-day) free trial**. What it includes and when it ends:
 [Billing](/setup/billing/).
 
 Two clocks are worth setting now:

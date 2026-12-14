@@ -23,7 +23,7 @@ hỏi về cách bạn cho thuê — rồi một tour giới thiệu các màn h
 Kênh**, nơi bước 2 bắt đầu. Bạn có thể xem lại tour bất cứ lúc nào từ danh sách **Thiết lập** trên
 **Hôm nay**; danh sách đó ghi nhận tiến độ, nên bạn có thể rời đi rồi quay lại.
 
-Workspace của bạn bắt đầu với **90 ngày dùng thử miễn phí**. Gồm những gì và khi nào kết thúc:
+Workspace của bạn bắt đầu với **1 tháng (30 ngày) dùng thử miễn phí**. Gồm những gì và khi nào kết thúc:
 [Thanh toán](/vi/setup/billing/).
 
 Có hai múi giờ nên đặt ngay:
