@@ -13,6 +13,16 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Google sign-in, virtual walkthroughs, partners and Airbnb promotions
+
+- **[Sign in with Google](/setup/account/#signing-in-with-google)** — no password or code needed.
+- **[Virtual walkthrough](/setup/booking-site/#virtual-walkthrough)**: turn a listing's photos into a
+  tour guests step through on your booking site.
+- **[Santara AI partners](/channels/partners/)**: let partner marketplaces book your properties, and
+  answer requests from partners such as RUDI in Messages.
+- **[Airbnb promotions](/money/pricing/#airbnb-promotions)**: turn Airbnb's own promotions on or off
+  and keep them off on chosen dates, from the Pricing screen.
+
 ### Booking site discounts, guest screening, LINE and more settings
 
 - **Booking site**: automatic discounts and [promo codes](/setup/booking-site/#discounts-and-promo-codes),

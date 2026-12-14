@@ -14,6 +14,16 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Đăng nhập bằng Google, tham quan ảo, đối tác và khuyến mãi Airbnb
+
+- **[Đăng nhập bằng Google](/vi/setup/account/#đăng-nhập-bằng-google)** — không cần mật khẩu hay mã.
+- **[Tham quan ảo](/vi/setup/booking-site/#tham-quan-ảo)**: biến ảnh của chỗ nghỉ thành chuyến tham quan
+  để khách bước qua trên website đặt phòng của bạn.
+- **[Đối tác Santara AI](/vi/channels/partners/)**: cho các sàn đối tác đặt chỗ nghỉ của bạn, và trả
+  lời yêu cầu từ đối tác như RUDI ngay trong mục Tin nhắn.
+- **[Khuyến mãi Airbnb](/vi/money/pricing/#khuyến-mãi-airbnb)**: bật, tắt khuyến mãi của chính Airbnb
+  và tắt chúng vào những ngày bạn chọn, ngay từ màn hình Giá.
+
 ### Giảm giá website đặt phòng, sàng lọc khách, LINE và các cài đặt khác
 
 - **Website đặt phòng**: giảm giá tự động và [mã khuyến mãi](/vi/setup/booking-site/#giảm-giá-và-mã-khuyến-mãi),

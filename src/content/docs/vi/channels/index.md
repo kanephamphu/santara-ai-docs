@@ -36,6 +36,7 @@ trình ba bước sẽ mở ra.
 | **Airbnb** | Kết nối, chọn tin đăng, nhập. Santara AI tạo chỗ nghỉ và phòng từ tin đăng của bạn — [Kết nối Airbnb](/vi/channels/airbnb/) |
 | **Booking.com** | Chọn chỗ nghỉ, kết nối và ánh xạ (Hotel ID của bạn), nhập dữ liệu — [Kết nối Booking.com](/vi/channels/booking-com/) |
 | **Mọi kênh khác** — Agoda, Expedia, Trip.com, Traveloka, Tiket.com, Hostelworld và nhiều kênh khác | Chọn chỗ nghỉ, kết nối và ánh xạ, nhập dữ liệu — [Kết nối kênh khác](/vi/channels/other-channels/) |
+| **Đối tác Santara AI** — các ô có huy hiệu *Đối tác Santara AI*, ví dụ RUDI | Bật những chỗ nghỉ đối tác được đặt hoặc được xem, hoặc kết nối để nhận yêu cầu của họ — [Đối tác Santara AI](/vi/channels/partners/) |
 | **Website đặt phòng của bạn** | Có sẵn trong Santara AI, không cần kết nối — [Website đặt phòng trực tiếp của bạn](/vi/setup/booking-site/) |
 
 **Mọi kênh trừ Airbnb đều cần một chỗ nghỉ có phòng trước.** Khi chưa có, ô của kênh hiện **Cần tạo

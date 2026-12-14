@@ -54,6 +54,7 @@ không phải câu trả lời chung chung.
 | Biết việc định giá có thực sự hiệu quả không | [Nó có hiệu quả không?](/vi/money/pricing/#nó-có-hiệu-quả-không) |
 | Vẫn dùng PriceLabs | Chọn **PriceLabs** cho phòng ở **Ai đặt giá** — [Nếu bạn đã dùng PriceLabs](/vi/money/pricing/#nếu-bạn-đã-dùng-pricelabs) |
 | Thu thêm tiền cho khách phụ trội | Nằm ở rate plan — [Rate plan](/vi/money/rates/#rate-plan) |
+| Bật, tắt khuyến mãi của Airbnb hoặc bỏ qua vài ngày | [Khuyến mãi Airbnb](/vi/money/pricing/#khuyến-mãi-airbnb) |
 
 ## Đặt phòng và khách
 
@@ -125,6 +126,7 @@ không phải câu trả lời chung chung.
 | Ngừng đồng bộ hoàn toàn | [Ngắt một tài khoản](/vi/channels/listings/#ngắt-một-tài-khoản) |
 | Biết vì sao một listing không chạy được | [Nếu không thành công](/vi/channels/going-live/#nếu-không-thành-công) |
 | Trả lời khách nhắn qua LINE | [LINE Official Account](/vi/channels/line/) |
+| Cho sàn đối tác đặt chỗ nghỉ của tôi, hoặc trả lời yêu cầu của họ | [Đối tác Santara AI](/vi/channels/partners/) |
 
 ## Bất động sản và phòng
 
@@ -156,6 +158,7 @@ không phải câu trả lời chung chung.
 | Thêm trang bảo mật, điều khoản và hủy đặt | **Tạo trang khởi đầu** — [Trang pháp lý](/vi/setup/booking-site/#trang-pháp-lý) |
 | Chọn các liên kết trên menu của website | Bảng **Điều hướng** — [Điều hướng](/vi/setup/booking-site/#điều-hướng) |
 | Tự duyệt khách ở một đêm cuối tuần hoặc nhóm đông | [Sàng lọc khách](/vi/setup/booking-site-requests/#sàng-lọc-khách) |
+| Thêm chuyến tham quan ảo của chỗ nghỉ vào website | [Tham quan ảo](/vi/setup/booking-site/#tham-quan-ảo) |
 
 ## Tiền và báo cáo
 
@@ -197,6 +200,7 @@ không phải câu trả lời chung chung.
 | Đăng nhập không cần mật khẩu | **Gửi mã đăng nhập qua email** — [Đăng nhập bằng mã](/vi/setup/account/#đăng-nhập-bằng-mã) |
 | Để Santi soạn sẵn tin nhắn vào các thời điểm của kỳ ở | [Tin nhắn theo thời điểm](/vi/setup/workspace/#tin-nhắn-theo-thời-điểm) |
 | Không để Santi tạo phiếu xử lý từ tin nhắn của khách | [Phiếu xử lý từ tin nhắn của khách](/vi/setup/workspace/#phiếu-xử-lý-từ-tin-nhắn-của-khách) |
+| Đăng nhập bằng tài khoản Google | [Đăng nhập bằng Google](/vi/setup/account/#đăng-nhập-bằng-google) |
 
 ## Thanh toán
 

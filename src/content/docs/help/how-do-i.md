@@ -54,6 +54,7 @@ than in general.
 | Find out whether pricing is actually working | [Did it work?](/money/pricing/#did-it-work) |
 | Keep using PriceLabs | Choose **PriceLabs** for the room under **Who sets prices** — [If you already use PriceLabs](/money/pricing/#if-you-already-use-pricelabs) |
 | Charge more for extra guests | It is on the rate plan — [Rate plans](/money/rates/#rate-plans) |
+| Turn Airbnb's own promotions on or off, or skip dates | [Airbnb promotions](/money/pricing/#airbnb-promotions) |
 
 ## Bookings and guests
 
@@ -125,6 +126,7 @@ than in general.
 | Stop syncing entirely | [Disconnect an account](/channels/listings/#disconnect-an-account) |
 | Find out why a listing will not go live | [If it does not work](/channels/going-live/#if-it-does-not-work) |
 | Answer guests who write on LINE | [LINE Official Account](/channels/line/) |
+| Let a partner marketplace book my property, or answer its requests | [Santara AI partners](/channels/partners/) |
 
 ## Properties and rooms
 
@@ -156,6 +158,7 @@ than in general.
 | Add privacy, terms and cancellation pages | **Generate starter pages** — [Legal pages](/setup/booking-site/#legal-pages) |
 | Choose the links in my site's menu | The **Navigation** panel — [Navigation](/setup/booking-site/#navigation) |
 | Approve weekend one-nighters or big groups myself | [Guest screening](/setup/booking-site-requests/#guest-screening) |
+| Add a virtual tour of a listing to my site | [Virtual walkthrough](/setup/booking-site/#virtual-walkthrough) |
 
 ## Money and reporting
 
@@ -197,6 +200,7 @@ than in general.
 | Sign in without my password | **Email me a sign-in code** — [Signing in with a code](/setup/account/#signing-in-with-a-code) |
 | Have Santi prepare messages at key moments of a stay | [Timed messages](/setup/workspace/#timed-messages) |
 | Stop Santi opening tickets from guest messages | [Tickets from guest messages](/setup/workspace/#tickets-from-guest-messages) |
+| Sign in with my Google account | [Signing in with Google](/setup/account/#signing-in-with-google) |
 
 ## Billing
 

@@ -92,6 +92,16 @@ Pesan penguncian saat ini ditampilkan dalam bahasa Inggris meskipun sisa halaman
 Indonesia atau Vietnam. Artinya seperti yang dijelaskan di atas.
 :::
 
+## Masuk dengan Google
+
+**Masuk dengan Google**, di bawah formulir email pada halaman masuk dan daftar, memasukkan Anda dengan
+akun Google — tanpa kata sandi dan tanpa kode, karena Google sudah mengonfirmasi email Anda.
+
+- Bila sudah ada akun Santara AI dengan email itu, Anda masuk ke akun tersebut.
+- Bila belum, akun baru dibuat tanpa kata sandi. Anda selalu bisa masuk dengan Google atau kode
+  lewat email, atau membuat kata sandi lewat **Lupa kata sandi?**.
+- Hanya berfungsi untuk akun Google yang emailnya sudah diverifikasi Google.
+
 ## Masuk dengan kode
 
 Di halaman masuk, **Kirim kode masuk lewat email** mengirim kode enam digit ke kotak masuk Anda alih-alih

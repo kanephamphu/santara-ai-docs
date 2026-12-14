@@ -36,6 +36,7 @@ saluran**. Tekan **Hubungkan** pada sebuah kotak dan penyiapan tiga langkah terb
 | **Airbnb** | Hubungkan, pilih listing, impor. Santara AI membuat properti dan kamar dari listing Anda — [Hubungkan Airbnb](/id/channels/airbnb/) |
 | **Booking.com** | Pilih properti, hubungkan dan petakan (Hotel ID Anda), impor — [Hubungkan Booking.com](/id/channels/booking-com/) |
 | **Setiap channel lain** — Agoda, Expedia, Trip.com, Traveloka, Tiket.com, Hostelworld, dan lainnya | Pilih properti, hubungkan dan petakan, impor — [Hubungkan channel lain](/id/channels/other-channels/) |
+| **Mitra Santara AI** — kotak dengan lencana *Mitra Santara AI*, misalnya RUDI | Aktifkan properti yang boleh dipesan atau dilihat mitra, atau hubungkan untuk menerima permintaannya — [Mitra Santara AI](/id/channels/partners/) |
 | **Situs booking Anda** | Bawaan Santara AI, tanpa koneksi — [Situs booking langsung Anda](/id/setup/booking-site/) |
 
 **Setiap channel selain Airbnb membutuhkan properti dengan kamar terlebih dahulu.** Sebelum ada,

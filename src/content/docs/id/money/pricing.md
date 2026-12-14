@@ -13,7 +13,8 @@ dilakukannya sebelum ada yang keluar.
 Tidak ada yang diberi harga otomatis sampai sebuah kamar diatur ke **Otomatis (Santara AI)** dan
 propertinya sudah punya area. Kamar dengan **Manual — saya atur harga** mempertahankan harga yang ada.
 
-Layar **Harga** punya tiga tab — **Kalender**, **Harga saluran**, dan **Siapa yang menetapkan harga**
+Layar **Harga** punya tab **Kalender**, **Harga saluran**, **Pajak & biaya**, **Promosi Airbnb**, dan
+**Siapa yang menetapkan harga**
 — dan merupakan bagian dari paket **Full Package** (dan dari paket lama yang menyertakan harga — lihat
 [Paket yang tidak dijual lagi](/id/setup/billing/#paket-yang-tidak-dijual-lagi)). Lihat
 [Paket dan penagihan](/id/setup/billing/).
@@ -147,6 +148,24 @@ impas**. Saluran memotong bagiannya dari harga yang sudah disesuaikan, jadi untu
 dibutuhkan lebih dari +18%; **Pakai +N%** menerapkan angka titik impas itu. Penyesuaian berlaku untuk
 semua properti pada koneksi saluran tersebut, sedangkan penyesuaian Airbnb diatur di Airbnb. Chip
 saluran di bawah tiap plan di grid membuka penyesuaian yang sama.
+
+## Promosi Airbnb
+
+Tab **Promosi Airbnb** menampilkan promosi yang ditawarkan Airbnb sendiri untuk setiap listing Airbnb
+yang terhubung. Airbnb menentukan diskonnya; Anda memilih mana yang aktif, dan tanggal yang tidak
+berlaku.
+
+- **Promosi listing baru** — membantu listing baru mendapat pemesanan pertama.
+- **Diskon untuk tamu berulasan tinggi** — hanya tamu dengan ulasan bagus yang melihatnya.
+- **Diskon khusus aplikasi** — tampil untuk tamu yang memesan lewat aplikasi Airbnb.
+
+Masing-masing menunjukkan diskonnya (*Diskon N%*) dan statusnya: **Aktif**, **Nonaktif**, atau
+**Kedaluwarsa**. **Aktifkan** dan **Nonaktifkan** mengubahnya di Airbnb. Di **Tidak berlaku pada
+tanggal**, **Tambah tanggal** lalu **Simpan tanggal** untuk mematikan promosi pada malam tertentu —
+maksimal 30 tanggal per tahun, dihitung di tab itu. Tanpa tanggal, promosi berlaku di semua tanggal.
+
+Listing yang tidak ditawari promosi apa pun akan menyebutkannya. Bila tab menyebut listing belum
+sepenuhnya terhubung di Airbnb, selesaikan penautannya — lihat [Airbnb](/id/channels/airbnb/).
 
 ## Kapan mesin berjalan
 

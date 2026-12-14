@@ -54,6 +54,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Tahu apakah pricing benar-benar bekerja | [Apakah berhasil?](/id/money/pricing/#apakah-berhasil) |
 | Tetap memakai PriceLabs | Pilih **PriceLabs** untuk kamar di **Siapa yang menetapkan harga** — [Jika Anda sudah memakai PriceLabs](/id/money/pricing/#jika-anda-sudah-memakai-pricelabs) |
 | Menagih lebih untuk tamu tambahan | Ada di rate plan — [Rate plan](/id/money/rates/#rate-plan) |
+| Mengaktifkan atau mematikan promosi bawaan Airbnb, atau melewati tanggal tertentu | [Promosi Airbnb](/id/money/pricing/#promosi-airbnb) |
 
 ## Booking dan tamu
 
@@ -125,6 +126,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Menghentikan sinkronisasi sepenuhnya | [Putuskan sebuah akun](/id/channels/listings/#putuskan-sebuah-akun) |
 | Tahu kenapa sebuah listing tidak mau live | [Jika gagal](/id/channels/going-live/#jika-gagal) |
 | Membalas tamu yang menulis lewat LINE | [LINE Official Account](/id/channels/line/) |
+| Membiarkan marketplace mitra memesan properti saya, atau menjawab permintaannya | [Mitra Santara AI](/id/channels/partners/) |
 
 ## Properti dan kamar
 
@@ -156,6 +158,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Menambahkan halaman privasi, syarat, dan pembatalan | **Buat halaman awal** — [Halaman legal](/id/setup/booking-site/#halaman-legal) |
 | Memilih tautan di menu situs saya | Panel **Navigasi** — [Navigasi](/id/setup/booking-site/#navigasi) |
 | Menyetujui sendiri menginap satu malam akhir pekan atau rombongan besar | [Penyaringan tamu](/id/setup/booking-site-requests/#penyaringan-tamu) |
+| Menambahkan tur virtual listing ke situs saya | [Tur virtual](/id/setup/booking-site/#tur-virtual) |
 
 ## Uang dan laporan
 
@@ -197,6 +200,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Masuk tanpa kata sandi | **Kirim kode masuk lewat email** — [Masuk dengan kode](/id/setup/account/#masuk-dengan-kode) |
 | Meminta Santi menyiapkan pesan pada momen penting masa inap | [Pesan terjadwal](/id/setup/workspace/#pesan-terjadwal) |
 | Menghentikan Santi membuat tiket dari pesan tamu | [Tiket dari pesan tamu](/id/setup/workspace/#tiket-dari-pesan-tamu) |
+| Masuk dengan akun Google saya | [Masuk dengan Google](/id/setup/account/#masuk-dengan-google) |
 
 ## Penagihan
 

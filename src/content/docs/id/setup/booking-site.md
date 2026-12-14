@@ -188,6 +188,25 @@ sendiri: **Tambah tautan**, beri **Teks tautan**, dan pilih **Menuju ke** — **
 blog**, sebuah **Halaman**, sebuah **Properti** atau **URL eksternal**, bisa dibuka di tab baru.
 Maksimal 8 tautan. **Kembali ke otomatis** memulihkan menu otomatis.
 
+## Tur virtual
+
+**Tur virtual** mengubah foto listing menjadi tur yang bisa dijelajahi tamu sebelum memesan. Setiap
+bingkai adalah foto asli Anda. Kartunya ada di tab **Pengaturan**, satu baris per listing di situs.
+
+1. **Buat tur** — listing perlu minimal 3 foto. Pembuatannya sekitar dua menit; Anda boleh
+   meninggalkan halaman.
+2. **Tinjau & terbitkan** — AI sudah mengelompokkan foto menjadi ruang dan menulis keterangan untuk
+   masing-masing. Ganti nama ruang, ubah **Keterangan**, naikkan atau turunkan, sembunyikan ruang atau
+   satu foto, lalu **Simpan**. **Pratinjau** menampilkannya seperti yang akan dilihat tamu.
+3. **Terbitkan**. Sebelum ini tamu tidak melihat apa pun. Minimal satu ruang harus ditampilkan.
+
+Setelah **Tayang**, halaman listing di situs Anda punya tombol **Jelajahi**; tur berakhir dengan kartu
+yang membawa tamu kembali ke panel pemesanan. **Batalkan terbit** menurunkannya lagi.
+
+Bila nanti foto listing berubah, barisnya menunjukkan **Foto berubah**. **Buat ulang dari foto baru**
+membuat versi baru: perubahan keterangan dan urutan diganti, dan tur yang tayang tetap aktif sampai
+Anda menerbitkan yang baru.
+
 ## Detail kontak
 
 Ditampilkan di bagian kontak dan footer. Alamat menautkan ke Maps; Santara AI tidak pernah menyematkan

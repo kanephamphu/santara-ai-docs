@@ -183,6 +183,26 @@ lists every page marked **Link in the top nav**. **Custom links** lets you build
 **Listing** or an **External URL**, optionally opened in a new tab. Up to 8 links. **Back to
 automatic** returns to the automatic menu.
 
+## Virtual walkthrough
+
+A **Virtual walkthrough** turns a listing's photos into a tour guests step through before they book.
+Every frame is one of your real photos. The card is on the **Setup** tab, one row per listing on
+the site.
+
+1. **Create walkthrough** — the listing needs at least 3 photos. Building takes about two minutes;
+   you can leave the page.
+2. **Review & publish** — AI has sorted the photos into spaces and written a caption for each. Rename
+   a space, change its **Caption**, move it up or down, hide a space or a single photo, then
+   **Save**. **Preview** shows it as a guest will see it.
+3. **Publish**. Nothing is shown to guests before this. You need at least one space showing.
+
+Once it is **Live**, the listing's page on your site has a **Walk through** button; the tour ends on
+a card that takes the guest back to the booking panel. **Unpublish** takes it down again.
+
+If you change the listing's photos later, the row says **Photos changed**. **Rebuild from new
+photos** makes a fresh build: your caption and order edits are replaced, and the live tour stays up
+until you publish the new one.
+
 ## Contact details
 
 Shown in the contact section and the footer. The address links to Maps; Santara AI never embeds a map

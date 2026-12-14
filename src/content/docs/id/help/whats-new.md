@@ -14,6 +14,16 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### Masuk dengan Google, tur virtual, mitra dan promosi Airbnb
+
+- **[Masuk dengan Google](/id/setup/account/#masuk-dengan-google)** — tanpa kata sandi atau kode.
+- **[Tur virtual](/id/setup/booking-site/#tur-virtual)**: ubah foto listing menjadi tur yang bisa
+  dijelajahi tamu di situs booking Anda.
+- **[Mitra Santara AI](/id/channels/partners/)**: biarkan marketplace mitra memesan properti Anda, dan
+  jawab permintaan dari mitra seperti RUDI di Pesan.
+- **[Promosi Airbnb](/id/money/pricing/#promosi-airbnb)**: aktifkan atau matikan promosi bawaan Airbnb
+  dan matikan pada tanggal pilihan, dari layar Harga.
+
 ### Diskon situs booking, penyaringan tamu, LINE dan pengaturan lainnya
 
 - **Situs booking**: diskon otomatis dan [kode promo](/id/setup/booking-site/#diskon-dan-kode-promo),

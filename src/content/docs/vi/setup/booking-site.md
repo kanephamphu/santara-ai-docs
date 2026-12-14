@@ -184,6 +184,26 @@ liệt kê mọi trang có bật **Liên kết ở thanh điều hướng**. **L
 **Trang**, một **Chỗ nghỉ** hoặc **URL bên ngoài**, có thể mở trong tab mới. Tối đa 8 liên kết. **Về chế
 độ tự động** quay lại menu tự động.
 
+## Tham quan ảo
+
+**Tham quan ảo** biến ảnh của một chỗ nghỉ thành chuyến tham quan để khách bước qua trước khi đặt.
+Mọi khung hình đều là ảnh thật của bạn. Thẻ này nằm ở tab **Thiết lập**, mỗi chỗ nghỉ trên website
+một dòng.
+
+1. **Tạo tham quan** — chỗ nghỉ cần ít nhất 3 ảnh. Việc tạo mất khoảng hai phút; bạn có thể rời
+   trang.
+2. **Duyệt & xuất bản** — AI đã xếp ảnh thành các không gian và viết chú thích cho từng không gian.
+   Đổi tên, sửa **Chú thích**, đưa lên hoặc xuống, ẩn một không gian hay một ảnh, rồi **Lưu**. **Xem
+   trước** cho thấy đúng như khách sẽ thấy.
+3. **Xuất bản**. Trước bước này khách không thấy gì. Phải có ít nhất một không gian đang hiện.
+
+Khi **Đang hiển thị**, trang chỗ nghỉ trên website có nút **Tham quan**; chuyến tham quan kết thúc bằng
+một thẻ đưa khách về khung đặt phòng. **Ẩn** để gỡ xuống.
+
+Nếu sau đó bạn đổi ảnh của chỗ nghỉ, dòng đó báo **Ảnh đã đổi**. **Tạo lại từ ảnh mới** tạo bản mới:
+các chỉnh sửa chú thích và thứ tự bị thay thế, còn bản đang hiển thị vẫn giữ nguyên cho tới khi bạn
+xuất bản bản mới.
+
 ## Thông tin liên hệ
 
 Hiển thị ở mục liên hệ và chân trang. Địa chỉ dẫn tới Maps; Santara AI không bao giờ nhúng iframe bản đồ do
