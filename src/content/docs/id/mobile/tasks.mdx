@@ -5,19 +5,19 @@ sidebar:
   order: 4
 ---
 
-Tab **Tasks (Tugas)** adalah tempat tim pembersihan dan pemeliharaan memeriksa daftar tugas untuk hari ini dan besok. Layar ini dibagi menjadi 3 area utama (tab) untuk manajemen yang mudah:
+Tab **Tasks (Tugas)** adalah tempat tim pembersihan dan pemeliharaan memeriksa daftar tugas hari ini. Manajer melihat tiga tab — **Pembersihan**, **Masalah**, dan **Petugas default**; petugas kebersihan melihat **Pembersihan** dan **Masalah**; teknisi dan sopir hanya melihat masalah mereka, tanpa tab:
 
 ## 1. Cleans (Pembersihan)
 
 Berdasarkan jadwal kedatangan/keberangkatan tamu, sistem akan secara otomatis membuat Tugas Pergantian (Turnover) sebelum tanggal checkout.
 
-Di bagian atas, tiga angka merangkum hari itu: **Perlu dibersihkan hari ini**, **Belum ditugaskan**, dan **Selesai hari ini**. Di bawahnya, persempit daftar:
+**Pembersihan** hanya menampilkan pembersihan hari ini. Manajer melihat tiga angka di bagian atas: **Perlu dibersihkan hari ini**, **Belum ditugaskan** (setiap pembersihan mulai hari ini yang masih belum ada petugasnya), dan **Selesai hari ini**. Ketuk **Belum ditugaskan** untuk menampilkan hanya pembersihan itu, atau angka lain untuk menampilkan semuanya lagi. Di bawahnya, persempit daftar:
 
-- **Waktu** — hari yang sedang Anda lihat, seperti **Hari ini**.
+- **Waktu** — selalu **Hari ini**.
 - **Per hari** atau **Per gedung** — kelompokkan pembersihan menurut tanggal atau properti.
 - **Belum ditugaskan** — tampilkan hanya pembersihan yang belum ada petugasnya.
 
-Setiap kartu menunjukkan kamar, properti, dan tamu, jenis pembersihan (**Bersih setelah check-out** setelah tamu pergi, atau **Persiapan saja** sebelum tamu tiba), dan statusnya, seperti **Menunggu petugas kebersihan**. Pilih petugas langsung dari kartu, lalu gunakan tiga tombol di sebelahnya:
+Setiap kartu menunjukkan kamar, properti, dan tamu, jenis pembersihan (**Bersih setelah check-out** setelah tamu pergi, **Pembersihan penuh** saat satu tamu pergi dan tamu berikutnya tiba, atau **Persiapan saja** sebelum tamu tiba), dan statusnya, seperti **Menunggu petugas kebersihan**. Manajer memilih petugas langsung dari kartu; yang lain melihat siapa yang mengerjakannya. Lalu gunakan tiga tombol di sebelahnya:
 
 - **✓ Tandai selesai** — ketuk saat kamar sudah beres. Tombolnya lalu berbunyi **Selesai · Batalkan**, kalau-kalau Anda salah ketuk.
 - **📷 Tambah foto** — membuka **Bukti & catatan**, tempat Anda melampirkan foto dan catatan sebagai bukti pembersihan. Setiap tugas dapat memiliki **hingga 10 foto** (PNG, JPEG, WebP, atau GIF, masing-masing maks. 5 MB). Foto tidak wajib, tetapi menyelesaikan pertanyaan di kemudian hari.
@@ -31,7 +31,9 @@ Petugas kebersihan hanya melihat pembersihan yang ditugaskan kepadanya.
 
 Tab ini mengelola tiket masalah pemeliharaan. Jika tamu mengeluh atau staf melihat bola lampu putus atau AC rusak, mereka dapat membuka Issue (Masalah) langsung di aplikasi.
 
-Ketuk **Tiket baru** untuk membukanya: judul, **Kategori** (Keluhan, Perawatan, Antar-jemput bandara, atau Lainnya), **Prioritas** (Rendah sampai Mendesak), penanggung jawab, tenggat, dan rentang jadwal opsional. Tiket bergerak melalui **Perlu dikerjakan**, **Sedang dikerjakan**, **Selesai**, dan **Dibatalkan**; beralih antara **Papan** dan **Daftar**, dan saring dengan **Cari tiket**, **Semua prioritas**, dan **Terlambat**. Tiket yang lewat tenggat menunjukkan keterlambatannya, seperti **Telat 1 hr**, dengan tanggal berwarna merah. Buka tiket untuk mengubah statusnya, melihat **Riwayat**-nya, atau ketuk **Buat detail dengan AI** untuk rencana penyelesaian. Selengkapnya di halaman web: [Masalah (tiket)](/id/daily/tickets/).
+Ketuk **Tiket baru** untuk membukanya (sopir tidak bisa): **Apa yang perlu dikerjakan?**, kategori (**Keluhan**, **Perawatan**, **Kebersihan**, **Akses masuk**, **Lainnya**, atau **Antar-jemput bandara**), **Properti · Unit**, **Siapa yang mengerjakan**, **Selesai sebelum** (**Hari ini** atau **Besok**; antar-jemput bandara meminta **Waktu penjemputan** sebagai gantinya), dan **Seberapa mendesak** (Rendah sampai Mendesak). **Tambah catatan atau tandai di kalender** menambahkan deskripsi dan rentang jadwal. Lalu ketuk **Buat tiket**.
+
+Tiket bergerak melalui **Perlu dikerjakan**, **Sedang dikerjakan**, **Selesai**, dan **Dibatalkan**. **Papan** punya kolom untuk tiga yang pertama, dengan tiket yang dibatalkan di balik **Tampilkan dibatalkan**; **Daftar** menyimpan tiket selesai dan dibatalkan di balik **Tampilkan yang selesai & dibatalkan**. Beralih antara **Papan** dan **Daftar**, dan saring dengan **Cari tiket**, **Semua prioritas**, dan **Terlambat**. Tiket yang lewat tenggat menunjukkan keterlambatannya, seperti **Telat 1 hr**, dengan tanggal berwarna merah. Buka tiket untuk **Mulai**, **Tandai selesai**, atau **Buka lagi** (manajer dan orang yang ditugaskan), melihat **Riwayat**-nya, atau ketuk **Buat detail dengan AI** untuk rencana penyelesaian. Selengkapnya di halaman web: [Masalah (tiket)](/id/daily/tickets/).
 
 ![Manajemen Masalah dan Pemeliharaan](/screens/id/issues.id.png)
 
