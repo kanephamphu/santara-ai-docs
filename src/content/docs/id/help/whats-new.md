@@ -14,6 +14,20 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### Diskon situs booking, penyaringan tamu, LINE dan pengaturan lainnya
+
+- **Situs booking**: diskon otomatis dan [kode promo](/id/setup/booking-site/#diskon-dan-kode-promo),
+  [penyaringan tamu](/id/setup/booking-site-requests/#penyaringan-tamu) yang mengirim pemesanan instan
+  pilihan ke Anda untuk disetujui, [halaman legal](/id/setup/booking-site/#halaman-legal) dengan sekali
+  klik, dan menu [navigasi](/id/setup/booking-site/#navigasi) Anda sendiri.
+- **[LINE Official Account](/id/channels/line/)**: chat tamu di LINE masuk ke Pesan.
+- **[Seluruh tempat](/id/setup/properties/#seluruh-tempat)**: jual bangunan per kamar sekaligus sebagai
+  satu tempat utuh, tanpa terjual dua kali.
+- **Pengaturan workspace**: [pesan terjadwal](/id/setup/workspace/#pesan-terjadwal) yang disiapkan Santi
+  pada momen penting masa inap, dan sakelar [tiket dari pesan tamu](/id/setup/workspace/#tiket-dari-pesan-tamu).
+- **[Masuk dengan kode](/id/setup/account/#masuk-dengan-kode)** yang dikirim ke email, alih-alih kata
+  sandi.
+
 ### Permintaan Airbnb di kotak masuk, memindahkan masa inap, dan ekstra untuk tamu
 
 - **Permintaan dari Airbnb** kini tampil sebagai kartu di percakapan: setujui lebih dulu atau kirim

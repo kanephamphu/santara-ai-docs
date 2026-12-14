@@ -92,6 +92,13 @@ Pesan penguncian saat ini ditampilkan dalam bahasa Inggris meskipun sisa halaman
 Indonesia atau Vietnam. Artinya seperti yang dijelaskan di atas.
 :::
 
+## Masuk dengan kode
+
+Di halaman masuk, **Kirim kode masuk lewat email** mengirim kode enam digit ke kotak masuk Anda alih-alih
+meminta kata sandi. Email itu juga punya tombol untuk masuk dengan sekali ketuk. Kode berlaku 15 menit;
+**Kirim ulang kode** mengirim kode baru. Ini hanya berfungsi untuk akun yang emailnya sudah
+terverifikasi.
+
 ## Tetap masuk
 
 Sebuah sesi berlaku **30 hari** dan diperbarui selagi Anda memakai produk, jadi sehari-hari Anda

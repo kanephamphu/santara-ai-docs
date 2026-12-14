@@ -87,6 +87,31 @@ atau dimasukkan manual.
 Perubahan tanggal tidak mengirim email; itu muncul di [lonceng](#notifikasi). Hanya pemilik workspace
 atau admin yang bisa mematikan peringatan ini.
 
+### Tiket dari pesan tamu
+
+Kartu **Tiket** punya satu sakelar, **Buat tiket dari pesan tamu**. Saat aktif, Santi membaca setiap
+pesan tamu yang baru, membuat [tiket](/id/daily/tickets/) saat ada yang perlu diperbaiki, menambahkan
+pesan lanjutan ke tiket yang sama, dan menyarankan untuk menandainya selesai saat tamu bilang
+masalahnya sudah beres. Tidak ada yang ditutup tanpa tim Anda. Saat nonaktif, tiket hanya disarankan
+dari kata kunci sederhana di halaman Tiket.
+
+### Pesan terjadwal
+
+Saat Anda membuka percakapan tamu pada momen penting masa inap, Santi menyiapkan pesan untuk Anda
+tinjau. **Tidak pernah terkirim sendiri.** **Siapkan pesan terjadwal** adalah sakelar utamanya; di
+bawahnya, setiap momen punya sakelar sendiri:
+
+- **Konfirmasi pemesanan**
+- **3 hari sebelum tiba**
+- **Hari kedatangan**
+- **Sapaan hari ke-2**
+- **Pagi check-out**
+- **Permintaan ulasan**
+
+Saat mati, tidak ada pesan yang disiapkan, dan Anda menulis balasan sendiri seperti biasa.
+
+Hanya pemilik atau admin yang dapat mengubah kedua kartu ini.
+
 Ada juga **nama dan avatar** workspace — logo yang tampil di sidebar dan pemilih workspace, yang
 mencegah dua workspace terlihat identik sekilas.
 

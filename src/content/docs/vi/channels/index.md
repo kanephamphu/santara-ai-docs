@@ -52,6 +52,7 @@ Mọi kênh đều dùng chung lịch, giá và ràng buộc, và đều đưa v
 
 - **Tin nhắn khách.** Chỉ trả lời được trên **Airbnb, Booking.com và Expedia** — những kênh chuyển
   tin nhắn khách qua kết nối. Với kênh khác, hãy trả lời khách trong hộp thư của chính kênh đó.
+  Khách nhắn tới [LINE Official Account](/vi/channels/line/) của bạn cũng về cùng hộp thư.
 - **Đánh giá** được đưa về, và trả lời được, ở những kênh có chuyển đánh giá.
 
 ![Cài đặt → Kênh → Thêm kênh, trước khi kết nối bất cứ thứ gì: Các kênh khả dụng, có ô tìm kiếm và các bộ lọc Tất cả, OTA, Công cụ doanh thu, Nhắn tin, và nút Kết nối trên mỗi ô.](/screens/channels.vi.png)

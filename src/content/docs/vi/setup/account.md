@@ -91,6 +91,12 @@ Thông báo khóa hiện đang hiển thị bằng tiếng Anh ngay cả khi ph�
 tiếng Việt hoặc tiếng Indonesia. Nghĩa của nó đúng như mô tả ở trên.
 :::
 
+## Đăng nhập bằng mã
+
+Ở trang đăng nhập, **Gửi mã đăng nhập qua email** gửi mã sáu chữ số vào hộp thư của bạn thay vì hỏi
+mật khẩu. Email cũng có nút để đăng nhập chỉ với một lần bấm. Mã có hiệu lực 15 phút; **Gửi lại mã**
+gửi mã mới. Cách này chỉ dùng được với tài khoản đã xác minh email.
+
 ## Duy trì đăng nhập
 
 Một phiên kéo dài **30 ngày** và tự gia hạn khi bạn dùng sản phẩm, nên hằng ngày bạn không bị hỏi

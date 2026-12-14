@@ -50,7 +50,8 @@ Untuk tiap listing:
   - **Properti yang sudah ada** — lalu pilih **Kamar yang mana?**, jika properti itu punya lebih
     dari satu kamar. Gunakan ini bila beberapa listing Airbnb adalah kamar-kamar dari vila yang
     sama. Bila sebuah listing tampak seperti properti yang sudah Anda punya, Santara AI
-    menyarankannya — tekan **Pakai** untuk menerimanya.
+    menyarankannya — tekan **Pakai** untuk menerimanya. Listing yang menyewakan seluruh bangunan
+    masuk ke **Seluruh tempat (semua kamar)** — lihat [Seluruh tempat](/id/setup/properties/#seluruh-tempat).
 - Listing yang sudah terhubung di tempat lain ditandai *sudah terhubung* dan tidak bisa dipilih dua
   kali.
 

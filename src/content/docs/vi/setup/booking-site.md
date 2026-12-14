@@ -105,6 +105,28 @@ kết quả đúng như khách sẽ thấy.
 **Ghi đè theo từng chỗ ở** thay đổi một hoặc vài nhóm trên cho riêng một chỗ ở; nhóm nào để *Kế thừa
 cài đặt trang* sẽ theo cài đặt chung của website.
 
+### Giảm giá và mã khuyến mãi
+
+**Giảm giá tự động** được trừ vào tiền phòng trên trang đặt phòng mà khách không cần làm gì. Nếu một
+lượt ở đủ điều kiện nhiều mức, chỉ áp dụng mức lớn nhất.
+
+- **Giảm giá ở dài ngày** — ở từ số đêm nào đó trở lên được giảm mức nào đó. **Thêm mức giảm ở dài
+  ngày** để có nhiều mức.
+- **Giảm giá đặt sớm** — cho lượt đặt trước ngày nhận phòng ít nhất bao nhiêu ngày.
+- **Giảm giá phút chót** — cho lượt đặt trong vòng bao nhiêu ngày trước ngày nhận phòng.
+- **Khách quay lại** — khách đã từng ở với bạn (cùng email, lượt ở đã kết thúc).
+
+**Mã khuyến mãi** là mã khách nhập khi thanh toán. **Tạo mã** hỏi **Mã**, **Kiểu giảm** (**% giảm**
+hoặc **Giảm số tiền**, tính theo tiền tệ của từng chỗ ở) và **Giá trị**; **Số đêm tối thiểu**, **Nhận
+phòng từ**, **Nhận phòng đến** và **Số lần dùng tối đa** là không bắt buộc. Mã chỉ trừ vào tiền phòng
+— không trừ phí dọn dẹp, phí khác hay thuế. **Tạm dừng** ngưng một mã, **Bật lại** dùng lại, và xóa
+một mã không ảnh hưởng tới các lượt đặt đã dùng nó. Danh sách cho biết mỗi mã đã được dùng bao nhiêu
+lần.
+
+**Mã khuyến mãi được cộng thêm vào các mức giảm này** quyết định mã có cộng dồn với giảm giá tự động
+hay không. Khi tắt, khách được mức lớn hơn. Bạn cũng có thể gửi mã trong một
+[chiến dịch email cho khách](/vi/daily/guest-campaigns/).
+
 ## Ngôn ngữ
 
 Trong trình chỉnh sửa trực quan, **Cài đặt khác → Ngôn ngữ & bản dịch** chọn những ngôn ngữ khách có
@@ -144,7 +166,23 @@ Viết bài và trang độc lập trong trình soạn nội dung, bằng các k
 hàng, cột ngăn bằng `|`), đường phân cách. Cho phép `<strong>`, `<em>` và liên kết nội dòng.
 
 **Bản nháp vẫn riêng tư cho tới khi bạn xuất bản.** Mỗi trang có phần tóm tắt SEO riêng — hãy điền, nếu
-không công cụ tìm kiếm sẽ lấy bất cứ gì nó nhặt được.
+không công cụ tìm kiếm sẽ lấy bất cứ gì nó nhặt được. **Liên kết ở thanh điều hướng** và **Liên kết ở
+chân trang** quyết định trang được liên kết ở đâu.
+
+### Trang pháp lý
+
+**Pháp lý** chứa các trang bảo mật, điều khoản và hủy đặt, được liên kết từ chân trang. **Tạo trang
+khởi đầu** tạo những trang còn thiếu — *Privacy Policy*, *Terms & Conditions* và *Cancellation
+Policy* — dưới dạng bản nháp với nội dung mẫu bằng tiếng Anh. Hãy viết lại cho đúng cách bạn thật sự
+vận hành, rồi xuất bản.
+
+### Điều hướng
+
+Các liên kết ở đầu trang được đặt trong bảng **Điều hướng** của trình chỉnh sửa trực quan. **Tự động**
+liệt kê mọi trang có bật **Liên kết ở thanh điều hướng**. **Liên kết tùy chỉnh** để bạn tự dựng menu:
+**Thêm liên kết**, đặt **Nhãn liên kết**, và chọn **Dẫn tới** — **Trang chủ**, **Trang blog**, một
+**Trang**, một **Chỗ nghỉ** hoặc **URL bên ngoài**, có thể mở trong tab mới. Tối đa 8 liên kết. **Về chế
+độ tự động** quay lại menu tự động.
 
 ## Thông tin liên hệ
 

@@ -14,6 +14,20 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Giảm giá website đặt phòng, sàng lọc khách, LINE và các cài đặt khác
+
+- **Website đặt phòng**: giảm giá tự động và [mã khuyến mãi](/vi/setup/booking-site/#giảm-giá-và-mã-khuyến-mãi),
+  [sàng lọc khách](/vi/setup/booking-site-requests/#sàng-lọc-khách) để gửi những lượt đặt ngay bạn chọn
+  về cho bạn duyệt, [trang pháp lý](/vi/setup/booking-site/#trang-pháp-lý) tạo bằng một nút, và menu
+  [điều hướng](/vi/setup/booking-site/#điều-hướng) của riêng bạn.
+- **[LINE Official Account](/vi/channels/line/)**: tin nhắn của khách trên LINE về mục Tin nhắn.
+- **[Nguyên căn](/vi/setup/properties/#nguyên-căn)**: bán một tòa nhà theo từng phòng lẫn nguyên căn mà
+  không bị bán hai lần.
+- **Cài đặt workspace**: [tin nhắn theo thời điểm](/vi/setup/workspace/#tin-nhắn-theo-thời-điểm) do Santi
+  soạn sẵn ở các thời điểm quan trọng của kỳ ở, và công tắc
+  [phiếu xử lý từ tin nhắn của khách](/vi/setup/workspace/#phiếu-xử-lý-từ-tin-nhắn-của-khách).
+- **[Đăng nhập bằng mã](/vi/setup/account/#đăng-nhập-bằng-mã)** gửi qua email, thay cho mật khẩu.
+
 ### Yêu cầu Airbnb trong hộp thư, dời lượt lưu trú, và dịch vụ thêm
 
 - **Yêu cầu từ Airbnb** giờ hiện thành một thẻ trên hội thoại: chấp thuận trước hoặc gửi ưu đãi đặc

@@ -124,6 +124,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melepas satu listing dari Santara AI | [Hapus satu listing](/id/channels/listings/#hapus-satu-listing) |
 | Menghentikan sinkronisasi sepenuhnya | [Putuskan sebuah akun](/id/channels/listings/#putuskan-sebuah-akun) |
 | Tahu kenapa sebuah listing tidak mau live | [Jika gagal](/id/channels/going-live/#jika-gagal) |
+| Membalas tamu yang menulis lewat LINE | [LINE Official Account](/id/channels/line/) |
 
 ## Properti dan kamar
 
@@ -139,6 +140,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Membiarkan tamu melihat kode pintu tanpa mengirimkannya | [Cara tamu mengonfirmasi pemesanan](/id/setup/guidebook/#cara-tamu-mengonfirmasi-pemesanan) |
 | Menghentikan stiker yang hilang atau difoto orang | [Ganti kodenya](/id/setup/guidebook/#stiker-qr) |
 | Merekomendasikan restoran dan tempat wisata di sekitar properti | [Tempat sekitar](/id/setup/guidebook/#tempat-sekitar) — AI bisa membuat drafnya |
+| Menjual bangunan per kamar sekaligus sebagai satu tempat utuh | [Seluruh tempat](/id/setup/properties/#seluruh-tempat) |
 
 ## Booking langsung
 
@@ -150,6 +152,10 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Melihat siapa yang mengisi formulir kontak | [Pertanyaan](/id/setup/booking-site-requests/#pertanyaan) |
 | Mengembalikan dana booking langsung | **Refund sesuai kebijakan** atau **Refund penuh** pada booking itu — [Uang](/id/setup/booking-site-requests/#uang) |
 | Menulis halaman atau tulisan blog untuk situs | [Halaman dan tulisan blog](/id/setup/booking-site/#halaman-dan-tulisan-blog) |
+| Memberi tamu kode promo atau diskon menginap lama | Tab **Harga** di Situs Booking — [Diskon dan kode promo](/id/setup/booking-site/#diskon-dan-kode-promo) |
+| Menambahkan halaman privasi, syarat, dan pembatalan | **Buat halaman awal** — [Halaman legal](/id/setup/booking-site/#halaman-legal) |
+| Memilih tautan di menu situs saya | Panel **Navigasi** — [Navigasi](/id/setup/booking-site/#navigasi) |
+| Menyetujui sendiri menginap satu malam akhir pekan atau rombongan besar | [Penyaringan tamu](/id/setup/booking-site-requests/#penyaringan-tamu) |
 
 ## Uang dan laporan
 
@@ -188,6 +194,9 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Menghapus akun saya | Masuk di [santara.ai/delete-account](https://www.santara.ai/delete-account/?lang=id) — [Menghapus akun Anda](/id/setup/account/#menghapus-akun-anda) |
 | Mendapatkan aplikasi seluler | App Store untuk iPhone dan iPad, Google Play untuk Android — [Aplikasinya](/id/setup/mobile/#aplikasinya) |
 | Menjalankan dua portofolio yang tidak boleh tercampur | Dua workspace — [Berpindah workspace](/id/setup/workspace/#berpindah-workspace) |
+| Masuk tanpa kata sandi | **Kirim kode masuk lewat email** — [Masuk dengan kode](/id/setup/account/#masuk-dengan-kode) |
+| Meminta Santi menyiapkan pesan pada momen penting masa inap | [Pesan terjadwal](/id/setup/workspace/#pesan-terjadwal) |
+| Menghentikan Santi membuat tiket dari pesan tamu | [Tiket dari pesan tamu](/id/setup/workspace/#tiket-dari-pesan-tamu) |
 
 ## Penagihan
 

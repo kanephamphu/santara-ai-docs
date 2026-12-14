@@ -124,6 +124,7 @@ không phải câu trả lời chung chung.
 | Gỡ một listing khỏi Santara AI | [Xóa một listing](/vi/channels/listings/#xóa-một-listing) |
 | Ngừng đồng bộ hoàn toàn | [Ngắt một tài khoản](/vi/channels/listings/#ngắt-một-tài-khoản) |
 | Biết vì sao một listing không chạy được | [Nếu không thành công](/vi/channels/going-live/#nếu-không-thành-công) |
+| Trả lời khách nhắn qua LINE | [LINE Official Account](/vi/channels/line/) |
 
 ## Bất động sản và phòng
 
@@ -139,6 +140,7 @@ không phải câu trả lời chung chung.
 | Cho khách xem mã cửa mà không phải nhắn tin | [Khách xác nhận đặt phòng thế nào](/vi/setup/guidebook/#khách-xác-nhận-đặt-phòng-thế-nào) |
 | Vô hiệu một nhãn bị mất hoặc bị chụp lại | [Đổi mã](/vi/setup/guidebook/#mã-qr-dán-phòng) |
 | Gợi ý nhà hàng và điểm tham quan gần chỗ ở | [Địa điểm gợi ý](/vi/setup/guidebook/#địa-điểm-gợi-ý) — AI có thể soạn nháp |
+| Bán một tòa nhà theo từng phòng lẫn nguyên căn | [Nguyên căn](/vi/setup/properties/#nguyên-căn) |
 
 ## Đặt phòng trực tiếp
 
@@ -150,6 +152,10 @@ không phải câu trả lời chung chung.
 | Xem ai đã điền biểu mẫu liên hệ | [Câu hỏi](/vi/setup/booking-site-requests/#câu-hỏi) |
 | Hoàn tiền một lượt đặt trực tiếp | **Hoàn tiền theo chính sách** hoặc **Hoàn tiền toàn bộ** trên lượt đặt — [Tiền](/vi/setup/booking-site-requests/#tiền) |
 | Viết một trang hoặc bài blog cho website | [Trang và bài blog](/vi/setup/booking-site/#trang-và-bài-blog) |
+| Tặng khách mã khuyến mãi hoặc giảm giá ở dài ngày | Tab **Giá** của website đặt phòng — [Giảm giá và mã khuyến mãi](/vi/setup/booking-site/#giảm-giá-và-mã-khuyến-mãi) |
+| Thêm trang bảo mật, điều khoản và hủy đặt | **Tạo trang khởi đầu** — [Trang pháp lý](/vi/setup/booking-site/#trang-pháp-lý) |
+| Chọn các liên kết trên menu của website | Bảng **Điều hướng** — [Điều hướng](/vi/setup/booking-site/#điều-hướng) |
+| Tự duyệt khách ở một đêm cuối tuần hoặc nhóm đông | [Sàng lọc khách](/vi/setup/booking-site-requests/#sàng-lọc-khách) |
 
 ## Tiền và báo cáo
 
@@ -188,6 +194,9 @@ không phải câu trả lời chung chung.
 | Xóa tài khoản của tôi | Đăng nhập tại [santara.ai/delete-account](https://www.santara.ai/delete-account/?lang=vi) — [Xóa tài khoản](/vi/setup/account/#xóa-tài-khoản) |
 | Tải ứng dụng di động | App Store cho iPhone và iPad, Google Play cho Android — [Ứng dụng](/vi/setup/mobile/#ứng-dụng) |
 | Chạy hai danh mục không được lẫn nhau | Hai workspace — [Chuyển workspace](/vi/setup/workspace/#chuyển-workspace) |
+| Đăng nhập không cần mật khẩu | **Gửi mã đăng nhập qua email** — [Đăng nhập bằng mã](/vi/setup/account/#đăng-nhập-bằng-mã) |
+| Để Santi soạn sẵn tin nhắn vào các thời điểm của kỳ ở | [Tin nhắn theo thời điểm](/vi/setup/workspace/#tin-nhắn-theo-thời-điểm) |
+| Không để Santi tạo phiếu xử lý từ tin nhắn của khách | [Phiếu xử lý từ tin nhắn của khách](/vi/setup/workspace/#phiếu-xử-lý-từ-tin-nhắn-của-khách) |
 
 ## Thanh toán
 

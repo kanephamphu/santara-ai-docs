@@ -124,6 +124,7 @@ than in general.
 | Take one listing off Santara AI | [Remove one listing](/channels/listings/#remove-one-listing) |
 | Stop syncing entirely | [Disconnect an account](/channels/listings/#disconnect-an-account) |
 | Find out why a listing will not go live | [If it does not work](/channels/going-live/#if-it-does-not-work) |
+| Answer guests who write on LINE | [LINE Official Account](/channels/line/) |
 
 ## Properties and rooms
 
@@ -139,6 +140,7 @@ than in general.
 | Let a guest see the door code without messaging it | [How a guest confirms their booking](/setup/guidebook/#how-a-guest-confirms-their-booking) |
 | Stop a lost or photographed sticker from working | [Replace its code](/setup/guidebook/#qr-stickers) |
 | Recommend restaurants and sights near the property | [Local places](/setup/guidebook/#local-places) — AI can draft them |
+| Sell a building both room by room and as a whole | [The whole place](/setup/properties/#the-whole-place) |
 
 ## Direct bookings
 
@@ -150,6 +152,10 @@ than in general.
 | See who used the contact form | [Enquiries](/setup/booking-site-requests/#enquiries) |
 | Refund a direct booking | **Refund per policy** or **Refund in full** on the booking — [Money](/setup/booking-site-requests/#money) |
 | Write a page or a blog post for the site | [Pages and blog posts](/setup/booking-site/#pages-and-blog-posts) |
+| Give guests a promo code or a long-stay discount | **Pricing** tab of Booking Site — [Discounts and promo codes](/setup/booking-site/#discounts-and-promo-codes) |
+| Add privacy, terms and cancellation pages | **Generate starter pages** — [Legal pages](/setup/booking-site/#legal-pages) |
+| Choose the links in my site's menu | The **Navigation** panel — [Navigation](/setup/booking-site/#navigation) |
+| Approve weekend one-nighters or big groups myself | [Guest screening](/setup/booking-site-requests/#guest-screening) |
 
 ## Money and reporting
 
@@ -188,6 +194,9 @@ than in general.
 | Delete my account | Sign in at [santara.ai/delete-account](https://www.santara.ai/delete-account/) — [Deleting your account](/setup/account/#deleting-your-account) |
 | Get the mobile app | App Store for iPhone and iPad, Google Play for Android — [The app](/setup/mobile/#the-app) |
 | Run two portfolios that never mix | Two workspaces — [Switching workspaces](/setup/workspace/#switching-workspaces) |
+| Sign in without my password | **Email me a sign-in code** — [Signing in with a code](/setup/account/#signing-in-with-a-code) |
+| Have Santi prepare messages at key moments of a stay | [Timed messages](/setup/workspace/#timed-messages) |
+| Stop Santi opening tickets from guest messages | [Tickets from guest messages](/setup/workspace/#tickets-from-guest-messages) |
 
 ## Billing
 

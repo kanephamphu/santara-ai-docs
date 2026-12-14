@@ -13,6 +13,20 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Booking site discounts, guest screening, LINE and more settings
+
+- **Booking site**: automatic discounts and [promo codes](/setup/booking-site/#discounts-and-promo-codes),
+  [guest screening](/setup/booking-site-requests/#guest-screening) that sends chosen instant-book stays
+  to you for approval, one-click [legal pages](/setup/booking-site/#legal-pages), and your own
+  [navigation](/setup/booking-site/#navigation) menu.
+- **[LINE Official Account](/channels/line/)**: guest chats on LINE arrive in Messages.
+- **[The whole place](/setup/properties/#the-whole-place)**: sell a building room by room and as a
+  whole, without selling it twice.
+- **Workspace settings**: [timed messages](/setup/workspace/#timed-messages) that Santi prepares at key
+  moments of a stay, and a switch for [tickets from guest messages](/setup/workspace/#tickets-from-guest-messages).
+- **[Sign in with a code](/setup/account/#signing-in-with-a-code)** sent to your email, instead of your
+  password.
+
 ### Airbnb requests in the inbox, moving stays, and guest extras
 
 - **Airbnb requests** now arrive as a card on the thread: pre-approve or send a special offer on an

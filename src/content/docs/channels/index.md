@@ -54,7 +54,8 @@ and guests in. Two things differ by channel:
 
 - **Guest messages.** Replies go out on **Airbnb, Booking.com and Expedia** only — those are the
   channels that pass guest messaging through a connection. On any other channel, answer the
-  guest in that channel's own inbox.
+  guest in that channel's own inbox. Guests who write to your [LINE Official Account](/channels/line/) land in the
+  same inbox.
 - **Reviews** arrive, and can be answered, where the channel passes them on.
 
 ![Settings → Channels → Add a channel, before anything is connected: Available channels, with search and the All, OTAs, Revenue tools and Messaging filters, and Connect on every tile.](/screens/channels.en.png)

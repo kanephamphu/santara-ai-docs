@@ -107,6 +107,28 @@ sesuai kebijakan** nantinya — lihat [Pertanyaan dan permintaan booking](/id/se
 **Pengaturan khusus per properti** mengubah satu atau beberapa kelompok di atas untuk satu listing
 saja; yang dibiarkan *Ikuti pengaturan situs* mengikuti pengaturan situs.
 
+### Diskon dan kode promo
+
+**Diskon otomatis** dipotong dari harga malam di situs pemesanan tanpa tamu perlu melakukan apa pun.
+Jika menginap memenuhi lebih dari satu, hanya yang terbesar yang berlaku.
+
+- **Diskon menginap lama** — menginap minimal sekian malam mendapat potongan sekian. **Tambah diskon
+  menginap lama** untuk tingkat berikutnya.
+- **Diskon pesan awal** — untuk pemesanan minimal sekian hari sebelum check-in.
+- **Diskon menit terakhir** — untuk pemesanan dalam sekian hari sebelum check-in.
+- **Tamu yang kembali** — tamu yang pernah menginap dengan Anda (email sama, menginap sudah selesai).
+
+**Kode promo** adalah kode yang diketik tamu saat checkout. **Buat kode** meminta **Kode**, **Diskon**
+(**% potongan** atau **Potongan nominal**, dalam mata uang masing-masing listing) dan **Nilai**; **Min.
+malam**, **Check-in dari**, **Check-in sampai** dan **Maks. pemakaian** opsional. Kode hanya memotong
+harga malam — tidak pernah biaya kebersihan, biaya lain, atau pajak. **Jeda** menghentikan kode untuk
+sementara, **Aktifkan** menyalakannya lagi, dan menghapus kode tidak mengubah pemesanan yang sudah
+memakainya. Daftarnya menunjukkan berapa kali setiap kode dipakai.
+
+**Kode promo ditambahkan di atas diskon ini** menentukan apakah kode bisa digabung dengan diskon
+otomatis. Saat mati, tamu mendapat yang lebih besar. Kode juga bisa dikirim lewat
+[kampanye tamu](/id/daily/guest-campaigns/).
+
 ## Bahasa
 
 Di editor visual, **Pengaturan lain → Bahasa & terjemahan** memilih bahasa yang bisa dipakai tamu
@@ -148,7 +170,23 @@ Tulis artikel dan halaman mandiri di editor konten, dari blok: teks, gambar, tab
 baris, kolom dipisah `|`), pemisah. `<strong>`, `<em>`, dan tautan inline diizinkan.
 
 **Draf tetap privat sampai Anda menerbitkannya.** Tiap halaman punya ringkasan SEO sendiri — isilah,
-atau mesin pencari akan memakai apa pun yang bisa diambilnya.
+atau mesin pencari akan memakai apa pun yang bisa diambilnya. **Tautkan di navigasi atas** dan
+**Tautkan di footer** menentukan di mana halaman ditautkan.
+
+### Halaman legal
+
+**Legal** berisi halaman privasi, syarat, dan pembatalan, ditautkan dari footer. **Buat halaman awal**
+membuat yang belum ada — *Privacy Policy*, *Terms & Conditions* dan *Cancellation Policy* — sebagai
+draf dengan teks contoh berbahasa Inggris. Tulis ulang agar sesuai dengan cara Anda benar-benar
+beroperasi, lalu terbitkan.
+
+### Navigasi
+
+Tautan di header situs diatur di panel **Navigasi** pada editor visual. **Otomatis** menampilkan setiap
+halaman yang ditandai **Tautkan di navigasi atas**. **Tautan kustom** membiarkan Anda menyusun menu
+sendiri: **Tambah tautan**, beri **Teks tautan**, dan pilih **Menuju ke** — **Beranda**, **Halaman
+blog**, sebuah **Halaman**, sebuah **Properti** atau **URL eksternal**, bisa dibuka di tab baru.
+Maksimal 8 tautan. **Kembali ke otomatis** memulihkan menu otomatis.
 
 ## Detail kontak
 

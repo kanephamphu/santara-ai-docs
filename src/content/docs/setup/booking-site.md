@@ -105,6 +105,28 @@ the result as a guest would see it.
 **Per-listing overrides** change one or more of these groups for a single listing; anything left on
 *Inherit site setting* follows the site.
 
+### Discounts and promo codes
+
+**Automatic discounts** come off the nights on your booking site without the guest doing anything.
+If a stay qualifies for more than one, only the biggest applies.
+
+- **Long-stay discounts** — stays of at least so many nights get so much off. **Add long-stay
+  discount** for more tiers.
+- **Early-bird discount** — for stays booked at least so many days before check-in.
+- **Last-minute discount** — for stays booked within so many days of check-in.
+- **Returning guests** — guests who have stayed with you before (same email, a finished stay).
+
+**Promo codes** are codes guests type in at checkout. **Create code** asks for the **Code**, the
+**Discount** (**% off** or **Amount off**, in each listing's own currency) and its **Value**; **Min.
+nights**, **Check-in from**, **Check-in until** and **Max uses** are optional. A code comes off the
+nights only — never cleaning, fees or taxes. **Pause** stops a code for now, **Turn on** brings it
+back, and deleting one leaves the bookings that already used it alone. The list shows how often each
+has been used.
+
+**Promo codes add on top of these discounts** decides whether a code stacks with an automatic
+discount. Off, the guest gets whichever is bigger. A code can also go out in a
+[guest campaign](/daily/guest-campaigns/).
+
 ## Languages
 
 In the visual editor, **Other settings → Languages & translations** chooses the languages guests can
@@ -143,7 +165,23 @@ Write posts and standalone pages in the content editor, from blocks: text, image
 per line, columns separated by `|`), dividers. Inline `<strong>`, `<em>` and links are allowed.
 
 **Drafts stay private until you publish them.** Each page has its own SEO summary — add one, or
-search engines get whatever they can scrape.
+search engines get whatever they can scrape. **Link in the top nav** and **Link in the footer** decide
+where a page is linked.
+
+### Legal pages
+
+**Legal** holds your privacy, terms and cancellation pages, linked from the footer. **Generate starter
+pages** creates whichever of them is missing — *Privacy Policy*, *Terms & Conditions* and
+*Cancellation Policy* — as drafts with placeholder English text. Rewrite them to match how you
+actually operate, then publish.
+
+### Navigation
+
+The links in your site header are set in the visual editor's **Navigation** panel. **Automatic**
+lists every page marked **Link in the top nav**. **Custom links** lets you build the menu yourself:
+**Add link**, give it a **Label**, and choose what it **Links to** — **Home**, **Blog**, a **Page**, a
+**Listing** or an **External URL**, optionally opened in a new tab. Up to 8 links. **Back to
+automatic** returns to the automatic menu.
 
 ## Contact details
 

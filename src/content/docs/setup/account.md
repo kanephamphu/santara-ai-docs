@@ -93,6 +93,12 @@ The lockout message is currently shown in English even when the rest of the sign
 Indonesian or Vietnamese. It means what it says above.
 :::
 
+## Signing in with a code
+
+On the sign-in page, **Email me a sign-in code** sends a six-digit code to your inbox instead of
+asking for your password. The email also has a button that signs you in in one tap. The code lasts
+15 minutes; **Resend code** sends a new one. It only works for an account whose email is verified.
+
 ## Staying signed in
 
 A session lasts **30 days** and renews as you use the product, so day-to-day you are not asked to
