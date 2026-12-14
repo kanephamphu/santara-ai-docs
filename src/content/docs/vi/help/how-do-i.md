@@ -175,7 +175,7 @@ không phải câu trả lời chung chung.
 | Tắt những thông báo tôi không cần | [Thông báo](/vi/setup/workspace/#thông-báo) |
 | Kết nối ChatGPT hoặc Claude với workspace | [Kết nối ChatGPT, Claude hoặc Grok](/vi/help/ai-assistants/) |
 | Xóa tài khoản của tôi | Đăng nhập tại [santara.ai/delete-account](https://www.santara.ai/delete-account/?lang=vi) — [Xóa tài khoản](/vi/setup/account/#xóa-tài-khoản) |
-| Tải ứng dụng di động | App Store cho iPhone và iPad, Google Play cho Android — [Ứng dụng](/vi/setup/mobile/#ứng-dụng) |
+| Tải ứng dụng di động | [App Store](https://apps.apple.com/app/id6829604736) cho iPhone và iPad, [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) cho Android — [Ứng dụng](/vi/setup/mobile/#ứng-dụng) |
 | Chạy hai danh mục không được lẫn nhau | Hai workspace — [Chuyển workspace](/vi/setup/workspace/#chuyển-workspace) |
 
 ## Thanh toán

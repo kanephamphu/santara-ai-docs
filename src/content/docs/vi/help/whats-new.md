@@ -103,7 +103,8 @@ dụng các mức giá này** xuất bản chúng. Xem [Đồng bộ ngay](/vi/m
   [Thông báo](/vi/setup/workspace/#thông-báo).
 - **Tự xóa tài khoản** tại santara.ai/delete-account —
   [Xóa tài khoản](/vi/setup/account/#xóa-tài-khoản).
-- **Ứng dụng đã có trên App Store** cho iPhone và iPad, bên cạnh Google Play —
+- **Ứng dụng đã có trên [App Store](https://apps.apple.com/app/id6829604736)** cho iPhone và iPad, bên cạnh
+  [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) —
   [Trên điện thoại](/vi/setup/mobile/).
 
 ### Gặp Santi và đội AI Agents

@@ -100,7 +100,8 @@ share with other hosts. See [Plans and billing](/setup/billing/).
   [Notifications](/setup/workspace/#notifications).
 - **Delete your account yourself** at santara.ai/delete-account —
   [Deleting your account](/setup/account/#deleting-your-account).
-- **The app is on the App Store** for iPhone and iPad, as well as Google Play —
+- **The app is on the [App Store](https://apps.apple.com/app/id6829604736)** for iPhone and iPad, as well as
+  [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) —
   [On your phone](/setup/mobile/).
 
 ### Meet Santi and the AI Agents crew

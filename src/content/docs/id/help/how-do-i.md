@@ -175,7 +175,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Mematikan notifikasi yang tidak saya perlukan | [Notifikasi](/id/setup/workspace/#notifikasi) |
 | Menghubungkan ChatGPT atau Claude ke workspace saya | [Hubungkan ChatGPT, Claude, atau Grok](/id/help/ai-assistants/) |
 | Menghapus akun saya | Masuk di [santara.ai/delete-account](https://www.santara.ai/delete-account/?lang=id) — [Menghapus akun Anda](/id/setup/account/#menghapus-akun-anda) |
-| Mendapatkan aplikasi seluler | App Store untuk iPhone dan iPad, Google Play untuk Android — [Aplikasinya](/id/setup/mobile/#aplikasinya) |
+| Mendapatkan aplikasi seluler | [App Store](https://apps.apple.com/app/id6829604736) untuk iPhone dan iPad, [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) untuk Android — [Aplikasinya](/id/setup/mobile/#aplikasinya) |
 | Menjalankan dua portofolio yang tidak boleh tercampur | Dua workspace — [Berpindah workspace](/id/setup/workspace/#berpindah-workspace) |
 
 ## Penagihan
