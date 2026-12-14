@@ -7,6 +7,7 @@
  * an answer engine can quote this documentation correctly.
  */
 import Default from "@astrojs/starlight/components/Head.astro";
+import { faqPairs, firstCommitDate } from "../lib/structured-data";
 
 const locale = Astro.currentLocale ?? "en";
 const path = Astro.url.pathname.replace(/\/$/, "");
@@ -36,6 +37,51 @@ card.searchParams.set("eyebrow", EYEBROW[locale] ?? EYEBROW.en);
 card.searchParams.set("l", locale in EYEBROW ? locale : "en");
 card.searchParams.set("v", "2");
 const cardAlt = `${title} — ${EYEBROW[locale] ?? EYEBROW.en}`;
+
+/*
+ * Article + dates on every manual page (not the splash home pages, which are a site entrance,
+ * not an article), and FAQPage on pages written in the FAQ shape. See src/lib/structured-data.ts.
+ */
+const route = Astro.locals.starlightRoute;
+const isArticle = route.entry.data.template !== "splash";
+const modified = route.lastUpdated instanceof Date ? route.lastUpdated : undefined;
+const published = firstCommitDate(route.entry.filePath) ?? modified;
+const pageUrl = new URL(Astro.url.pathname, site).href;
+const publisher = { "@type": "Organization", name: "Santara AI", url: "https://www.santara.ai/", logo: "https://www.santara.ai/brand/santara-app-icon-512.png" };
+const faq = isArticle ? faqPairs(route.entry.body) : [];
+const graphs: Record<string, unknown>[] = isArticle
+  ? [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": `${pageUrl}#article`,
+        headline: title,
+        description: route.entry.data.description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        inLanguage: locale === "root" ? "en" : locale,
+        image: card.href,
+        ...(published ? { datePublished: published.toISOString() } : {}),
+        ...(modified ? { dateModified: modified.toISOString() } : {}),
+        author: publisher,
+        publisher,
+        isPartOf: { "@type": "WebSite", name: EYEBROW[locale] ?? EYEBROW.en, url: site },
+      },
+      ...(faq.length >= 2
+        ? [
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faq.map((item) => ({
+                "@type": "Question",
+                name: item.question,
+                acceptedAnswer: { "@type": "Answer", text: item.answer },
+              })),
+            },
+          ]
+        : []),
+    ]
+  : [];
 ---
 
 <Default><slot /></Default>
@@ -47,3 +93,6 @@ const cardAlt = `${title} — ${EYEBROW[locale] ?? EYEBROW.en}`;
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content={cardAlt} />
 <meta name="twitter:image" content={card.href} />
+{isArticle && published && <meta property="article:published_time" content={published.toISOString()} />}
+{isArticle && modified && <meta property="article:modified_time" content={modified.toISOString()} />}
+{graphs.map((graph) => <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, "\\u003c")} />)}
