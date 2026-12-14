@@ -44,7 +44,8 @@ language picker at the top. It is not listed by search engines.
 
 Everything on it comes from what you have already filled in: times, Wi-Fi and codes from
 [stay information](/setup/properties/#stay-information-wifi-door-codes-access), amenities from the
-room, and extras from your [upsell settings](/money/upsells/).
+room, offers from your [upsell settings](/money/upsells/), and paid add-ons from
+[Guest extras](/money/upsells/#guest-extras).
 
 ## How a guest confirms their booking
 

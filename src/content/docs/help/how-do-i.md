@@ -32,6 +32,7 @@ than in general.
 | --- | --- |
 | Block dates for maintenance or my own stay | Click or drag across the nights, then Selling → Closed — [Block or unblock dates](/daily/calendar/#block-or-unblock-dates) |
 | Stop selling a room for a season | Close the range in the calendar. **Do not disconnect the channel** |
+| Move a direct booking to other dates | Drag it on the calendar, then **Move stay** — [Moving a stay](/daily/calendar/#moving-a-stay) |
 | Open dates I closed by mistake | Select them again, Selling → Open — [Block or unblock dates](/daily/calendar/#block-or-unblock-dates) |
 | Understand why a night shows as unavailable | [Blocks that came from the channel](/daily/calendar/#blocks-that-came-from-the-channel) |
 | Sell two identical apartments as one listing | Set the room's unit count — [Availability and unit count](/daily/calendar/#availability-and-unit-count) |
@@ -63,6 +64,7 @@ than in general.
 | Cancel a booking | Same place — and cancel on the channel too if it came from one |
 | Find one stay fast when a guest phones | Press <kbd>⌘K</kbd> and paste the confirmation code — [Finding things](/help/finding-things/) |
 | Ask Santi about a booking | Hover over the stay on the calendar and press **Ask Santi** — [Reading it](/daily/calendar/#reading-it) |
+| See how many bookings and how much revenue are in view | Open **Numbers** below the Reservations list — [Numbers](/daily/bookings/#numbers) |
 | See everything about a repeat guest | [A guest's profile](/daily/guests/#a-guests-profile) |
 | Find the Guests page | Messages → **View guests** at the foot of the panel beside a thread — [Guests](/daily/guests/) |
 | See who is arriving, staying or needs me this week | [Current stays](/daily/guests/#current-stays) |
@@ -77,6 +79,7 @@ than in general.
 | I want to… | Do this |
 | --- | --- |
 | Reply to a guest | [Replying](/daily/messages/#replying) — the AI drafts, you send |
+| Pre-approve, send a special offer or accept an Airbnb request | The card above the thread — [Airbnb requests](/daily/messages/#airbnb-requests) |
 | Ask Santi about a guest thread | **Ask Santi** in the thread header — [The inbox](/daily/messages/#the-inbox) |
 | Clear the inbox in one go | **Mark all handled** above the list — [Clearing the list in one go](/daily/messages/#clearing-the-list-in-one-go) |
 | Turn off the new-message sound | Account menu → **Personal settings** → **Notifications on this device** → **Message sound** — [The sound](/daily/messages/#unread-the-tab-title-and-the-sound) |
@@ -89,6 +92,7 @@ than in general.
 | Review a guest on Airbnb | [Reviewing a guest (Airbnb)](/daily/reviews/#reviewing-a-guest-airbnb) — it cannot be undone |
 | Sell a late checkout or an extra night | [Upsells](/money/upsells/) |
 | Send all ready upsell offers at once | **Send all** on Upsells — [Sending several at once](/money/upsells/#sending-several-at-once) |
+| Sell airport pickups, breakfast or other extras | The **Extras** tab of Upsells — [Guest extras](/money/upsells/#guest-extras) |
 | Change upsell prices, times or the message | The **Settings** tab of Upsells — [Settings](/money/upsells/#settings) |
 
 ## Cleaning and maintenance

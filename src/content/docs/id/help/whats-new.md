@@ -14,6 +14,19 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### Permintaan Airbnb di kotak masuk, memindahkan masa inap, dan ekstra untuk tamu
+
+- **Permintaan dari Airbnb** kini tampil sebagai kartu di percakapan: setujui lebih dulu atau kirim
+  penawaran khusus untuk pertanyaan, terima atau tolak permintaan pemesanan, dengan harga Anda dan
+  bentrok kalender ditampilkan lebih dulu. Lihat
+  [Permintaan dari Airbnb](/id/daily/messages/#permintaan-dari-airbnb).
+- **Seret booking langsung** di kalender ke tanggal baru, atau seret ujungnya untuk mengubah durasi.
+  Lihat [Memindahkan masa inap](/id/daily/calendar/#memindahkan-masa-inap).
+- **Angka** di bawah daftar Reservasi merangkum masa inap yang tampil, per channel dan status, dengan
+  tren pendapatan. Lihat [Angka](/id/daily/bookings/#angka).
+- **Ekstra untuk tamu**: jual jemputan bandara, sarapan dan tambahan lain yang dipesan tamu dari buku
+  panduan. Lihat [Ekstra untuk tamu](/id/money/upsells/#ekstra-untuk-tamu).
+
 ### Penyiapan terpandu, Santi di setiap langkah, dan Academy
 
 Workspace baru kini dibuka di penyiapan terpandu: menanyakan situs pemesanan yang Anda pakai dan

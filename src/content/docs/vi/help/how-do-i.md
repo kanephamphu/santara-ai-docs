@@ -32,6 +32,7 @@ không phải câu trả lời chung chung.
 | --- | --- |
 | Khóa ngày để sửa chữa hoặc tự ở | Bấm hoặc kéo qua các đêm, rồi ở mục Mở bán chọn Đã đóng — [Khóa hoặc mở lại ngày](/vi/daily/calendar/#khóa-hoặc-mở-lại-ngày) |
 | Ngừng bán một phòng trong cả mùa | Đóng khoảng ngày trên lịch. **Đừng ngắt kết nối kênh** |
+| Dời một đặt phòng trực tiếp sang ngày khác | Kéo trên lịch, rồi bấm **Dời lịch** — [Dời một lượt lưu trú](/vi/daily/calendar/#dời-một-lượt-lưu-trú) |
 | Mở lại những ngày lỡ đóng nhầm | Chọn lại, ở mục Mở bán chọn Mở bán — [Khóa hoặc mở lại ngày](/vi/daily/calendar/#khóa-hoặc-mở-lại-ngày) |
 | Hiểu vì sao một đêm hiện là không còn trống | [Các khóa lịch đến từ kênh](/vi/daily/calendar/#các-khóa-lịch-đến-từ-kênh) |
 | Bán hai căn hộ giống hệt nhau như một listing | Đặt số đơn vị của phòng — [Tình trạng trống và số đơn vị](/vi/daily/calendar/#tình-trạng-trống-và-số-đơn-vị) |
@@ -63,6 +64,7 @@ không phải câu trả lời chung chung.
 | Hủy một lượt đặt | Cũng ở đó — và hủy cả trên kênh nếu nó đến từ kênh |
 | Tìm nhanh một lượt lưu trú khi khách gọi | Bấm <kbd>⌘K</kbd> rồi dán mã xác nhận — [Tìm mọi thứ](/vi/help/finding-things/) |
 | Hỏi Santi về một lượt đặt | Rê chuột lên lượt lưu trú trên lịch rồi bấm **Hỏi Santi** — [Cách đọc](/vi/daily/calendar/#cách-đọc) |
+| Xem bao nhiêu đặt phòng và doanh thu đang hiển thị | Mở **Số liệu** dưới danh sách Đặt phòng — [Số liệu](/vi/daily/bookings/#số-liệu) |
 | Xem lịch sử của khách quay lại | [Hồ sơ một khách](/vi/daily/guests/#hồ-sơ-một-khách) |
 | Tìm trang Khách | Tin nhắn → **Xem khách** ở cuối bảng bên cạnh luồng — [Khách](/vi/daily/guests/) |
 | Xem ai sắp đến, đang ở hoặc cần mình xử lý trong tuần | [Lượt lưu trú hiện tại](/vi/daily/guests/#lượt-lưu-trú-hiện-tại) |
@@ -77,6 +79,7 @@ không phải câu trả lời chung chung.
 | Tôi muốn… | Làm thế này |
 | --- | --- |
 | Trả lời khách | [Trả lời](/vi/daily/messages/#trả-lời) — AI soạn nháp, bạn gửi |
+| Chấp thuận trước, gửi ưu đãi hoặc chấp nhận yêu cầu Airbnb | Thẻ phía trên hội thoại — [Yêu cầu từ Airbnb](/vi/daily/messages/#yêu-cầu-từ-airbnb) |
 | Hỏi Santi về một luồng tin của khách | **Hỏi Santi** ở đầu luồng — [Hộp thư](/vi/daily/messages/#hộp-thư) |
 | Dọn hộp thư một lần | **Đánh dấu tất cả đã xử lý** phía trên danh sách — [Dọn danh sách một lần](/vi/daily/messages/#dọn-danh-sách-một-lần) |
 | Tắt âm báo tin nhắn mới | **Cài đặt → Cá nhân → Thông báo trên thiết bị này** → **Âm báo tin nhắn** — [Âm báo](/vi/daily/messages/#chưa-đọc-tiêu-đề-tab-và-âm-báo) |
@@ -89,6 +92,7 @@ không phải câu trả lời chung chung.
 | Đánh giá khách trên Airbnb | [Đánh giá khách (Airbnb)](/vi/daily/reviews/#đánh-giá-khách-airbnb) — không thể hoàn tác |
 | Bán trả phòng muộn hoặc thêm đêm | [Upsell](/vi/money/upsells/) |
 | Gửi mọi lời chào bán thêm đã sẵn sàng một lần | **Gửi tất cả** ở Bán thêm — [Gửi nhiều lời chào một lúc](/vi/money/upsells/#gửi-nhiều-lời-chào-một-lúc) |
+| Bán đưa đón sân bay, bữa sáng hay dịch vụ khác | Tab **Dịch vụ thêm** của Upsell — [Dịch vụ thêm cho khách](/vi/money/upsells/#dịch-vụ-thêm-cho-khách) |
 | Đổi giá, giờ hoặc tin nhắn của lời chào bán thêm | Tab **Cài đặt** của Bán thêm — [Cài đặt](/vi/money/upsells/#cài-đặt) |
 
 ## Dọn phòng và bảo trì

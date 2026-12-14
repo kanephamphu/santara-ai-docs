@@ -131,6 +131,28 @@ membuka grid Harga di tab baru, untuk pekerjaan massal di banyak kamar.
 
 Perubahan menunggu di **tertunda** sampai Anda mengklik **Simpan semua**; satu simpan itu mengirimnya ke semua channel terhubung. Tidak ada langkah "terbitkan" lain.
 
+## Memindahkan masa inap
+
+Masa inap yang Anda buat di Santara AI — booking langsung, atau yang Anda tambahkan sendiri — bisa
+dipindahkan di timeline dengan mouse:
+
+- **Seret bilahnya** di sepanjang barisnya ke tanggal baru. Jumlah malam tetap.
+- **Seret ujung awal atau akhirnya** untuk memperpendek atau memperpanjang masa inap.
+
+Arahkan kursor ke bilah dan tooltip-nya berbunyi *Seret untuk memindahkan · seret ujung untuk mengubah
+durasi*. Selama menyeret, bilah memeriksa kamar dan memperingatkan *Tidak tersedia pada* tanggal yang
+sudah terisi. **Esc** membatalkan.
+
+Melepas mouse belum menyimpan apa pun. **Ubah tanggal menginap ini?** menunjukkan tamu dan kamar,
+**Sekarang** (dicoret) dan **Tanggal baru**, masing-masing dengan jumlah malamnya, dan mengingatkan
+bahwa *malam yang ditinggalkan dibuka kembali dan malam baru ditutup di saluran yang terhubung*.
+**Pindahkan** menyimpannya; **Tetap** mengembalikan bilahnya. Bila ada malam penuh di tanggal baru,
+**Pindahkan** tidak bisa ditekan dan kotaknya menyebut tanggal mana.
+
+Memindahkan hanya mengubah tanggal: kamar, tamu dan jumlah uang tetap. Untuk mengubahnya, buka masa
+inap dan tekan **Ubah**. Booking dari channel — Airbnb, Booking.com dan lainnya — tidak bisa diseret,
+karena tanggalnya milik channel; ubah di sana. Di ponsel atau tablet, buka masa inap dan tekan **Ubah**.
+
 ## Harga dan mesin pricing
 
 Harga yang Anda ketik di sini adalah **harga manual**, dan

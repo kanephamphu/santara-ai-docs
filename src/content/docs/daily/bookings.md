@@ -95,6 +95,26 @@ are recognised across channels where the channel gives us enough to match on.
 Use it before replying to a complaint from someone on their fourth stay — the answer is usually
 different. See **[Guests](/daily/guests/)** for the profile, segments and merging duplicate records.
 
+## Numbers
+
+Below the list, **Numbers** (closed until you open it) sums up the reservations in view — the same
+search and channel filter as the list, whatever their dates:
+
+| Figure | Shows |
+| --- | --- |
+| **Reservations** | How many, and how many check in within 30 days |
+| **Total revenue** | All stays in view, with the average per stay |
+| **Avg nights** | The average length of a stay |
+| **Upcoming check-ins** | Arrivals in the next 30 days |
+
+Then **Bookings by channel** — the top eight channels, the rest grouped as *N more channels* — and
+**Status mix**.
+
+**Revenue trend** charts revenue by check-in date over the last **30d**, **90d** or **180d**, by
+**Day**, **Week** or **Month**. It covers the whole book, not only the stays in view, and a stay's
+revenue appears on the day it begins, so future bookings are not plotted yet. For the full picture,
+see [Reports](/money/reports/).
+
 ## Money definitions
 
 | Word | Means |

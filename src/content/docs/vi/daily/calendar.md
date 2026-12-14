@@ -126,6 +126,26 @@ trong một thẻ mới, để làm hàng loạt trên nhiều phòng.
 
 Thay đổi nằm trong **danh sách chờ** cho tới khi bạn bấm **Lưu tất cả**; một lần lưu đó đẩy chúng sang mọi kênh đã kết nối. Không có bước "xuất bản" nào khác.
 
+## Dời một lượt lưu trú
+
+Lượt lưu trú bạn tạo trong Santara AI — đặt phòng trực tiếp, hoặc lượt bạn tự thêm — có thể dời trên
+dòng thời gian bằng chuột:
+
+- **Kéo thanh** dọc theo dòng của nó sang ngày mới. Số đêm giữ nguyên.
+- **Kéo đầu hoặc cuối** thanh để rút ngắn hoặc kéo dài kỳ ở.
+
+Rê chuột lên thanh, chú thích hiện *Kéo để dời · kéo một đầu để đổi số đêm*. Trong lúc kéo, thanh tự
+kiểm tra phòng và báo *Không còn phòng ngày* … nếu có đêm đã kín. Nhấn **Esc** để hủy.
+
+Thả chuột chưa lưu gì cả. Hộp **Đổi ngày lưu trú này?** cho thấy khách và phòng, **Hiện tại** (gạch
+ngang) và **Ngày mới**, mỗi bên kèm số đêm, và nhắc rằng *các đêm cũ sẽ được mở lại và các đêm mới sẽ
+đóng trên các kênh đã kết nối*. **Dời lịch** để lưu; **Giữ nguyên** để đưa thanh về chỗ cũ. Nếu ngày
+mới có đêm đã kín, nút **Dời lịch** bị mờ và hộp báo ngày nào.
+
+Dời lịch chỉ đổi ngày: phòng, khách và số tiền giữ nguyên. Muốn đổi những thứ đó, mở lượt lưu trú và
+bấm **Sửa**. Đặt phòng từ kênh — Airbnb, Booking.com và các kênh khác — không kéo được, vì ngày ở thuộc
+về kênh; hãy đổi trên kênh. Trên điện thoại hoặc máy tính bảng, mở lượt lưu trú và bấm **Sửa**.
+
 ## Giá và bộ máy định giá
 
 Giá bạn nhập ở đây là **giá nhập tay**, và [bộ máy định giá](/vi/money/pricing/) không đụng vào — trừ

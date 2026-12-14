@@ -1,6 +1,6 @@
 ---
 title: Upsell
-description: Trả phòng muộn, nhận phòng sớm và đêm tăng thêm, được tìm ra từ lịch và chào trước khi khách kịp nghĩ tới.
+description: Trả phòng muộn, nhận phòng sớm và đêm tăng thêm, được tìm ra từ lịch và chào trước khi khách kịp nghĩ tới — cùng các dịch vụ trả phí khách tự đặt từ sổ tay hướng dẫn.
 sidebar:
   order: 3
 ---
@@ -64,6 +64,39 @@ sớm, trả phòng muộn hoặc ở thêm một đêm, từ nhãn QR trong ph�
 **Đã chấp nhận**, đúng mức giá sổ tay đã hiện cho khách, và cả nhóm nhận thông báo. Yêu cầu đã qua cùng
 bước kiểm tra lịch như một cơ hội được phát hiện, nhưng đặt phòng không thay đổi cho tới khi bạn điều
 chỉnh kỳ lưu trú.
+
+## Dịch vụ thêm cho khách
+
+Tab **Dịch vụ thêm** (**Dịch vụ thêm cho khách**) là danh sách các dịch vụ trả phí mà khách tự đặt từ
+[sổ tay hướng dẫn](/vi/setup/guidebook/), trước khi đến hoặc trong kỳ ở: phí mang thú cưng, đưa đón sân
+bay, bữa sáng, dọn phòng giữa kỳ, gói quà chào đón. Thêm một lần là dịch vụ hiện trên mọi sổ tay áp
+dụng.
+
+**Thêm dịch vụ** hỏi:
+
+| Trường | Lựa chọn |
+| --- | --- |
+| **Tên** và **Mô tả (không bắt buộc)** | Những gì khách đọc |
+| **Giá** và **Tiền tệ** | |
+| **Tính tiền** | **Theo kỳ ở**, **Theo số đêm ở**, hoặc **Theo số lượng (khách chọn)** |
+| **Xác nhận** | **Xác nhận ngay**, hoặc **Tôi duyệt từng đơn** |
+| **Khách đặt được** | **Trước khi đến**, **Trong kỳ ở**, hoặc **Trước hoặc trong kỳ ở** |
+| **Chỗ nghỉ** | **Tất cả chỗ nghỉ**, hoặc những chỗ bạn chọn |
+| **Hiện cho khách** | Bỏ tích để ẩn mà không xóa |
+
+Xóa một dịch vụ vẫn giữ các đơn cũ. Chỉ thành viên có quyền với mọi chỗ nghỉ mới sửa được danh sách.
+
+**Đơn đặt** cho thấy khách đã đặt gì, mới nhất trước, kèm kỳ ở và **Ghi chú của khách** nếu có. Mỗi
+đơn mới gửi cho đội một thông báo, *Khách đặt dịch vụ thêm*. Dịch vụ cần bạn duyệt sẽ đến với trạng
+thái **Chờ bạn duyệt**: **Duyệt** hoặc **Từ chối**.
+
+Khách trả tiền thế nào tùy vào [trang đặt phòng](/vi/setup/booking-site/) của bạn:
+
+- **Đã kết nối Stripe**: khách trả bằng thẻ khi đặt — hoặc, với dịch vụ cần duyệt, sau khi bạn duyệt.
+  Tiền vào tài khoản Stripe của bạn. Hoàn tiền làm trong Stripe; đơn đã thanh toán không từ chối ở đây
+  được.
+- **Chưa kết nối**: đơn vẫn được nhận và khách trả trực tiếp cho bạn. Bấm **Đã thanh toán** khi bạn đã
+  nhận tiền.
 
 ## Cài đặt
 

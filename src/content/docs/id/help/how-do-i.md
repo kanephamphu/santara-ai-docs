@@ -32,6 +32,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | --- | --- |
 | Menutup tanggal untuk perbaikan atau dipakai sendiri | Klik atau seret malamnya, lalu Dijual → Ditutup — [Memblokir atau membuka tanggal](/id/daily/calendar/#memblokir-atau-membuka-tanggal) |
 | Berhenti menjual sebuah kamar untuk satu musim | Tutup rentangnya di kalender. **Jangan putuskan koneksi channel** |
+| Memindahkan booking langsung ke tanggal lain | Seret di kalender, lalu tekan **Pindahkan** — [Memindahkan masa inap](/id/daily/calendar/#memindahkan-masa-inap) |
 | Membuka lagi tanggal yang tertutup karena salah | Pilih lagi, Dijual → Buka — [Memblokir atau membuka tanggal](/id/daily/calendar/#memblokir-atau-membuka-tanggal) |
 | Tahu kenapa satu malam tampak tidak tersedia | [Blok yang berasal dari channel](/id/daily/calendar/#blok-yang-berasal-dari-channel) |
 | Menjual dua apartemen identik sebagai satu listing | Atur jumlah unit kamar — [Ketersediaan dan jumlah unit](/id/daily/calendar/#ketersediaan-dan-jumlah-unit) |
@@ -63,6 +64,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Membatalkan sebuah booking | Tempat yang sama — batalkan juga di channel kalau asalnya dari sana |
 | Menemukan satu reservasi cepat saat tamu menelepon | Tekan <kbd>⌘K</kbd> lalu tempel kode konfirmasi — [Menemukan sesuatu](/id/help/finding-things/) |
 | Bertanya ke Santi tentang sebuah booking | Arahkan kursor ke masa menginap di kalender lalu tekan **Tanya Santi** — [Cara membacanya](/id/daily/calendar/#cara-membacanya) |
+| Melihat jumlah reservasi dan pendapatan yang tampil | Buka **Angka** di bawah daftar Reservasi — [Angka](/id/daily/bookings/#angka) |
 | Melihat riwayat tamu yang kembali | [Profil tamu](/id/daily/guests/#profil-tamu) |
 | Menemukan halaman Tamu | Pesan → **Lihat tamu** di bagian bawah panel di samping utas — [Tamu](/id/daily/guests/) |
 | Melihat siapa yang tiba, menginap, atau perlu saya tangani minggu ini | [Masa menginap saat ini](/id/daily/guests/#masa-menginap-saat-ini) |
@@ -77,6 +79,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Saya ingin… | Lakukan ini |
 | --- | --- |
 | Membalas tamu | [Membalas](/id/daily/messages/#membalas) — AI membuat draf, Anda yang mengirim |
+| Menyetujui lebih dulu, mengirim penawaran khusus atau menerima permintaan Airbnb | Kartu di atas percakapan — [Permintaan dari Airbnb](/id/daily/messages/#permintaan-dari-airbnb) |
 | Bertanya ke Santi tentang utas tamu | **Tanya Santi** di kepala utas — [Kotak masuk](/id/daily/messages/#kotak-masuk) |
 | Membersihkan kotak masuk sekaligus | **Tandai semua selesai** di atas daftar — [Membersihkan daftar sekaligus](/id/daily/messages/#membersihkan-daftar-sekaligus) |
 | Mematikan suara pesan baru | **Pengaturan → Personal → Notifikasi di perangkat ini** → **Suara pesan** — [Suara](/id/daily/messages/#belum-dibaca-judul-tab-dan-suara) |
@@ -89,6 +92,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | Mengulas tamu di Airbnb | [Mengulas tamu (Airbnb)](/id/daily/reviews/#mengulas-tamu-airbnb) — tidak bisa dibatalkan |
 | Menjual late checkout atau malam tambahan | [Upsell](/id/money/upsells/) |
 | Mengirim semua tawaran upsell yang siap sekaligus | **Kirim semua** di Upsell — [Mengirim beberapa sekaligus](/id/money/upsells/#mengirim-beberapa-sekaligus) |
+| Menjual jemputan bandara, sarapan atau ekstra lain | Tab **Ekstra** di Upsell — [Ekstra untuk tamu](/id/money/upsells/#ekstra-untuk-tamu) |
 | Mengubah harga, waktu, atau pesan tawaran upsell | Tab **Pengaturan** di Upsell — [Pengaturan](/id/money/upsells/#pengaturan) |
 
 ## Kebersihan dan perawatan

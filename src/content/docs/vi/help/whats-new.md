@@ -14,6 +14,18 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Yêu cầu Airbnb trong hộp thư, dời lượt lưu trú, và dịch vụ thêm
+
+- **Yêu cầu từ Airbnb** giờ hiện thành một thẻ trên hội thoại: chấp thuận trước hoặc gửi ưu đãi đặc
+  biệt cho yêu cầu thông tin, chấp nhận hoặc từ chối yêu cầu đặt phòng, kèm giá của bạn và cảnh báo
+  nếu trùng lịch. Xem [Yêu cầu từ Airbnb](/vi/daily/messages/#yêu-cầu-từ-airbnb).
+- **Kéo một đặt phòng trực tiếp** trên lịch sang ngày mới, hoặc kéo một đầu để đổi số đêm. Xem
+  [Dời một lượt lưu trú](/vi/daily/calendar/#dời-một-lượt-lưu-trú).
+- **Số liệu** dưới danh sách Đặt phòng tóm tắt các lượt đang hiển thị, theo kênh và trạng thái, kèm
+  xu hướng doanh thu. Xem [Số liệu](/vi/daily/bookings/#số-liệu).
+- **Dịch vụ thêm cho khách**: bán đưa đón sân bay, bữa sáng và các dịch vụ khác mà khách đặt từ sổ tay
+  hướng dẫn. Xem [Dịch vụ thêm cho khách](/vi/money/upsells/#dịch-vụ-thêm-cho-khách).
+
 ### Thiết lập có hướng dẫn, Santi bên cạnh mọi bước, và Học viện
 
 Workspace mới giờ mở ra phần thiết lập có hướng dẫn: hỏi bạn dùng trang đặt phòng nào và đưa bạn qua

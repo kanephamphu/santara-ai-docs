@@ -13,6 +13,18 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Airbnb requests in the inbox, moving stays, and guest extras
+
+- **Airbnb requests** now arrive as a card on the thread: pre-approve or send a special offer on an
+  inquiry, accept or decline a request to book, with your own price and any clash with your calendar
+  shown first. See [Airbnb requests](/daily/messages/#airbnb-requests).
+- **Drag a direct booking** on the calendar to new dates, or drag an end to change its length. See
+  [Moving a stay](/daily/calendar/#moving-a-stay).
+- **Numbers** below the Reservations list sums up the stays in view, by channel and status, with a
+  revenue trend. See [Numbers](/daily/bookings/#numbers).
+- **Guest extras**: sell airport pickups, breakfast and other add-ons that guests order from the
+  guidebook. See [Guest extras](/money/upsells/#guest-extras).
+
 ### Guided setup, Santi beside every step, and the Academy
 
 A new workspace now opens on a guided setup: it asks which booking sites you use and takes you
