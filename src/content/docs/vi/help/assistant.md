@@ -121,10 +121,10 @@ Nó hành động bằng quyền **của bạn**: nếu bạn không làm đư�
 
 ## Các cuộc trò chuyện
 
-Santi trên dashboard **không lưu lịch sử trò chuyện**. Cuộc trò chuyện chỉ tồn tại trong tab đang
-mở: **Santi không lưu cuộc trò chuyện này — nó sẽ mất khi bạn tải lại hoặc đóng tab.** **Trò chuyện
-mới** xoá nó có chủ đích. Không có danh sách cuộc trò chuyện cũ để mở lại và không có gì để xoá — nếu
-một câu trả lời quan trọng, hãy chép lại trước khi rời đi.
+Santi trên dashboard **giữ một cuộc trò chuyện trên mỗi trình duyệt**: *Cuộc trò chuyện được giữ
+trên trình duyệt này 7 ngày kể từ tin nhắn cuối.* Tải lại hay đóng tab cũng không mất. **Trò chuyện
+mới** xoá nó có chủ đích. Không có danh sách cuộc trò chuyện cũ để mở lại — nếu một câu trả lời cần
+giữ lâu hơn, hãy chép lại.
 
 [Trợ lý trong ứng dụng di động](/vi/mobile/ai-assistant/) là ngoại lệ: nó lưu các cuộc trò chuyện của
 bạn, theo từng người và từng workspace, nên co-host không bao giờ thấy của bạn.

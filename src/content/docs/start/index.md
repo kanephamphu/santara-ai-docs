@@ -55,7 +55,8 @@ changes is who can see what — see [Team and roles](/setup/team/). Cleaners get
 nothing else. Owners get statements, not your inbox.
 
 :::tip[Set up in the order the product suggests]
-The [setup checklist](/start/quickstart/) at the top of the workspace is three steps —
-connect a channel, import your listings, check prices and details. Doing them in order means the
-data lands correctly the first time and there is nothing to unpick later.
+A new workspace opens on the [guided setup](/start/guided-setup/): it asks which booking sites you
+use and puts the steps in the right order — rooms, nights already taken, connecting, checking your
+bookings. Doing them in order means the data lands correctly the first time and there is nothing to
+unpick later.
 :::

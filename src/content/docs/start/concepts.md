@@ -2,7 +2,7 @@
 title: How Santara AI is put together
 description: Workspace, property, room, rate plan, listing, connection. Six words that explain every screen in the product.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Almost every question about "where does this live?" is answered by these six words. They are worth

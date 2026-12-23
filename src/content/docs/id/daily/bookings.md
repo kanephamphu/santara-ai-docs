@@ -91,12 +91,32 @@ menyentuh kalender setelahnya.
 ## Tamu
 
 **Tamu** adalah orang, bukan booking. Buka seorang tamu untuk melihat setiap kali ia menginap,
-pesannya, ulasannya, dan skor yang merangkum pengalaman menerimanya. Tamu berulang dikenali lintas
+pesan dan ulasannya, serta catatan tim tentang mereka. Tamu berulang dikenali lintas
 channel bila channel memberi cukup data untuk mencocokkan.
 
 Gunakan ini sebelum membalas keluhan dari seseorang yang sedang menginap untuk keempat kalinya —
-jawabannya biasanya berbeda. Lihat **[Tamu](/id/daily/guests/)** untuk skor, urutan perhatian, dan
-trennya.
+jawabannya biasanya berbeda. Lihat **[Tamu](/id/daily/guests/)** untuk profil, segmen, dan
+menggabungkan catatan duplikat.
+
+## Angka
+
+Di bawah daftar, **Angka** (tertutup sampai Anda membukanya) merangkum reservasi yang tampil — dengan
+pencarian dan filter channel yang sama seperti daftar, apa pun tanggalnya:
+
+| Angka | Menunjukkan |
+| --- | --- |
+| **Reservasi** | Berapa banyak, dan berapa yang check-in dalam 30 hari |
+| **Total pendapatan** | Semua masa inap yang tampil, dengan rata-rata per masa inap |
+| **Rata-rata malam** | Rata-rata panjang masa inap |
+| **Check-in akan datang** | Kedatangan dalam 30 hari ke depan |
+
+Lalu **Pemesanan per saluran** — delapan channel teratas, sisanya digabung sebagai *N saluran
+lainnya* — dan **Komposisi status**.
+
+**Tren pendapatan** menggambarkan pendapatan menurut tanggal check-in selama **30h**, **90h** atau
+**180h** terakhir, per **Hari**, **Minggu** atau **Bulan**. Grafik ini mencakup seluruh pemesanan,
+bukan hanya yang tampil, dan pendapatan sebuah masa inap muncul pada hari ia dimulai, jadi booking
+mendatang belum tergambar. Untuk gambaran lengkap, lihat [Laporan](/id/money/reports/).
 
 ## Definisi uang
 

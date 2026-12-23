@@ -12,6 +12,70 @@ Trang này bắt đầu từ tháng 7 năm 2026, khi bộ tài liệu này lần
 ngày **Cập nhật lần cuối** ở chân trang, đó là câu trả lời chi tiết hơn cho câu hỏi "cái này có đổi
 không?".
 
+## Tháng 12 năm 2026
+
+### Đăng nhập bằng Google, tham quan ảo, đối tác và khuyến mãi Airbnb
+
+- **[Đăng nhập bằng Google](/vi/setup/account/#đăng-nhập-bằng-google)** — không cần mật khẩu hay mã.
+- **[Tham quan ảo](/vi/setup/booking-site/#tham-quan-ảo)**: biến ảnh của chỗ nghỉ thành chuyến tham quan
+  để khách bước qua trên website đặt phòng của bạn.
+- **[Đối tác Santara AI](/vi/channels/partners/)**: cho các sàn đối tác đặt chỗ nghỉ của bạn, và trả
+  lời yêu cầu từ đối tác như RUDI ngay trong mục Tin nhắn.
+- **[Khuyến mãi Airbnb](/vi/money/pricing/#khuyến-mãi-airbnb)**: bật, tắt khuyến mãi của chính Airbnb
+  và tắt chúng vào những ngày bạn chọn, ngay từ màn hình Giá.
+
+### Giảm giá website đặt phòng, sàng lọc khách, LINE và các cài đặt khác
+
+- **Website đặt phòng**: giảm giá tự động và [mã khuyến mãi](/vi/setup/booking-site/#giảm-giá-và-mã-khuyến-mãi),
+  [sàng lọc khách](/vi/setup/booking-site-requests/#sàng-lọc-khách) để gửi những lượt đặt ngay bạn chọn
+  về cho bạn duyệt, [trang pháp lý](/vi/setup/booking-site/#trang-pháp-lý) tạo bằng một nút, và menu
+  [điều hướng](/vi/setup/booking-site/#điều-hướng) của riêng bạn.
+- **[LINE Official Account](/vi/channels/line/)**: tin nhắn của khách trên LINE về mục Tin nhắn.
+- **[Nguyên căn](/vi/setup/properties/#nguyên-căn)**: bán một tòa nhà theo từng phòng lẫn nguyên căn mà
+  không bị bán hai lần.
+- **Cài đặt workspace**: [tin nhắn theo thời điểm](/vi/setup/workspace/#tin-nhắn-theo-thời-điểm) do Santi
+  soạn sẵn ở các thời điểm quan trọng của kỳ ở, và công tắc
+  [phiếu xử lý từ tin nhắn của khách](/vi/setup/workspace/#phiếu-xử-lý-từ-tin-nhắn-của-khách).
+- **[Đăng nhập bằng mã](/vi/setup/account/#đăng-nhập-bằng-mã)** gửi qua email, thay cho mật khẩu.
+
+### Yêu cầu Airbnb trong hộp thư, dời lượt lưu trú, và dịch vụ thêm
+
+- **Yêu cầu từ Airbnb** giờ hiện thành một thẻ trên hội thoại: chấp thuận trước hoặc gửi ưu đãi đặc
+  biệt cho yêu cầu thông tin, chấp nhận hoặc từ chối yêu cầu đặt phòng, kèm giá của bạn và cảnh báo
+  nếu trùng lịch. Xem [Yêu cầu từ Airbnb](/vi/daily/messages/#yêu-cầu-từ-airbnb).
+- **Kéo một đặt phòng trực tiếp** trên lịch sang ngày mới, hoặc kéo một đầu để đổi số đêm. Xem
+  [Dời một lượt lưu trú](/vi/daily/calendar/#dời-một-lượt-lưu-trú).
+- **Số liệu** dưới danh sách Đặt phòng tóm tắt các lượt đang hiển thị, theo kênh và trạng thái, kèm
+  xu hướng doanh thu. Xem [Số liệu](/vi/daily/bookings/#số-liệu).
+- **Dịch vụ thêm cho khách**: bán đưa đón sân bay, bữa sáng và các dịch vụ khác mà khách đặt từ sổ tay
+  hướng dẫn. Xem [Dịch vụ thêm cho khách](/vi/money/upsells/#dịch-vụ-thêm-cho-khách).
+
+### Thiết lập có hướng dẫn, Santi bên cạnh mọi bước, và Học viện
+
+Workspace mới giờ mở ra phần thiết lập có hướng dẫn: hỏi bạn dùng trang đặt phòng nào và đưa bạn qua
+các bước phòng, những đêm đã có khách, kết nối và kiểm tra đặt phòng theo thứ tự tránh trùng phòng.
+Santi nằm bên cạnh mọi màn hình thiết lập, kiểm tra trong lúc bạn làm và có thể làm giúp bất kỳ bước
+nào. Bạn có thể tải đặt phòng lên từ bảng tính, và **Học viện** có các bài video ngắn kèm câu đố. Xem
+[Thiết lập có hướng dẫn](/vi/start/guided-setup/).
+
+### Quản lý khách: khai báo lưu trú, hợp đồng thuê và chiến dịch
+
+**Khách** giờ có thanh tab: **Lượt lưu trú hiện tại** cho biết ai sắp đến, đang ở, vừa đi và ai cần
+bạn xử lý; **Trùng lặp** gộp các hồ sơ của cùng một người; **Chiến dịch** gửi ưu đãi qua email cho
+khách cũ đã đồng ý; và **Khai báo lưu trú** thu thông tin giấy tờ qua liên kết nhận phòng trực tuyến,
+in phiếu khai báo khách nước ngoài, và phát hành hợp đồng thuê để khách ký trực tuyến. Hồ sơ khách có
+thêm nhãn, VIP, ghi chú nội bộ, dòng thời gian và mục đồng ý nhận ưu đãi. Xem [Khách](/vi/daily/guests/),
+[Khai báo lưu trú](/vi/daily/guest-registration/) và
+[Chiến dịch email cho khách](/vi/daily/guest-campaigns/).
+
+### Gói mới, dùng thử 1 tháng và thanh toán theo năm
+
+Từ ngày 30/11, workspace mới chọn một trong ba gói tính cố định theo listing: **Connect** ($5),
+**Connect + Messaging** ($10) và **Full Package** ($19). Dùng thử miễn phí giờ là **1 tháng** và
+không giới hạn số listing, còn **Chuyển sang thanh toán theo năm** trả 12 tháng với giá 10 tháng.
+Workspace đang dùng Host, Operator hoặc giá riêng của một quốc gia vẫn giữ nguyên. Xem
+[Gói và thanh toán](/vi/setup/billing/).
+
 ## Tháng 10 và tháng 11 năm 2026
 
 ### Sự cố, nhân viên mặc định và bằng chứng trong Công việc
@@ -185,7 +249,7 @@ toán. Xem [Gói và thanh toán](/vi/setup/billing/).
 **Operator** thêm phần insight, bản xem trước ngày mai, hộp thư hợp nhất, hồ sơ khách, insight về giá
 và upsell, và giá của nó giảm dần theo từng cửa khi bạn lớn lên. Bạn chọn bậc; chỉ có band bên trong
 Operator là chạy theo số listing. Xem
-[Chọn giữa Host và Operator](/vi/setup/billing/#chọn-giữa-host-và-operator).
+[Các gói không còn bán](/vi/setup/billing/#các-gói-không-còn-bán).
 
 ### Hỏi Santara AI
 

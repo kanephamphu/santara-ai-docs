@@ -105,11 +105,15 @@ and set **Selling** to **Open**.
 
 ## Editing a range
 
-Select a range of nights on a room and the **Selected dates** panel offers two actions:
+Select a range of nights on a room and the **Selected dates** panel offers three actions:
 
 **New reservation** — book these nights for a guest by hand. Use it for a direct booking taken
 over the phone, an owner stay, or a friend. Manual reservations block the nights on every connected
 channel just like a real one.
+
+**New ticket** — *Schedule maintenance or a job* on those nights: it opens a new
+[ticket](/daily/tickets/) for the room with the dates filled in. Scheduled ticket work then shows on
+the calendar under **Ticket work**.
 
 **Rates & availability** — the rate editor:
 
@@ -124,6 +128,28 @@ channel just like a real one.
 opens the Pricing grid in a new tab, for bulk work across many rooms.
 
 Changes wait in **pending** until you click **Save all**; that one save pushes them to every connected channel. There is no other "publish" step.
+
+## Moving a stay
+
+A stay you created in Santara AI — a direct booking, or one you added by hand — can be moved on the
+timeline with the mouse:
+
+- **Drag the bar** along its row to new dates. The number of nights stays the same.
+- **Drag its start or end** to make the stay shorter or longer.
+
+Hover a bar and its tooltip says *Drag to move · drag an end to change the length*. While you drag,
+the bar checks the room and warns *Not available on* a date that is already taken. **Esc** cancels.
+
+Nothing is saved when you let go. **Change this stay's dates?** shows the guest and room, **Now**
+(crossed out) and **New dates**, each with its nights, and reminds you that *the nights it leaves open
+up and the new ones close on your connected channels*. **Move stay** saves it; **Keep dates** puts the
+bar back. If a night in the new dates is full, **Move stay** stays greyed out and the box says which
+date.
+
+A move changes only the dates: the room, the guest and the amount stay as they are. To change those,
+open the stay and **Edit**. A booking from a channel — Airbnb, Booking.com and the rest — cannot be
+dragged, because its dates belong to the channel; change it there. On a phone or tablet, open the
+stay and **Edit** instead.
 
 ## Prices and the pricing engine
 

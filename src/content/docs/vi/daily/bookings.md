@@ -86,11 +86,31 @@ Một lượt hủy trên kênh đến đây trong vòng một phút, chuyển l
 ## Khách
 
 **Khách** là một con người, không phải một lượt đặt. Mở một khách để xem mọi lần họ ở, tin nhắn, đánh
-giá, và điểm tóm tắt trải nghiệm đón họ. Khách quay lại được nhận diện xuyên kênh khi kênh cung cấp đủ
+giá, và ghi chú nội bộ của nhóm về họ. Khách quay lại được nhận diện xuyên kênh khi kênh cung cấp đủ
 dữ liệu để đối chiếu.
 
 Hãy dùng nó trước khi trả lời lời phàn nàn của một người đang ở lần thứ tư — câu trả lời thường khác.
-Xem **[Khách](/vi/daily/guests/)** để biết điểm số, thứ tự ưu tiên và các xu hướng.
+Xem **[Khách](/vi/daily/guests/)** để biết về hồ sơ, nhóm khách và gộp hồ sơ trùng.
+
+## Số liệu
+
+Dưới danh sách, mục **Số liệu** (đóng sẵn, bấm để mở) tóm tắt các đặt phòng đang hiển thị — cùng ô
+tìm kiếm và bộ lọc kênh với danh sách, bất kể ngày ở:
+
+| Số liệu | Cho biết |
+| --- | --- |
+| **Đặt phòng** | Bao nhiêu lượt, và bao nhiêu lượt nhận phòng trong 30 ngày |
+| **Tổng doanh thu** | Mọi lượt lưu trú đang hiển thị, kèm mức trung bình mỗi lượt |
+| **Số đêm trung bình** | Một kỳ ở dài trung bình bao nhiêu đêm |
+| **Nhận phòng sắp tới** | Khách đến trong 30 ngày tới |
+
+Tiếp theo là **Đặt phòng theo kênh** — tám kênh nhiều nhất, phần còn lại gộp thành *N kênh khác* — và
+**Cơ cấu trạng thái**.
+
+**Xu hướng doanh thu** vẽ doanh thu theo ngày nhận phòng trong **30n**, **90n** hoặc **180n** gần nhất,
+theo **Ngày**, **Tuần** hoặc **Tháng**. Biểu đồ tính trên toàn bộ đặt phòng, không chỉ những lượt
+đang hiển thị, và doanh thu của một lượt hiện vào ngày lượt đó bắt đầu, nên đặt phòng tương lai chưa
+có trên biểu đồ. Xem bức tranh đầy đủ ở [Báo cáo](/vi/money/reports/).
 
 ## Định nghĩa về tiền
 

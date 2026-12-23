@@ -2,7 +2,7 @@
 title: Đánh giá
 description: Đánh giá của khách từ mọi kênh ở một chỗ, phản hồi của bạn xuất bản thẳng trở lại, và bài đánh giá bạn viết về khách.
 sidebar:
-  order: 8
+  order: 10
 ---
 
 Mọi đánh giá khách để lại, từ mọi kênh đã kết nối có chuyển đánh giá, trong một danh sách.

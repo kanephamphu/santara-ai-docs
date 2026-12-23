@@ -48,7 +48,8 @@ tin đăng:
   - **Chỗ nghỉ mới — tạo từ mục cho thuê này** — lựa chọn thường dùng cho tin đăng nguyên căn.
   - **Một chỗ nghỉ đã có** — rồi chọn **Phòng nào?**, nếu chỗ nghỉ đó có nhiều hơn một phòng. Dùng
     cách này khi nhiều tin đăng Airbnb là các phòng ngủ của cùng một căn villa. Khi một tin đăng
-    trông giống chỗ nghỉ bạn đã có, Santara AI gợi ý — bấm **Dùng** để chấp nhận.
+    trông giống chỗ nghỉ bạn đã có, Santara AI gợi ý — bấm **Dùng** để chấp nhận. Tin đăng cho thuê
+    cả tòa nhà thì chọn **Nguyên căn (tất cả các phòng)** — xem [Nguyên căn](/vi/setup/properties/#nguyên-căn).
 - Tin đăng đã được kết nối ở nơi khác được đánh dấu *đã kết nối* và không thể chọn hai lần.
 
 Bấm **Nhập N tin đăng** — nút này đếm số tin bạn đã chọn.

@@ -42,7 +42,8 @@ chọn ngôn ngữ ở trên cùng. Trang không hiện trên công cụ tìm ki
 
 Mọi thứ trên trang lấy từ những gì bạn đã điền: giờ, Wi-Fi và mã từ
 [thông tin lưu trú](/vi/setup/properties/#thông-tin-lưu-trú-wifi-mã-cửa-lối-vào), tiện nghi từ phòng,
-và dịch vụ bán thêm từ [cài đặt upsell](/vi/money/upsells/).
+lời chào bán thêm từ [cài đặt upsell](/vi/money/upsells/), và dịch vụ trả phí từ
+[Dịch vụ thêm cho khách](/vi/money/upsells/#dịch-vụ-thêm-cho-khách).
 
 ## Khách xác nhận đặt phòng thế nào
 

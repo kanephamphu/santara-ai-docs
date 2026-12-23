@@ -38,6 +38,20 @@ Choose request mode per property on the booking site's **Properties** section. I
 choice for a villa where you want to vet the group, and the wrong one for anything competing on
 convenience.
 
+### Guest screening
+
+**Guest screening**, on the Requests tab, sets what every guest must give before booking, and which
+instant-book stays you would rather approve yourself:
+
+- **Require a phone number** and **Guests must accept the house rules**.
+- **Questions for guests** — **Add a question**, and mark it **Required** if the guest has to answer.
+- **Send these stays to me for approval** — **One-night stays starting Friday or Saturday**, **Groups
+  of** so many guests or more, and **Check-in within** so many hours. This only affects instant-book
+  listings: the guest sees the same price and sends a request instead of booking.
+
+A request sent for review says why — *1-night weekend stay*, *Large group* or *Last-minute* — and
+shows the guest's answers and whether they **Accepted the house rules**.
+
 ### Money
 
 A booking request is **not paid online** — nothing is charged when the guest asks, and the optional

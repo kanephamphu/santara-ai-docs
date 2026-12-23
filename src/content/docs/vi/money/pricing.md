@@ -12,9 +12,10 @@ trường nơi chỗ nghỉ của bạn tọa lạc — và bạn thấy chính 
 Không gì được định giá tự động cho tới khi một phòng được đặt sang **Tự động (Santara AI)** và chỗ
 nghỉ của nó đã có khu vực. Phòng ở chế độ **Thủ công — tôi tự đặt giá** giữ nguyên giá hiện tại.
 
-Màn hình **Giá** có ba tab — **Lịch giá**, **Giá trên kênh** và **Ai đặt giá** — và thuộc gói
-**Operator** (và thuộc gói duy nhất ở các
-[thị trường có giá riêng](/vi/setup/billing/#thị-trường-có-giá-riêng)). Xem
+Màn hình **Giá** có các tab **Lịch giá**, **Giá trên kênh**, **Thuế & phí**, **Khuyến mãi Airbnb** và
+**Ai đặt giá** — và thuộc gói
+**Full Package** (và các gói cũ có tính năng giá — xem
+[Các gói không còn bán](/vi/setup/billing/#các-gói-không-còn-bán)). Xem
 [Gói và thanh toán](/vi/setup/billing/).
 
 Để đặt một đêm cụ thể bằng tay — hoặc số đêm tối thiểu, hoặc bao nhiêu đơn vị bán được — xem
@@ -136,6 +137,23 @@ Cạnh mỗi kênh là hoa hồng kênh đã lấy trên các lượt đặt g�
 lấy phần của mình trên giá đã điều chỉnh, nên muốn bù hoa hồng 18% thì phải cộng hơn 18%; **Dùng
 +N%** áp mức hòa vốn đó. Một mức điều chỉnh áp cho mọi chỗ nghỉ trên kết nối kênh đó, còn của Airbnb
 thì đặt trên Airbnb. Các nhãn kênh dưới mỗi gói giá trong lưới cũng mở đúng mức điều chỉnh này.
+
+## Khuyến mãi Airbnb
+
+Tab **Khuyến mãi Airbnb** hiện các khuyến mãi mà chính Airbnb đưa ra cho từng tin đăng Airbnb đã liên
+kết. Airbnb đặt mức giảm; bạn chọn bật cái nào, và những ngày không áp dụng.
+
+- **Khuyến mãi tin đăng mới** — giúp tin đăng mới có những lượt đặt đầu tiên.
+- **Giảm giá cho khách được đánh giá cao** — chỉ khách có đánh giá tốt mới thấy.
+- **Giảm giá chỉ trên ứng dụng** — hiện cho khách đặt qua ứng dụng Airbnb.
+
+Mỗi khuyến mãi ghi mức giảm (*Giảm N%*) và trạng thái **Đang bật**, **Đang tắt** hoặc **Đã hết hạn**.
+**Bật** và **Tắt** thay đổi ngay trên Airbnb. Ở **Không áp dụng các ngày**, **Thêm ngày** rồi **Lưu
+ngày** để tắt khuyến mãi vào những đêm bạn chọn — tối đa 30 ngày mỗi năm, có đếm ngay trên tab. Không
+chọn ngày nào thì khuyến mãi áp dụng mọi ngày.
+
+Tin đăng không có khuyến mãi nào sẽ ghi rõ như vậy. Nếu tab báo tin đăng chưa liên kết xong trên
+Airbnb, hãy liên kết cho xong — xem [Airbnb](/vi/channels/airbnb/).
 
 ## Khi nào bộ máy chạy
 

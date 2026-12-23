@@ -12,6 +12,72 @@ Halaman ini dimulai Juli 2026, saat manual ini pertama diterbitkan. Setiap halam
 tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih rinci untuk
 "apakah ini berubah?".
 
+## Desember 2026
+
+### Masuk dengan Google, tur virtual, mitra dan promosi Airbnb
+
+- **[Masuk dengan Google](/id/setup/account/#masuk-dengan-google)** — tanpa kata sandi atau kode.
+- **[Tur virtual](/id/setup/booking-site/#tur-virtual)**: ubah foto listing menjadi tur yang bisa
+  dijelajahi tamu di situs booking Anda.
+- **[Mitra Santara AI](/id/channels/partners/)**: biarkan marketplace mitra memesan properti Anda, dan
+  jawab permintaan dari mitra seperti RUDI di Pesan.
+- **[Promosi Airbnb](/id/money/pricing/#promosi-airbnb)**: aktifkan atau matikan promosi bawaan Airbnb
+  dan matikan pada tanggal pilihan, dari layar Harga.
+
+### Diskon situs booking, penyaringan tamu, LINE dan pengaturan lainnya
+
+- **Situs booking**: diskon otomatis dan [kode promo](/id/setup/booking-site/#diskon-dan-kode-promo),
+  [penyaringan tamu](/id/setup/booking-site-requests/#penyaringan-tamu) yang mengirim pemesanan instan
+  pilihan ke Anda untuk disetujui, [halaman legal](/id/setup/booking-site/#halaman-legal) dengan sekali
+  klik, dan menu [navigasi](/id/setup/booking-site/#navigasi) Anda sendiri.
+- **[LINE Official Account](/id/channels/line/)**: chat tamu di LINE masuk ke Pesan.
+- **[Seluruh tempat](/id/setup/properties/#seluruh-tempat)**: jual bangunan per kamar sekaligus sebagai
+  satu tempat utuh, tanpa terjual dua kali.
+- **Pengaturan workspace**: [pesan terjadwal](/id/setup/workspace/#pesan-terjadwal) yang disiapkan Santi
+  pada momen penting masa inap, dan sakelar [tiket dari pesan tamu](/id/setup/workspace/#tiket-dari-pesan-tamu).
+- **[Masuk dengan kode](/id/setup/account/#masuk-dengan-kode)** yang dikirim ke email, alih-alih kata
+  sandi.
+
+### Permintaan Airbnb di kotak masuk, memindahkan masa inap, dan ekstra untuk tamu
+
+- **Permintaan dari Airbnb** kini tampil sebagai kartu di percakapan: setujui lebih dulu atau kirim
+  penawaran khusus untuk pertanyaan, terima atau tolak permintaan pemesanan, dengan harga Anda dan
+  bentrok kalender ditampilkan lebih dulu. Lihat
+  [Permintaan dari Airbnb](/id/daily/messages/#permintaan-dari-airbnb).
+- **Seret booking langsung** di kalender ke tanggal baru, atau seret ujungnya untuk mengubah durasi.
+  Lihat [Memindahkan masa inap](/id/daily/calendar/#memindahkan-masa-inap).
+- **Angka** di bawah daftar Reservasi merangkum masa inap yang tampil, per channel dan status, dengan
+  tren pendapatan. Lihat [Angka](/id/daily/bookings/#angka).
+- **Ekstra untuk tamu**: jual jemputan bandara, sarapan dan tambahan lain yang dipesan tamu dari buku
+  panduan. Lihat [Ekstra untuk tamu](/id/money/upsells/#ekstra-untuk-tamu).
+
+### Penyiapan terpandu, Santi di setiap langkah, dan Academy
+
+Workspace baru kini dibuka di penyiapan terpandu: menanyakan situs pemesanan yang Anda pakai dan
+membawa Anda melewati kamar, malam yang sudah terisi, menghubungkan dan memeriksa booking dengan
+urutan yang mencegah booking ganda. Santi ada di samping setiap layar penyiapan, memeriksa sambil
+berjalan dan bisa mengerjakan langkah mana pun. Anda bisa mengunggah booking dari spreadsheet, dan
+**Academy** berisi pelajaran video singkat dengan kuis. Lihat
+[Penyiapan terpandu](/id/start/guided-setup/).
+
+### CRM tamu: registrasi, perjanjian sewa, dan kampanye
+
+**Tamu** kini punya bilah tab: **Masa menginap saat ini** menunjukkan siapa yang tiba, menginap atau
+baru pergi dan siapa yang perlu Anda tangani; **Duplikat** menggabungkan catatan orang yang sama;
+**Kampanye** mengirim penawaran via email ke tamu lama yang setuju; dan **Registrasi tamu**
+mengumpulkan data identitas lewat tautan check-in online, mencetak formulir untuk melaporkan tamu
+asing, dan menerbitkan perjanjian sewa yang ditandatangani tamu secara online. Profil tamu kini punya
+label, VIP, catatan tim, linimasa dan persetujuan penawaran. Lihat [Tamu](/id/daily/guests/),
+[Registrasi tamu](/id/daily/guest-registration/) dan [Kampanye tamu](/id/daily/guest-campaigns/).
+
+### Paket baru, uji coba 1 bulan, dan tagihan tahunan
+
+Sejak 30 November, workspace baru memilih salah satu dari tiga paket tetap per listing: **Connect**
+($5), **Connect + Messaging** ($10), dan **Full Package** ($19). Uji coba gratis kini **1 bulan**
+tanpa batas listing, dan **Pindah ke tagihan tahunan** memberi 12 bulan seharga 10. Workspace yang
+memakai Host, Operator, atau harga khusus sebuah negara tetap memakainya. Lihat
+[Paket dan penagihan](/id/setup/billing/).
+
 ## Oktober dan November 2026
 
 ### Masalah, petugas default, dan bukti di Tugas
@@ -196,7 +262,7 @@ Kode promo diterima saat pembayaran. Lihat [Paket dan penagihan](/id/setup/billi
 dan perawatan. **Operator** menambahkan wawasan, pratinjau besok, kotak masuk terpadu, profil tamu,
 wawasan harga, dan upsell, dan harganya turun per pintu seiring pertumbuhan. Anda memilih
 tingkatnya; hanya band di dalam Operator yang mengikuti jumlah listing. Lihat
-[Memilih antara Host dan Operator](/id/setup/billing/#memilih-antara-host-dan-operator).
+[Paket yang tidak dijual lagi](/id/setup/billing/#paket-yang-tidak-dijual-lagi).
 
 ### Tanya Santara AI
 

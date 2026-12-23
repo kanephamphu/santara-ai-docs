@@ -1,6 +1,6 @@
 ---
 title: Gói và thanh toán
-description: Dùng thử miễn phí 3 tháng (90 ngày) với giới hạn ba listing, hai bậc, giá theo listing giảm dần khi bạn lớn lên, và 0% hoa hồng trên booking từ kênh và upsell.
+description: Dùng thử miễn phí 1 tháng (30 ngày), ba gói tính theo listing — Connect, Connect + Messaging và Full Package — thanh toán theo năm, và 0% hoa hồng trên booking từ kênh và upsell.
 sidebar:
   order: 7
 ---
@@ -8,32 +8,29 @@ sidebar:
 **Cài đặt → Thanh toán**. Các con số trên màn hình đó là căn cứ chính thức cho workspace của bạn —
 trang này giải thích hình dạng của chúng.
 
-![Thanh toán khi workspace chưa có thẻ: Bắt đầu dùng thử miễn phí 3 tháng, ô mã giảm giá không bắt buộc, nút Bắt đầu dùng thử miễn phí, và Bạn trả bao nhiêu ở bên dưới.](/screens/billing.vi.png)
+![Thanh toán khi workspace chưa có thẻ: dùng thử miễn phí, ô mã giảm giá không bắt buộc, nút Bắt đầu dùng thử miễn phí, và Bạn trả bao nhiêu ở bên dưới.](/screens/billing.vi.png)
 
 ## Dùng thử
 
-Ba tháng miễn phí — **90 ngày** — và **bắt buộc có thẻ**. Không có khoản nào bị tính vào ngày bạn
-thêm thẻ, và hủy trước ngày thứ 91 thì không mất gì.
+Một tháng miễn phí — **30 ngày** — và **bắt buộc có thẻ**. Không có khoản nào bị tính vào ngày bạn
+thêm thẻ, và hủy trước khi hết dùng thử thì không mất gì.
 
-Workspace chưa có thẻ sẽ mở **Cài đặt → Thanh toán** ở **Bắt đầu dùng thử miễn phí 3 tháng**. Nếu
+Workspace chưa có thẻ sẽ mở **Cài đặt → Thanh toán** ở **Bắt đầu dùng thử miễn phí 1 tháng**. Nếu
 có mã, nhập vào ô **Có mã giảm giá? (không bắt buộc)**, rồi bấm **Bắt đầu dùng thử miễn phí**:
 Stripe mở biểu mẫu thẻ bảo mật của riêng họ, và hôm nay chưa tính phí. Ô **Bạn trả bao nhiêu** bên
 dưới cho biết gói sẽ tốn bao nhiêu mỗi tháng.
 
-:::caution[Bản dùng thử có hai giới hạn, không phải một]
-Nó kết thúc ở **90 ngày hoặc 3 listing, cái nào tới trước.** Kết nối listing thứ tư sẽ chấm dứt bản
-dùng thử ngay lúc đó và tính tiền thẻ của bạn theo gói ứng với số listing bạn có.
+Trước khi xác nhận, bước nhập thẻ tóm tắt điều khoản: **Hôm nay** (chưa tính tiền), **Dùng thử
+đến** một ngày, **Sau đó** — gói và số tiền mỗi tháng — và **Chỗ nghỉ trong dùng thử**.
 
-Nhập dữ liệu thường là việc đầu tiên ai cũng làm, nên một chủ nhà có tám listing sẽ bị tính tiền
-ngay trong lúc onboarding chứ không phải vào ngày thứ 91. Đó là chủ đích — nhưng nó khiến những ai
-chỉ đọc con số ba tháng phải bất ngờ. Màn hình hiện rõ số tiền và hỏi trước khi tính.
-:::
+Trong thời gian dùng thử **không giới hạn số listing**: kết nối bao nhiêu listing cũng được, và lần
+tính tiền đầu tiên vẫn chờ tới khi hết dùng thử.
 
 ### Còn bao nhiêu ngày
 
 **Cài đặt cá nhân** (menu tài khoản ở cuối thanh bên) mở đầu bằng thẻ **Gói của bạn**: gói bạn
 đang dùng và, trong thời gian dùng thử, một vòng tròn đếm ngược số ngày — *Dùng thử miễn phí: còn N
-trong 90 ngày*. Vòng chuyển sang màu hổ phách trong hai ngày cuối. Thẻ này chỉ hiện với người được
+trong 30 ngày*. Vòng chuyển sang màu hổ phách trong hai ngày cuối. Thẻ này chỉ hiện với người được
 xem thông tin thanh toán, nên nhân viên dọn phòng không bao giờ thấy nó.
 
 ### Khi hết dùng thử mà chưa có thẻ
@@ -66,72 +63,57 @@ Booking.com.
 Chỉ những listing **đang hoạt động** mới bị tính. Màn hình Thanh toán hiện số đang bị tính trên tổng
 số của bạn.
 
-## Hai bậc
+## Ba gói
 
-Bạn chọn bậc. Bậc quyết định sản phẩm *làm được gì*, và nó không bao giờ tự đổi khi bạn lớn lên.
+Mọi gói đều là **một mức giá cố định cho mỗi listing, mỗi tháng** — không phí nền, không band. Một
+listing hay năm mươi, listing nào cũng cùng giá. Bạn tự chọn gói; gói không tự đổi khi bạn có thêm
+listing.
 
-| | **Host** | **Operator** |
-| --- | --- | --- |
-| **Giá** | $9,99 mỗi listing, ở mọi quy mô | Giảm dần theo từng listing khi bạn lớn lên — xem các band bên dưới |
-| **Lịch làm việc và lịch phòng** | Có | Có |
-| **Đồng bộ kênh** | Có | Có |
-| **Dọn phòng và bảo trì** | Có | Có |
-| **Insight AI và bản xem trước ngày mai** | — | Có |
-| **Hộp thư hợp nhất và hồ sơ khách** | — | Có |
-| **Insight về giá** | — | Có |
-| **Upsell** | — | Có |
-
-Con số của Host không bao giờ đổi: 30 listing trên Host là $299,70 một tháng. Đó là toàn bộ lời đề
-nghị — một con số, nhân với bao nhiêu listing bạn đang chạy.
-
-### Các band của Operator
-
-Bên trong Operator, **band** chạy theo số listing của bạn. Ở đây không có gì để chọn; đó là phép
-tính.
-
-| Band | Listing | Phí nền | Mỗi listing thêm |
+| | **Connect** | **Connect + Messaging** | **Full Package** |
 | --- | --- | --- | --- |
-| **Operator** | 1–10 | $29/tháng, gồm listing đầu tiên | $25 |
-| **Portfolio** | 11–40 | $254/tháng, gồm mười listing đầu | $18 |
-| **Enterprise** | 41+ | từ $794/tháng, gồm bốn mươi listing đầu | $12 |
+| **Giá** | $5 mỗi listing mỗi tháng | $10 mỗi listing mỗi tháng | $19 mỗi listing mỗi tháng |
+| **Đồng bộ kênh và lịch** | Có | Có | Có |
+| **Tin nhắn và Bản tin hằng ngày** | Chỉ xem | Tự trả lời khách, có mẫu tin và trả lời đánh giá | Tất cả, cộng AI trả lời và trả lời tự động |
+| **Giá linh hoạt và upsell** | — | — | Có |
+| **Website đặt phòng trực tiếp** | — | — | Có |
+| **Báo cáo và báo cáo cho chủ nhà** | — | — | Có |
+| **Hỏi Santi và phiếu sự cố** | — | — | Có |
+| **Dọn phòng và bảo trì** | — | — | Có |
+| **Xử lý việc từ Bản tin hằng ngày, và quyền truy cập MCP** | — | — | Có |
 
-Các band là **liên tục**: mỗi phí nền đúng bằng giá của band trước ở đúng số listing đó
-($29 + 9 × $25 = $254; $254 + 30 × $18 = $794). Không có bước nhảy khi vượt ranh giới — listing thứ
-mười một đơn giản là rẻ hơn listing thứ mười.
+[Trang bảng giá](https://www.santara.ai/pricing/) và **Cài đặt → Thanh toán** hiện con số mới nhất.
 
-**Enterprise chỉ bán qua báo giá.** Nó đi kèm SLA và onboarding riêng, và Portfolio về mặt số học
-luôn rẻ hơn ở mọi số lượng, nên không có con số listing nào mà một luồng tự thanh toán có thể chào
-nó một cách trung thực. Trên bốn mươi listing, [hãy nói chuyện với chúng tôi](/vi/help/support/).
+### Các gói không còn bán
 
-## Thị trường có giá riêng
+Workspace đăng ký trước ngày 30/11/2026 có thể đang dùng **Host**, **Operator**, **Portfolio** hoặc
+**Enterprise**, hoặc giá riêng của một quốc gia, như giá của Việt Nam. Bạn giữ nguyên gói đó, giá và
+tính năng của nó, chừng nào bạn còn dùng. Màn hình Thanh toán gắn nhãn **Gói cũ** và cho biết bạn sẽ
+trả bao nhiêu theo giá hiện tại — xem [Gói cũ và giá thỏa thuận](#gói-cũ-và-giá-thỏa-thuận).
 
-Một số quốc gia có bảng giá riêng — bắt đầu từ Việt Nam. Đây là bảng giá đơn giản nhất chúng tôi công
-bố: **một mức giá duy nhất cho mỗi tin đăng mỗi tháng, bằng tiền địa phương.** Không phí nền, không chia
-bậc, không phân nhóm. Một tin đăng hay năm mươi tin đăng đều cùng đơn giá, và gói này bao gồm **trọn
-bộ sản phẩm** — mọi thứ trong cột Operator ở trên.
+## Đổi gói
 
-Mức giá cho quốc gia của bạn có trên [trang bảng giá](https://www.santara.ai/vi/bang-gia/) — trang này
-hiển thị giá theo nơi bạn đang ở — và, sau khi đăng ký, trong **Settings → Billing**. Giá được tính
-bằng tiền địa phương, không phải đô la quy đổi khi thanh toán.
+Đổi ở **Cài đặt → Thanh toán** bằng **Chuyển sang Connect**, **Chuyển sang Connect + Messaging**
+hoặc **Chuyển sang Full Package**. Chỉ **chủ workspace** mới đổi được:
 
-**Bạn thuộc bảng giá nào được xác định khi workspace được tạo**, dựa trên quốc gia bạn đăng ký từ
-đó — nghĩa là theo nhà điều hành chứ không theo bất động sản. Một nhà quản lý ở ngoài Việt Nam sẽ
-dùng bảng giá toàn cầu ở trên ngay cả khi mọi tin đăng đều ở Việt Nam, và ngược lại cũng vậy. Sau
-đó nó không tự đổi: một thẻ chỉ có thể bị tính bằng một loại tiền, nên chuyển giữa hai bảng giá
-nghĩa là một đăng ký mới chứ không phải một thiết lập — [liên hệ với chúng tôi](/vi/help/support/)
-nếu bạn đang ở sai bảng giá.
+- **Lên gói cao hơn** có hiệu lực **ngay**. Thẻ bị tính hôm nay cho phần chênh lệch, và thời gian
+  chưa dùng được trừ lại.
+- **Xuống gói thấp hơn** có hiệu lực **từ kỳ gia hạn tiếp theo**. Không tính thêm, không hoàn tiền,
+  và bạn giữ tính năng hiện tại tới lúc đó.
 
-## Chọn giữa Host và Operator
+Sự lệch này là cố ý: có thêm tính năng thì không nên phải chờ, còn mất tính năng thì không nên xảy
+ra giữa tháng một cách vô tình.
 
-Đổi từ **Cài đặt → Thanh toán**, và chỉ **chủ sở hữu workspace** mới đổi được:
+## Thanh toán theo năm
 
-- **Host → Operator** có hiệu lực **ngay lập tức**. Thẻ của bạn bị tính hôm đó cho phần thay đổi, và
-  thời gian Host chưa dùng được quy đổi thành tín dụng.
-- **Operator → Host** có hiệu lực **ở kỳ gia hạn kế tiếp**. Không bị tính tiền và không hoàn tiền,
-  và bạn vẫn giữ các tính năng Operator cho tới lúc đó.
+Với **Connect** và **Full Package**, **Chuyển sang thanh toán theo năm** trả trước 12 tháng với giá
+10 tháng — màn hình hiện số tiền cả năm và khoản bạn tiết kiệm.
 
-Sự bất đối xứng này là chủ đích: có thêm tính năng thì không nên phải chờ, còn mất tính năng thì
-không nên xảy ra giữa tháng vì sơ ý.
+- Chuyển xong, thẻ bị tính hôm nay cho cả năm, phần chưa dùng của tháng này được trừ lại. Trong thời
+  gian dùng thử thì chưa tính gì: năm đầu được tính khi hết dùng thử.
+- **Chuyển sang trả theo tháng** biến thời gian năm chưa dùng thành tín dụng trong tài khoản, dùng
+  để trả các hóa đơn tháng cho tới khi hết. Không hoàn tiền về thẻ.
+
+Không chuyển được khi đang có giảm giá hoặc đang chờ hủy gói.
 
 ## Hoa hồng
 
@@ -155,8 +137,8 @@ một thay đổi âm thầm trên hóa đơn.
 4. Bạn xác nhận, và thẻ bị tính ngay tại đó.
 
 Nếu thẻ bị từ chối, **không có khoản nào bị tính và không listing nào được thêm**. Nếu bạn chưa lưu
-thẻ, bạn sẽ được đưa đi thêm thẻ trước. Nếu bạn vẫn đang dùng thử và đây chính là listing vượt giới
-hạn, hộp thoại nói thẳng ra — nó chấm dứt bản dùng thử và bắt đầu gói ngay hôm đó.
+thẻ, bạn sẽ được đưa đi thêm thẻ trước. Nếu kỳ này bạn đã trả cho nhiều listing hơn số đang
+dùng, màn hình báo **Đã trả trước trong kỳ này** — bạn thêm số đó vào không tốn phí tới kỳ gia hạn.
 
 Có thể áp dụng **mã khuyến mãi** khi thanh toán. Mã không cộng dồn với ưu đãi đã có trên gói của bạn.
 

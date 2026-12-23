@@ -2,7 +2,7 @@
 title: Bagaimana Santara AI disusun
 description: Workspace, properti, kamar, rate plan, listing, koneksi. Enam kata yang menjelaskan setiap layar dalam produk.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Hampir semua pertanyaan "ini letaknya di mana?" terjawab oleh enam kata ini. Layak lima menit.

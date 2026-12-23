@@ -93,6 +93,22 @@ The lockout message is currently shown in English even when the rest of the sign
 Indonesian or Vietnamese. It means what it says above.
 :::
 
+## Signing in with Google
+
+**Sign in with Google**, under the email form on the sign-in and sign-up pages, signs you in with
+your Google account — no password and no code, because Google has already confirmed your email.
+
+- If a Santara AI account already uses that email, you land in it.
+- If none does, a new account is created, without a password. You can always sign in to it with
+  Google or a code by email, or set a password through **Forgot your password?**.
+- Google only works for a Google account whose email Google has verified.
+
+## Signing in with a code
+
+On the sign-in page, **Email me a sign-in code** sends a six-digit code to your inbox instead of
+asking for your password. The email also has a button that signs you in in one tap. The code lasts
+15 minutes; **Resend code** sends a new one. It only works for an account whose email is verified.
+
 ## Staying signed in
 
 A session lasts **30 days** and renews as you use the product, so day-to-day you are not asked to

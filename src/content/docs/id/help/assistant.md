@@ -134,10 +134,10 @@ bisa.
 
 ## Percakapan
 
-Santi di dashboard **tidak menyimpan riwayat percakapan**. Obrolan hanya hidup di tab yang terbuka:
-**Santi tidak menyimpan obrolan ini — obrolan hilang saat Anda memuat ulang atau menutup tab.**
+Santi di dashboard **menyimpan satu obrolan per browser**: *Obrolan ini disimpan di browser ini
+selama 7 hari sejak pesan terakhir.* Memuat ulang atau menutup tab tidak menghilangkannya.
 **Obrolan baru** menghapusnya dengan sengaja. Tidak ada daftar percakapan lama untuk dibuka kembali
-dan tidak ada yang perlu dihapus — bila sebuah jawaban penting, salin dulu sebelum pergi.
+— bila sebuah jawaban perlu disimpan lebih lama, salin dulu.
 
 [Asisten di aplikasi mobile](/id/mobile/ai-assistant/) adalah pengecualian: ia menyimpan percakapan
 Anda, per orang dan per workspace, jadi co-host tidak pernah melihat milik Anda.

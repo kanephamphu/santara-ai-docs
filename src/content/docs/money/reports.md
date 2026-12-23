@@ -109,8 +109,8 @@ bookkeeping system — it is the operational record that feeds one.
 
 ## Which plan includes it
 
-Reports is part of the **Operator** plan and every plan above it. On **Host**, the page opens to a
-locked panel that explains what the upgrade adds. See [Plans and billing](/setup/billing/).
+Reports is part of **Full Package**, and of the older **Operator** plans. On **Connect** and
+**Connect + Messaging** (and the older **Host**), the page opens to a locked panel that explains what the upgrade adds. See [Plans and billing](/setup/billing/).
 
 ## Occupancy, ADR and RevPAR
 
