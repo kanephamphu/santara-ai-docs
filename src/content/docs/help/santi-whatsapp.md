@@ -46,8 +46,9 @@ and keeps it short.
 
 Santi reads text, photos and **voice messages**. Send a voice message (up to 2 minutes) and Santi
 shows what it heard — *🎤 I heard: "…"* — then answers. A change you ask for by voice still comes
-as a card you confirm by tapping; a spoken "ok" never confirms it. Stickers, videos and files are
-ignored.
+as a card you confirm by tapping; a spoken "ok" never confirms it. Santi can't read
+videos, locations, contacts or files yet: it tells you so, and you can send text, a photo or a voice
+message instead. Stickers are ignored.
 
 ### Buttons and menu
 
@@ -58,8 +59,8 @@ Type **/** in the chat to see **/today**, **/jobs**, **/guests** and **/workspac
 ### Changes ask first
 
 When you ask for a change — block dates, send a guest reply, assign a clean — Santi lists
-**every detail** of it under the answer (what changes, from what to what) with **✅ Confirm** and
-**Cancel**. Tap **✅ Confirm** once — or simply reply **OK** — and it's done. Reply **No** or tap
+**every detail** of it in your language (what changes, from what to what), then asks *"Go ahead? Tap
+a button or reply OK."* with **✅ Confirm** and **Cancel**. Tap **✅ Confirm** once — or simply reply **OK** — and it's done. Reply **No** or tap
 **Cancel** to drop it. Nothing changes before that, and only the person who asked can confirm. Big changes, such as cancelling a booking, can't be undone, so a tap or **OK** isn't enough: reply exactly **YES DO IT** in your private chat with Santi — or confirm in the Santi app.
 
 When there are more than three choices, WhatsApp shows them as a list: tap the button under the
@@ -91,12 +92,18 @@ job within 30 minutes.
 Linked people also get Santi's notices here: the morning summary, new bookings and cancellations,
 and guests who have waited more than two hours for a reply.
 
+The morning summary shows who arrives and who leaves today, where, and the time if it's known — plus
+guests waiting for a reply and today's cleans. Long lists show the first five guests and how many more.
+
 Each notice has buttons that answer right in the chat — **📋 Today**, **Details**, **✍️ Draft reply** and more. Cleaners also get a reminder about 30 minutes before a clean starts, with **▶ Start**.
 
 :::note[The 24-hour window]
 WhatsApp lets Santi message you only within **24 hours of your last message** to it. If you haven't
 written to Santi today, a notice can't reach you on WhatsApp — open the Santi app, or send Santi any
 message to open the window again.
+
+A **reminder you asked Santi for** isn't lost: if it couldn't reach you, Santi sends it after your next
+message, with the time it was meant for.
 :::
 
 ## Commands
