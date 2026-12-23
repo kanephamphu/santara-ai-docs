@@ -12,7 +12,9 @@ Santara AI miliknya sendiri**, jadi Santi hanya melihat dan melakukan apa yang d
 Satu-satunya perbedaan: **bot Zalo tidak punya tombol.** Di mana Telegram menampilkan tombol, Santi di
 Zalo mengirim **pilihan bernomor**, dan Anda membalas dengan angkanya:
 
-> 📝 Blokir Villa A · 1 malam (12 Nov). Balas 1 atau OK untuk menjalankannya.
+> 📝 Blokir Villa A · 1 malam (12 Nov)
+>
+> Lanjutkan? Balas dengan angka, atau OK.
 >
 > **[1] ✅ Konfirmasi   [2] Batal**
 
@@ -48,8 +50,9 @@ Semua yang ada di [Santi di Telegram](/id/help/santi-telegram/) berlaku di sini,
 pengganti tombol:
 
 - **Pertanyaan** — tulis seperti biasa; Santi menjawab dalam bahasa Anda.
-- **Perubahan** — Santi menampilkan semua detailnya dulu; balas **1** (atau **OK**) sekali untuk konfirmasi, **2** (atau **Tidak**) untuk membatalkan.
-  Perubahan besar, seperti membatalkan pemesanan, perlu balasan persis **YA LAKUKAN**.
+- **Perubahan** — Santi menampilkan semua detailnya dulu, dalam bahasa Anda; balas **1** sekali untuk konfirmasi, **2**
+  untuk membatalkan. Di chat pribadi, **OK** dan **Tidak** juga bisa; di grup, hanya angkanya. Perubahan
+  besar, seperti membatalkan pemesanan, perlu balasan persis **YA LAKUKAN** di chat pribadi.
 - **Langkah berikutnya** — setelah menjawab, Santi menawarkan langkah berikutnya bernomor; balas dengan nomornya dan Santi menjawabnya di sini.
 - **/jobs** — tugas kebersihan hari ini sebagai daftar bernomor: *[1] ▶ Mulai · Villa A*, *[2] ✅
   Selesai · Villa A*… Balas dengan angkanya untuk memulai atau menyelesaikan tugas.
@@ -90,7 +93,11 @@ di Zalo masih Beta, jadi kalau Santi melewatkan pesan di grup, mulai dengan **@S
 Orang yang sudah tertaut menerima pemberitahuan Santi — ringkasan pagi, pemesanan baru dan pembatalan,
 tamu yang menunggu lebih dari dua jam — di chat Zalo **pribadi** dengan Santi, tidak pernah di grup.
 
-Setiap pemberitahuan punya tombol yang menjawab langsung di chat — **📋 Hari ini**, **Detail**, **✍️ Buat balasan**, dan lainnya. Petugas kebersihan juga mendapat pengingat sekitar 30 menit sebelum mulai, dengan tombol **▶ Mulai**.
+Ringkasan pagi menampilkan siapa yang tiba dan berangkat hari ini, di mana, dan jam berapa (jika sudah
+diketahui) — juga tamu yang menunggu balasan dan tugas kebersihan hari ini. Daftar panjang menampilkan
+lima tamu pertama dan jumlah sisanya.
+
+Setiap pemberitahuan disertai pilihan bernomor — **📋 Hari ini**, **Detail**, **✍️ Buat balasan**, dan lainnya. Balas dengan angkanya dan Santi menjawab langsung di chat. Petugas kebersihan juga mendapat pengingat sekitar 30 menit sebelum mulai, dengan pilihan **[1] ▶ Mulai**.
 
 ## Perintah
 
@@ -101,5 +108,5 @@ Setiap pemberitahuan punya tombol yang menjawab langsung di chat — **📋 Hari
 | **/guests** | Tamu yang menunggu balasan |
 | **/use** | Hubungkan grup ini ke workspace Anda (host, admin, co-host) |
 | **/help** | Apa yang bisa Santi lakukan di sini |
-| **/workspace** | Lihat workspace Anda, atau ganti dengan tombol atau **/workspace** *nama* (chat pribadi) |
+| **/workspace** | Lihat workspace Anda, atau ganti dengan angka atau **/workspace** *nama* (chat pribadi) |
 | **/unlink** | Putuskan akun Zalo Anda |

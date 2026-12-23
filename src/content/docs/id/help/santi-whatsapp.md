@@ -48,7 +48,8 @@ singkat.
 Santi membaca teks, foto, dan **pesan suara**. Kirim pesan suara (maksimal 2 menit), Santi
 menampilkan apa yang didengarnya — *🎤 Saya dengar: "…"* — lalu menjawab. Perubahan yang diminta
 lewat suara tetap muncul sebagai kartu yang Anda konfirmasi dengan mengetuk; mengucapkan "ok" tidak
-pernah mengonfirmasinya. Stiker, video, dan file diabaikan.
+pernah mengonfirmasinya. Santi belum bisa membaca video, lokasi, kontak, atau file: Santi akan
+memberi tahu Anda, dan Anda bisa mengirim teks, foto, atau pesan suara. Stiker diabaikan.
 
 ### Tombol dan menu
 
@@ -59,8 +60,8 @@ Ketik **/** di chat untuk melihat **/today**, **/jobs**, **/guests**, dan **/wor
 ### Perubahan selalu bertanya dulu
 
 Saat Anda meminta perubahan — memblokir tanggal, mengirim balasan ke tamu, menugaskan kebersihan —
-Santi menampilkan **semua detailnya** di bawah jawaban (apa yang berubah, dari apa menjadi apa), dengan
-tombol **✅ Konfirmasi** dan **Batal**. Ketuk **✅ Konfirmasi** sekali — atau cukup balas **OK** — dan
+Santi menampilkan **semua detailnya** dalam bahasa Anda (apa yang berubah, dari apa menjadi apa), lalu
+bertanya *"Lanjutkan? Ketuk tombol atau balas OK."* dengan tombol **✅ Konfirmasi** dan **Batal**. Ketuk **✅ Konfirmasi** sekali — atau cukup balas **OK** — dan
 selesai. Balas **Tidak** atau ketuk **Batal** untuk membatalkan. Tidak ada yang berubah sebelum itu, dan
 hanya orang yang meminta yang bisa mengonfirmasi. Perubahan besar, seperti membatalkan pemesanan, tidak bisa dibatalkan, jadi ketukan atau **OK** tidak cukup: balas persis **YA LAKUKAN** di chat pribadi dengan Santi — atau konfirmasi di aplikasi Santi.
 
@@ -94,12 +95,19 @@ tugasnya dalam 30 menit.
 Orang yang sudah tertaut juga menerima pemberitahuan Santi di sini: ringkasan pagi, pemesanan baru dan
 pembatalan, serta tamu yang menunggu balasan lebih dari dua jam.
 
+Ringkasan pagi menampilkan siapa yang tiba dan berangkat hari ini, di mana, dan jam berapa (jika sudah
+diketahui) — juga tamu yang menunggu balasan dan tugas kebersihan hari ini. Daftar panjang menampilkan
+lima tamu pertama dan jumlah sisanya.
+
 Setiap pemberitahuan punya tombol yang menjawab langsung di chat — **📋 Hari ini**, **Detail**, **✍️ Buat balasan**, dan lainnya. Petugas kebersihan juga mendapat pengingat sekitar 30 menit sebelum mulai, dengan tombol **▶ Mulai**.
 
 :::note[Aturan 24 jam]
 WhatsApp hanya mengizinkan Santi mengirim pesan kepada Anda dalam **24 jam sejak pesan terakhir Anda**
 ke Santi. Kalau hari ini Anda belum mengirim pesan ke Santi, pemberitahuan tidak bisa sampai lewat
 WhatsApp — buka aplikasi Santi, atau kirim pesan apa saja ke Santi untuk membukanya lagi.
+
+**Pengingat yang Anda minta dari Santi** tidak hilang: kalau belum sampai, Santi mengirimnya setelah
+pesan Anda berikutnya, dengan waktu pengingat aslinya.
 :::
 
 ## Perintah

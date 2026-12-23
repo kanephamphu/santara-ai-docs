@@ -46,7 +46,9 @@ gọn.
 
 Santi đọc tin nhắn chữ, ảnh và **tin nhắn thoại**. Gửi tin nhắn thoại (tối đa 2 phút), Santi hiện
 điều nó nghe được — *🎤 Mình nghe được: "…"* — rồi trả lời. Thay đổi yêu cầu bằng giọng nói vẫn hiện
-thành thẻ để bạn bấm xác nhận; nói "ok" không bao giờ tự xác nhận. Sticker, video và tệp sẽ bị bỏ qua.
+thành thẻ để bạn bấm xác nhận; nói "ok" không bao giờ tự xác nhận. Santi
+chưa đọc được video, vị trí, danh bạ hay tệp: Santi sẽ báo cho bạn biết, và bạn có thể gửi chữ, ảnh
+hoặc tin nhắn thoại. Sticker sẽ bị bỏ qua.
 
 ### Nút và menu
 
@@ -57,8 +59,8 @@ Gõ **/** trong chat để thấy **/today**, **/jobs**, **/guests** và **/work
 ### Thay đổi luôn hỏi trước
 
 Khi bạn yêu cầu một thay đổi — chặn lịch, gửi trả lời cho khách, phân công việc dọn — Santi liệt
-kê **đầy đủ chi tiết** ngay dưới câu trả lời (thay đổi gì, từ giá trị nào sang giá trị nào), kèm nút
-**✅ Xác nhận** và **Hủy**. Bấm **✅ Xác nhận** một lần — hoặc chỉ cần trả lời **OK** — là xong. Trả
+kê **đầy đủ chi tiết** bằng ngôn ngữ của bạn (thay đổi gì, từ giá trị nào sang giá trị nào), rồi hỏi
+*"Thực hiện nhé? Bấm nút hoặc trả lời OK."* kèm nút **✅ Xác nhận** và **Hủy**. Bấm **✅ Xác nhận** một lần — hoặc chỉ cần trả lời **OK** — là xong. Trả
 lời **Không** hoặc bấm **Hủy** để bỏ. Không có gì thay đổi trước đó, và chỉ người yêu cầu mới xác nhận
 được. Thay đổi lớn, như hủy một đặt phòng, không hoàn tác được, nên bấm nút hay trả lời **OK** là chưa đủ: trả lời đúng **ĐỒNG Ý THỰC HIỆN** trong chat riêng với Santi — hoặc xác nhận trong ứng dụng Santi.
 
@@ -89,12 +91,18 @@ vào việc trong Santara AI. Gửi một lần, tối đa 10 ảnh mỗi việc
 Người đã liên kết nhận thông báo của Santi ở đây: tóm tắt buổi sáng, đặt phòng mới và hủy phòng, và
 khách đã chờ trả lời hơn hai giờ.
 
+Tóm tắt buổi sáng cho biết hôm nay ai đến, ai đi, ở đâu và mấy giờ (nếu đã biết) — cùng số khách đang
+chờ trả lời và việc dọn hôm nay. Danh sách dài hiện năm khách đầu và số khách còn lại.
+
 Mỗi thông báo có nút trả lời ngay trong chat — **📋 Hôm nay**, **Chi tiết**, **✍️ Soạn trả lời** và hơn nữa. Nhân viên dọn phòng còn nhận lời nhắc khoảng 30 phút trước giờ dọn, kèm nút **▶ Bắt đầu**.
 
 :::note[Quy tắc 24 giờ]
 WhatsApp chỉ cho Santi nhắn bạn trong vòng **24 giờ kể từ tin nhắn cuối của bạn** gửi Santi. Nếu hôm
 nay bạn chưa nhắn Santi, thông báo không đến được qua WhatsApp — hãy mở ứng dụng Santi, hoặc nhắn Santi
 bất cứ điều gì để mở lại.
+
+**Lời nhắc bạn đã nhờ Santi** không bị mất: nếu chưa gửi được, Santi sẽ gửi sau tin nhắn tiếp theo của
+bạn, kèm thời gian nhắc ban đầu.
 :::
 
 ## Lệnh
