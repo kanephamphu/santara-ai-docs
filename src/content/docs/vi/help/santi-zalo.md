@@ -12,7 +12,9 @@ mình**, nên Santi chỉ xem và làm những gì vai trò của họ cho phép
 Khác biệt duy nhất: **bot Zalo không có nút bấm.** Chỗ nào Telegram có nút, Santi trên Zalo gửi **lựa
 chọn đánh số**, và bạn trả lời bằng con số:
 
-> 📝 Chặn Villa A · 1 đêm (12/11). Trả lời 1 hoặc OK để thực hiện.
+> 📝 Chặn Villa A · 1 đêm (12/11)
+>
+> Thực hiện nhé? Trả lời bằng số, hoặc OK.
 >
 > **[1] ✅ Xác nhận   [2] Hủy**
 
@@ -48,8 +50,9 @@ Mọi thứ trong [Santi trên Telegram](/vi/help/santi-telegram/) đều dùng 
 cho nút:
 
 - **Câu hỏi** — viết bình thường; Santi trả lời bằng ngôn ngữ của bạn.
-- **Thay đổi** — Santi liệt kê đầy đủ chi tiết trước; trả lời **1** (hoặc **OK**) một lần để xác nhận, **2** (hoặc **Không**) để hủy.
-  Thay đổi lớn, như hủy đặt phòng, cần trả lời đúng **ĐỒNG Ý THỰC HIỆN**.
+- **Thay đổi** — Santi liệt kê đầy đủ chi tiết trước, bằng ngôn ngữ của bạn; trả lời **1** một lần để xác nhận, **2** để
+  hủy. Trong chat riêng, **OK** và **Không** cũng dùng được; trong nhóm thì chỉ dùng số. Thay đổi lớn,
+  như hủy đặt phòng, cần trả lời đúng **ĐỒNG Ý THỰC HIỆN** trong chat riêng.
 - **Bước tiếp theo** — sau câu trả lời, Santi gợi ý các bước tiếp theo có đánh số; trả lời bằng con số là Santi trả lời ngay tại đây.
 - **/jobs** — lịch dọn hôm nay dạng danh sách số: *[1] ▶ Bắt đầu · Villa A*, *[2] ✅ Xong · Villa A*…
   Trả lời bằng con số để bắt đầu hoặc báo xong một việc.
@@ -88,7 +91,10 @@ Zalo vẫn đang Beta, nên nếu Santi bỏ sót tin nhắn trong nhóm, hãy b
 Người đã liên kết nhận thông báo của Santi — tóm tắt buổi sáng, đặt phòng mới và hủy phòng, khách chờ
 trả lời hơn hai giờ — trong chat Zalo **riêng** với Santi, không bao giờ trong nhóm.
 
-Mỗi thông báo có nút trả lời ngay trong chat — **📋 Hôm nay**, **Chi tiết**, **✍️ Soạn trả lời** và hơn nữa. Nhân viên dọn phòng còn nhận lời nhắc khoảng 30 phút trước giờ dọn, kèm nút **▶ Bắt đầu**.
+Tóm tắt buổi sáng cho biết hôm nay ai đến, ai đi, ở đâu và mấy giờ (nếu đã biết) — cùng số khách đang
+chờ trả lời và việc dọn hôm nay. Danh sách dài hiện năm khách đầu và số khách còn lại.
+
+Mỗi thông báo kèm các lựa chọn đánh số — **📋 Hôm nay**, **Chi tiết**, **✍️ Soạn trả lời** và hơn nữa. Trả lời bằng con số là Santi trả lời ngay trong chat. Nhân viên dọn phòng còn nhận lời nhắc khoảng 30 phút trước giờ dọn, kèm lựa chọn **[1] ▶ Bắt đầu**.
 
 ## Lệnh
 
@@ -99,5 +105,5 @@ Mỗi thông báo có nút trả lời ngay trong chat — **📋 Hôm nay**, **
 | **/guests** | Khách đang chờ trả lời |
 | **/use** | Kết nối nhóm này với workspace (chủ nhà, admin, đồng chủ nhà) |
 | **/help** | Santi làm được gì ở đây |
-| **/workspace** | Xem workspace đang dùng, hoặc đổi bằng nút hay **/workspace** *tên* (chat riêng) |
+| **/workspace** | Xem workspace đang dùng, hoặc đổi bằng con số hay **/workspace** *tên* (chat riêng) |
 | **/unlink** | Ngắt kết nối tài khoản Zalo của bạn |

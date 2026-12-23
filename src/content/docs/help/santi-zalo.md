@@ -12,7 +12,9 @@ Santara AI login, so Santi only sees and does what their role allows.
 The one difference: **Zalo bots have no buttons.** Wherever Telegram shows buttons, Santi on Zalo
 sends **numbered choices**, and you answer with the number:
 
-> 📝 Block Villa A · 1 night (12 Nov). Reply 1 or OK to do it.
+> 📝 Block Villa A · 1 night (12 Nov)
+>
+> Go ahead? Reply with a number, or OK.
 >
 > **[1] ✅ Confirm   [2] Cancel**
 
@@ -47,8 +49,9 @@ that isn't you, don't press the button.
 Everything on [Santi on Telegram](/help/santi-telegram/) works here, with numbers instead of taps:
 
 - **Questions** — write normally; Santi answers in your language.
-- **Changes** — Santi lists every detail first; reply **1** (or **OK**) once to confirm, **2** (or **No**) to cancel.
-  Big changes, like cancelling a booking, need the exact reply **YES DO IT**.
+- **Changes** — Santi lists every detail first, in your language; reply **1** once to confirm, **2** to cancel. In
+  your private chat, **OK** and **No** work too; in a group, only the number does. Big changes, like
+  cancelling a booking, need the exact reply **YES DO IT** in your private chat.
 - **Next steps** — after an answer Santi offers numbered next steps; reply with the number and Santi answers it here.
 - **/jobs** — today's cleaning as a numbered list: *[1] ▶ Start · Villa A*, *[2] ✅ Done · Villa A*…
   Reply with the number to start or finish a clean.
@@ -88,7 +91,10 @@ Beta at Zalo, so if Santi misses a message in a group, start it with **@Santi** 
 Linked people get Santi's notices — morning summary, new bookings and cancellations, guests waiting
 more than two hours — in their **private** Zalo chat with Santi, never in a group.
 
-Each notice has buttons that answer right in the chat — **📋 Today**, **Details**, **✍️ Draft reply** and more. Cleaners also get a reminder about 30 minutes before a clean starts, with **▶ Start**.
+The morning summary shows who arrives and who leaves today, where, and the time if it's known — plus
+guests waiting for a reply and today's cleans. Long lists show the first five guests and how many more.
+
+Each notice comes with numbered choices — **📋 Today**, **Details**, **✍️ Draft reply** and more. Reply with the number and Santi answers right in the chat. Cleaners also get a reminder about 30 minutes before a clean starts, with **[1] ▶ Start**.
 
 ## Commands
 
@@ -99,5 +105,5 @@ Each notice has buttons that answer right in the chat — **📋 Today**, **Deta
 | **/guests** | Guests waiting for a reply |
 | **/use** | Connect this group to your workspace (hosts, admins, co-hosts) |
 | **/help** | What Santi can do here |
-| **/workspace** | See your workspace, or switch with a button or **/workspace** *name* (private chat) |
+| **/workspace** | See your workspace, or switch with a number or **/workspace** *name* (private chat) |
 | **/unlink** | Disconnect your Zalo account |
