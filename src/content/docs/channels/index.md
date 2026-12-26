@@ -37,6 +37,7 @@ tile and a three-step setup opens.
 | **Airbnb** | Connect, choose listings, import. Santara AI creates the properties and rooms from your listings — [Connect Airbnb](/channels/airbnb/) |
 | **Booking.com** | Choose property, connect and map (your Hotel ID), import — [Connect Booking.com](/channels/booking-com/) |
 | **Every other channel** — Agoda, Expedia, Trip.com, Traveloka, Tiket.com, Hostelworld and more | Choose property, connect and map, import — [Connect another channel](/channels/other-channels/) |
+| **WhatsApp** | Sign in with Facebook and pick your number. For guest messages only, no bookings or rates — [Connect WhatsApp](/channels/whatsapp/) |
 | **Your booking site** | Built into Santara AI, no connection needed — [Your direct booking site](/setup/booking-site/) |
 
 **Every channel except Airbnb needs a property with a room first.** Until you have one, its tile
@@ -52,9 +53,10 @@ hand to it — see [If you already use PriceLabs](/money/pricing/#if-you-already
 Every channel gets the same calendar, rates and restrictions, and brings bookings, cancellations
 and guests in. Two things differ by channel:
 
-- **Guest messages.** Replies go out on **Airbnb, Booking.com and Expedia** only — those are the
-  channels that pass guest messaging through a connection. On any other channel, answer the
-  guest in that channel's own inbox.
+- **Guest messages.** Among the booking channels, replies go out on **Airbnb, Booking.com and
+  Expedia** only — those pass guest messaging through a connection. On any other booking channel,
+  answer the guest in that channel's own inbox. Guests who write on WhatsApp get your reply there once
+  you [connect your number](/channels/whatsapp/).
 - **Reviews** arrive, and can be answered, where the channel passes them on.
 
 ![Settings → Channels → Add a channel, before anything is connected: Available channels, with search and the All, OTAs, Revenue tools and Messaging filters, and Connect on every tile.](/screens/channels.en.png)

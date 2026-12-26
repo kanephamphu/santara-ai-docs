@@ -6,8 +6,10 @@ sidebar:
 ---
 
 Mỗi hội thoại với khách là một luồng, từ mọi kênh đã kết nối. Trả lời bạn gửi ở đây sẽ đi ra qua đúng
-kênh khách đã đặt — khách thấy nó trong ứng dụng Airbnb, Booking.com hay Expedia, như họ mong đợi. Chỉ ba kênh đó
-nhận được trả lời; xem [Các kênh được hỗ trợ](/vi/channels/#các-kênh-được-hỗ-trợ).
+kênh khách đã đặt — khách thấy nó trong ứng dụng Airbnb, Booking.com hay Expedia, như họ mong đợi. Đó là ba kênh
+bán phòng nhận được trả lời; xem [Các kênh được hỗ trợ](/vi/channels/#các-kênh-được-hỗ-trợ). Tin nhắn từ số
+WhatsApp của bạn cũng về được đây và trả lời theo cùng cách — xem
+[Kết nối WhatsApp](/vi/channels/whatsapp/).
 
 ![Hộp thư, với một luồng đã ghim đang cần phản hồi mở ở giữa, nút Đánh dấu đã xử lý ở đầu luồng, và chi tiết đặt phòng cùng tóm tắt AI bên cạnh.](/screens/messages.vi.png)
 
@@ -214,7 +216,7 @@ thoại này đến 07:00, sau 5 phút** — kèm **Đổi** để mở tab. M�
 **Gửi ngay**, **Sửa** và **Huỷ**. **Thử** trong tab chạy một tin nhắn mẫu của khách qua quy tắc của
 bạn mà không gửi gì.
 
-Tự động trả lời chỉ hoạt động trên các kênh nhận được trả lời — Airbnb, Booking.com và Expedia.
+Tự động trả lời chỉ hoạt động trên Airbnb, Booking.com và Expedia.
 
 ## Phàn nàn trở thành ticket
 

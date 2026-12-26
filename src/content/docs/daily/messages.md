@@ -7,8 +7,9 @@ sidebar:
 
 One thread per guest conversation, from every connected channel. A reply you send here goes back
 out through the channel the guest booked on — the guest sees it in the Airbnb, Booking.com or Expedia
-app, as they expect to. Those three are the channels replies can go out on; see
-[Supported channels](/channels/#supported-channels).
+app, as they expect to. Those are the three booking channels replies can go out on; see
+[Supported channels](/channels/#supported-channels). Chats from your own WhatsApp number can be here
+too, and you reply to them the same way — see [Connect WhatsApp](/channels/whatsapp/).
 
 ![The inbox, with a pinned thread that needs a reply open in the middle, Mark handled in its header, and the reservation details and AI summary beside it.](/screens/messages.en.png)
 
@@ -216,7 +217,7 @@ thread until 07:00, after 5 min** — with **Change** to open the tab. A pending
 countdown with **Send now**, **Edit** and **Cancel**. **Try it** on the tab runs a sample guest
 message through your rule without sending anything.
 
-Auto-reply only works on channels that accept replies — Airbnb, Booking.com and Expedia.
+Auto-reply works on Airbnb, Booking.com and Expedia only.
 
 ## Complaints become tickets
 

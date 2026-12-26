@@ -11,6 +11,14 @@ bug fixes are left out unless they change what you see.
 This page starts in July 2026, when this manual was first published. Every page also carries its
 own **Last updated** date at the foot, which is the finer-grained answer to "has this changed?".
 
+## December 2026
+
+### Guests' WhatsApp messages in Messages
+
+Connect your WhatsApp Business number and guests who write to it show up in **Messages**, where you
+reply, quote a message, react and send photos. Your number keeps working on your phone. See
+[Connect WhatsApp](/channels/whatsapp/).
+
 ## October and November 2026
 
 ### Issues, default cleaners and proof on Tasks

@@ -7,8 +7,10 @@ sidebar:
 
 Satu utas per percakapan tamu, dari setiap channel terhubung. Balasan yang Anda kirim di sini keluar
 lewat channel tempat tamu memesan — tamu melihatnya di aplikasi Airbnb, Booking.com, atau Expedia, seperti
-yang mereka harapkan. Hanya tiga channel itu yang bisa dikirimi balasan; lihat
-[Channel yang didukung](/id/channels/#channel-yang-didukung).
+yang mereka harapkan. Itulah tiga channel booking yang bisa dikirimi balasan; lihat
+[Channel yang didukung](/id/channels/#channel-yang-didukung). Chat dari nomor WhatsApp Anda sendiri juga
+bisa masuk ke sini dan dibalas dengan cara yang sama — lihat
+[Hubungkan WhatsApp](/id/channels/whatsapp/).
 
 ![Kotak masuk, dengan utas yang disematkan dan perlu dibalas terbuka di tengah, Tandai selesai di kepala utasnya, serta detail reservasi dan ringkasan AI di sampingnya.](/screens/messages.id.png)
 
@@ -223,7 +225,7 @@ menjawab percakapan ini sampai 07:00, setelah 5 mnt** — dengan **Ubah** untuk 
 yang menunggu menampilkan hitung mundur dengan **Kirim sekarang**, **Edit**, dan **Batal**. **Coba**
 di tab itu menjalankan contoh pesan tamu melalui aturan Anda tanpa mengirim apa pun.
 
-Balas otomatis hanya bekerja di channel yang menerima balasan — Airbnb, Booking.com, dan Expedia.
+Balas otomatis hanya bekerja di Airbnb, Booking.com, dan Expedia.
 
 ## Keluhan menjadi tiket
 

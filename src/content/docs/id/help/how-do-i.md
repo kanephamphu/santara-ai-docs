@@ -104,6 +104,7 @@ Kalau tidak ada yang cocok, gunakan [pencarian](/id/help/finding-things/) atau t
 | --- | --- |
 | Menghubungkan Airbnb | [Hubungkan Airbnb](/id/channels/airbnb/) |
 | Menghubungkan Booking.com | [Hubungkan Booking.com](/id/channels/booking-com/) |
+| Menerima pesan WhatsApp tamu di Pesan | [Hubungkan WhatsApp](/id/channels/whatsapp/) |
 | Menghubungkan akun Airbnb kedua | [Tambah akun lain](/id/channels/listings/#tambah-akun-lain) |
 | Menghubungkan ulang Airbnb setelah akses Santara AI dicabut | **Hubungkan ulang** pada koneksinya, dengan akun Airbnb yang sama — [Hubungkan ulang](/id/channels/airbnb/#hubungkan-ulang) |
 | Tampil di Google Hotel Search | Hubungkan sebagai channel lain dan lengkapi yang diminta daftar periksanya — [Google Hotel Search](/id/channels/other-channels/#google-hotel-search) |

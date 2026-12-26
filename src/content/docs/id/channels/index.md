@@ -36,6 +36,7 @@ saluran**. Tekan **Hubungkan** pada sebuah kotak dan penyiapan tiga langkah terb
 | **Airbnb** | Hubungkan, pilih listing, impor. Santara AI membuat properti dan kamar dari listing Anda — [Hubungkan Airbnb](/id/channels/airbnb/) |
 | **Booking.com** | Pilih properti, hubungkan dan petakan (Hotel ID Anda), impor — [Hubungkan Booking.com](/id/channels/booking-com/) |
 | **Setiap channel lain** — Agoda, Expedia, Trip.com, Traveloka, Tiket.com, Hostelworld, dan lainnya | Pilih properti, hubungkan dan petakan, impor — [Hubungkan channel lain](/id/channels/other-channels/) |
+| **WhatsApp** | Masuk dengan Facebook dan pilih nomor Anda. Hanya untuk pesan tamu, tanpa booking atau harga — [Hubungkan WhatsApp](/id/channels/whatsapp/) |
 | **Situs booking Anda** | Bawaan Santara AI, tanpa koneksi — [Situs booking langsung Anda](/id/setup/booking-site/) |
 
 **Setiap channel selain Airbnb membutuhkan properti dengan kamar terlebih dahulu.** Sebelum ada,
@@ -51,9 +52,10 @@ kamar yang Anda serahkan kepadanya — lihat [Jika Anda sudah memakai PriceLabs]
 Setiap channel mendapat kalender, tarif, dan restriksi yang sama, serta membawa masuk booking,
 pembatalan, dan tamu. Dua hal berbeda per channel:
 
-- **Pesan tamu.** Balasan hanya bisa dikirim di **Airbnb, Booking.com, dan Expedia** — channel yang
-  meneruskan pesan tamu lewat koneksinya. Di channel lain, balas tamu di kotak masuk channel itu
-  sendiri.
+- **Pesan tamu.** Di antara channel booking, balasan hanya bisa dikirim di **Airbnb, Booking.com, dan
+  Expedia** — channel yang meneruskan pesan tamu lewat koneksinya. Di channel booking lain, balas tamu
+  di kotak masuk channel itu sendiri. Tamu yang menulis di WhatsApp menerima balasan Anda di sana
+  setelah Anda [menghubungkan nomor](/id/channels/whatsapp/).
 - **Ulasan** masuk, dan bisa dibalas, bila channel meneruskannya.
 
 ![Pengaturan → Saluran → Tambah saluran, sebelum ada yang terhubung: Saluran yang tersedia, dengan pencarian dan filter Semua, OTA, Alat pendapatan, Pesan, serta Hubungkan di setiap kotak.](/screens/channels.id.png)

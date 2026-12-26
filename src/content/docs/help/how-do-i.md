@@ -104,6 +104,7 @@ than in general.
 | --- | --- |
 | Connect Airbnb | [Connect Airbnb](/channels/airbnb/) |
 | Connect Booking.com | [Connect Booking.com](/channels/booking-com/) |
+| Get guests' WhatsApp messages in Messages | [Connect WhatsApp](/channels/whatsapp/) |
 | Connect a second Airbnb account | [Add another account](/channels/listings/#add-another-account) |
 | Reconnect Airbnb after Santara AI's access was removed | **Reconnect** on the connection, with the same Airbnb account — [Reconnect](/channels/airbnb/#reconnect) |
 | List on Google Hotel Search | Connect it as another channel and fill in what its checklist asks for — [Google Hotel Search](/channels/other-channels/#google-hotel-search) |

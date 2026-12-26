@@ -13,6 +13,11 @@ Setiap orang memakai **akun Santara AI miliknya sendiri**, jadi Santi hanya meli
 yang diizinkan peran orang itu di workspace. Petugas kebersihan bisa memulai dan menyelesaikan tugas
 mereka sendiri; mereka tidak bisa memblokir tanggal atau melihat pendapatan.
 
+:::note[Ingin menerima pesan tamu?]
+Halaman ini tentang Anda chat dengan Santi. Untuk menerima dan membalas **tamu** yang menulis ke nomor
+WhatsApp Anda sendiri, lihat [Hubungkan WhatsApp](/id/channels/whatsapp/).
+:::
+
 :::note[Hanya chat pribadi]
 Di WhatsApp, Santi bekerja di **chat pribadi** dengan Anda. Santi tidak ikut di grup WhatsApp — untuk
 grup tim, pakai [LINE](/id/help/santi-line/), [Telegram](/id/help/santi-telegram/), atau
