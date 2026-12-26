@@ -175,7 +175,7 @@ than in general.
 | Turn off notifications I do not want | [Notifications](/setup/workspace/#notifications) |
 | Connect ChatGPT or Claude to my workspace | [Connect ChatGPT, Claude or Grok](/help/ai-assistants/) |
 | Delete my account | Sign in at [santara.ai/delete-account](https://www.santara.ai/delete-account/) — [Deleting your account](/setup/account/#deleting-your-account) |
-| Get the mobile app | App Store for iPhone and iPad, Google Play for Android — [The app](/setup/mobile/#the-app) |
+| Get the mobile app | [App Store](https://apps.apple.com/app/id6829604736) for iPhone and iPad, [Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) for Android — [The app](/setup/mobile/#the-app) |
 | Run two portfolios that never mix | Two workspaces — [Switching workspaces](/setup/workspace/#switching-workspaces) |
 
 ## Billing

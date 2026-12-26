@@ -82,7 +82,8 @@ klaster** tidak, dan isinya hanya pekerjaan klaster itu.
 English, Bahasa Indonesia, dan Tiếng Việt — untuk antarmuka, ringkasan harian, dan dokumentasi ini.
 
 **Ada aplikasi mobile?**
-Ada — di App Store untuk iPhone dan iPad, serta di Google Play untuk Android. Lihat
+Ada — di [App Store](https://apps.apple.com/app/id6829604736) untuk iPhone dan iPad, serta di
+[Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) untuk Android. Lihat
 [Memulai & masuk](/id/mobile/getting-started/).
 
 **Channel apa saja yang didukung?**
