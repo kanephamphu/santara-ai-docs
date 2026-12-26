@@ -104,6 +104,7 @@ không phải câu trả lời chung chung.
 | --- | --- |
 | Kết nối Airbnb | [Kết nối Airbnb](/vi/channels/airbnb/) |
 | Kết nối Booking.com | [Kết nối Booking.com](/vi/channels/booking-com/) |
+| Nhận tin nhắn WhatsApp của khách trong Tin nhắn | [Kết nối WhatsApp](/vi/channels/whatsapp/) |
 | Kết nối tài khoản Airbnb thứ hai | [Thêm tài khoản khác](/vi/channels/listings/#thêm-tài-khoản-khác) |
 | Kết nối lại Airbnb sau khi quyền truy cập của Santara AI bị gỡ | **Kết nối lại** trên kết nối, bằng đúng tài khoản Airbnb đó — [Kết nối lại](/vi/channels/airbnb/#kết-nối-lại) |
 | Đăng chỗ nghỉ lên Google Hotel Search | Kết nối như một kênh khác và điền đủ những gì danh sách kiểm tra yêu cầu — [Google Hotel Search](/vi/channels/other-channels/#google-hotel-search) |

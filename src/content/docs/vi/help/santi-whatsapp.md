@@ -13,6 +13,11 @@ Mỗi người dùng **tài khoản Santara AI của chính mình**, nên Santi 
 người đó trong workspace cho phép. Nhân viên dọn phòng có thể bắt đầu và báo xong việc dọn của mình;
 họ không thể chặn lịch hay xem doanh thu.
 
+:::note[Muốn nhận tin nhắn của khách?]
+Trang này nói về việc bạn chat với Santi. Để nhận và trả lời **khách** nhắn tới số WhatsApp của chính
+bạn, xem [Kết nối WhatsApp](/vi/channels/whatsapp/).
+:::
+
 :::note[Chỉ chat riêng]
 Trên WhatsApp, Santi làm việc trong **chat riêng** với bạn. Santi không tham gia nhóm WhatsApp — với
 nhóm của đội, hãy dùng [LINE](/vi/help/santi-line/), [Telegram](/vi/help/santi-telegram/) hoặc

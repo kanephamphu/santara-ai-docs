@@ -90,5 +90,5 @@ Yes — on the App Store for iPhone and iPad, and on Google Play for Android. Se
 **Which channels are supported?**
 54 sales channels, plus your own booking site. Airbnb and Booking.com have their own connect
 flows; Agoda, Expedia, Trip.com, Traveloka and the rest connect from the channel list in
-**Settings → Channels**. Guest replies go out on Airbnb, Booking.com and Expedia. See
-[Channels](/channels/).
+**Settings → Channels**. Guest replies go out on Airbnb, Booking.com and Expedia, and
+on [WhatsApp](/channels/whatsapp/) once you connect your number. See [Channels](/channels/).

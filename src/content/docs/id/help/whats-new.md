@@ -12,6 +12,14 @@ Halaman ini dimulai Juli 2026, saat manual ini pertama diterbitkan. Setiap halam
 tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih rinci untuk
 "apakah ini berubah?".
 
+## Desember 2026
+
+### Pesan WhatsApp tamu di Pesan
+
+Hubungkan nomor WhatsApp Business Anda, dan tamu yang menulis ke nomor itu muncul di **Pesan** — tempat
+Anda membalas, mengutip pesan, memberi reaksi, dan mengirim foto. Nomor Anda tetap berfungsi di ponsel.
+Lihat [Hubungkan WhatsApp](/id/channels/whatsapp/).
+
 ## Oktober dan November 2026
 
 ### Masalah, petugas default, dan bukti di Tugas

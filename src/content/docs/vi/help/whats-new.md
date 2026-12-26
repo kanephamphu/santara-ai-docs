@@ -12,6 +12,14 @@ Trang này bắt đầu từ tháng 7 năm 2026, khi bộ tài liệu này lần
 ngày **Cập nhật lần cuối** ở chân trang, đó là câu trả lời chi tiết hơn cho câu hỏi "cái này có đổi
 không?".
 
+## Tháng 12 năm 2026
+
+### Tin nhắn WhatsApp của khách về mục Tin nhắn
+
+Kết nối số WhatsApp Business của bạn, khách nhắn tới số đó sẽ hiện trong **Tin nhắn**. Bạn trả lời, trích
+dẫn tin, thả cảm xúc và gửi ảnh ngay tại đó. Số vẫn dùng được trên điện thoại. Xem
+[Kết nối WhatsApp](/vi/channels/whatsapp/).
+
 ## Tháng 10 và tháng 11 năm 2026
 
 ### Sự cố, nhân viên mặc định và bằng chứng trong Công việc
