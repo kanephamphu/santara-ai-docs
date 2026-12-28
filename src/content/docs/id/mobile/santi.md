@@ -11,25 +11,24 @@ Ini Santi yang sama dengan [aplikasi Santi](/id/help/santi-app/) di santi.santar
 
 ## 1. Membuka Santi
 
-Santi punya tempat sendiri di aplikasi. Ketuk **Santi** pada sakelar **Santara | Santi** di bagian atas layar untuk membukanya, dan ketuk **Santara** untuk kembali ke tab biasa. Aplikasi mengingat mana yang terakhir Anda pakai.
+Santi punya tempat sendiri di aplikasi. Ketuk **Santi** pada sakelar **Santara | Santi** di bagian atas layar untuk membukanya (sakelar hanya muncul jika peran Anda boleh memakai asisten), dan ketuk **Santara** untuk kembali ke tab biasa. Aplikasi mengingat mana yang terakhir Anda pakai.
 
-Santi juga terbuka saat Anda mengetuk **Tanya Santi** pada sebuah item (lihat di bawah) atau notifikasi dari Santi. Tombol bulat berwajah Santi yang melayang di bawah layar utama tidak membuka Santi: tombol itu selalu membuka [Tanya Santara](/id/mobile/ai-assistant/).
+Santi juga terbuka saat Anda mengetuk notifikasi dari Santi. Tombol bulat berwajah Santi yang melayang di bawah layar utama, dan tombol **Tanya Santi** pada sebuah item (lihat di bawah), membuka obrolan [Tanya Santi](/id/mobile/ai-assistant/).
 
 ![Sakelar Santara | Santi di header](/screens/id/santi_switch.id.png)
 
 ## 2. Menghubungkan Santi pertama kali
 
-Santi saat ini **hanya untuk undangan**. Saat pertama kali membuka Santi, Anda melihat **Kenali Santi**:
+Saat pertama kali membuka Santi, Anda melihat **Kenalan dengan Santi**. Ketuk **Ketuk untuk bicara** untuk berbicara, atau **atau ketik saja** untuk menulis. Selama belum terhubung, Santi menjawab dengan bisnis contoh, Bali Villa Co, tanpa menyentuh data asli.
+
+Untuk memakai Santi di bisnis Anda sendiri, hubungkan dari kartu yang ditampilkan Santi di percakapan:
 
 1. Ketuk **Lanjutkan dengan Santara AI**. Anda masuk di Santara AI, jadi Santi tidak pernah melihat kata sandi Anda.
-2. Jika Anda menerima link undangan, tempel di **Punya link undangan?** lalu ketuk **Lanjut dengan undangan ini**.
-3. Pilih workspace dan izinkan koneksi. Santi siap.
+2. Pilih workspace dan izinkan koneksi. Santi siap.
 
 Gunakan **akun Santara AI yang sama** dengan yang masuk di aplikasi. Akun lain ditolak dengan pesan *"Masuk ke Santi dengan akun Santara AI yang sama dengan aplikasi ini"*.
 
-Belum terhubung? Di **Coba Santi di bisnis contoh**, ketuk pertanyaan seperti **Apa yang bisa kamu lakukan?**. Santi menjawab dengan bisnis contoh, Bali Villa Co, tanpa menyentuh data asli.
-
-![Kenali Santi: hubungkan dengan akun Santara AI, atau tempel link undangan](/screens/id/santi_connect.id.png)
+Santi terbuka untuk orang yang aksesnya dinyalakan admin Santi, berdasarkan email Santara AI. Jika akses Anda belum aktif, Santi menulis *Akses Santi belum dinyalakan untuk akun Santara AI ini* dan menampilkan **Minta akses**: kirim pesan ke kami dari sana dengan email Santara AI Anda, lalu hubungkan lagi setelah aksesnya aktif. Belum punya akun Santara AI? Ketuk **Belum pakai Santara AI? Mulai gratis**.
 
 ## 3. Tanya Santi tentang pemesanan
 
@@ -40,11 +39,9 @@ Anda tidak perlu mengetik ulang apa yang sudah ada di layar. Tombol **Tanya Sant
 - tiket di **Tugas**,
 - percakapan di **Pesan**.
 
-Ketuk tombolnya, aplikasi beralih ke Santi dan mengirim *"Tolong periksa ini dan beri tahu saya apa yang harus dilakukan"*, beserta detail item tersebut. Santi memeriksa pemesanan, tamu, kebersihan, dan tiket, lalu memberi tahu apa yang perlu ditangani.
+Ketuk tombolnya dan obrolan [Tanya Santi](/id/mobile/ai-assistant/) membuka percakapan baru dengan *"Tolong periksa ini dan beri tahu saya apa yang harus dilakukan"*, beserta detail item tersebut. Santi memeriksa pemesanan, tamu, kebersihan, dan tiket, lalu memberi tahu apa yang perlu ditangani. Hanya jika Tanya Santi dimatikan untuk workspace Anda, tombol ini membawa pertanyaannya ke sini, ke agen Santi.
 
 ![Tanya Santi di bagian atas detail pemesanan](/screens/id/santi_ask_button.id.png)
-
-![Santi mengisi detail pemesanan dan menunjukkan apa yang perlu ditangani](/screens/id/santi_ask_result.id.png)
 
 ## 4. Membaca jawaban Santi
 
@@ -68,7 +65,7 @@ Santi hanya membaca data sampai Anda meminta perubahan, dan tidak ada yang berub
 1. Ketuk **Ya**.
 2. Ketuk **Konfirmasi**. Tombol ini baru aktif setelah sesaat, jadi ketukan ganda tidak bisa menyetujui secara tidak sengaja.
 
-Perubahan berisiko, seperti membatalkan pemesanan atau refund, perlu **Tekan dan tahan untuk konfirmasi**. Setelah perubahan, **Urungkan** masih tersedia sebentar, dan mengurungkan juga perlu dua langkah yang sama.
+Perubahan berisiko, seperti membatalkan pemesanan atau refund, menampilkan **Perlu ditahan untuk konfirmasi** dan perlu **Tahan untuk konfirmasi**: tahan sampai tombolnya penuh. Setelah perubahan, **Urungkan** masih tersedia sebentar, dan mengurungkan juga perlu dua langkah yang sama.
 
 Untuk menolak, ketuk **Tidak** atau **Batal**: tidak ada yang terjadi.
 
@@ -78,11 +75,9 @@ Untuk menolak, ketuk **Tidak** atau **Batal**: tidak ada yang terjadi.
 
 ## 6. Berbicara dengan Santi
 
-**Ketuk untuk bicara.** Ketuk mikrofon di kotak pesan lalu bicara. Tombol berubah merah dan kata-kata Anda muncul di atas kotak. Santi mengirimnya saat Anda berhenti, atau ketuk lagi untuk kirim. Pertanyaan lewat suara menampilkan **Suara** dan durasinya di bawahnya, dan Santi membacakan jawabannya.
+Ketuk ikon mikrofon di kotak pesan untuk beralih ke suara. Santi besar memenuhi layar: lingkarannya membesar mengikuti suara Anda saat mendengarkan (*Mendengarkan…*) dan berdenyut saat Santi bicara (*Santi sedang bicara…*). Ketuk Santi, atau tombol mikrofon bulat, untuk bicara; tombolnya berubah merah saat Santi mendengarkan. Tombol berhenti menghentikan Santi, dan ikon keyboard (**Chat**) membawa Anda kembali mengetik.
 
 ![Ketuk untuk bicara: mikrofon berubah merah saat Santi mendengarkan](/screens/id/santi_mic.id.png)
-
-**Mode suara.** Ketuk **Suara** di bagian atas untuk bicara tanpa tangan. Santi besar menggantikan kotak pesan: lingkarannya membesar mengikuti suara Anda saat mendengarkan, dan berdenyut saat Santi bicara. Ketuk Santi untuk membangunkannya setelah lama diam, **Berhenti bicara** untuk menghentikannya, dan ikon keyboard untuk **Kembali mengetik**.
 
 Di iPhone, Anda bisa bicara di tengah untuk mengoreksi Santi: Santi berhenti, menandai jawaban **Disela**, dan **Lanjutkan** membacakan sisanya. Di Android, ketuk Santi untuk menyela.
 
@@ -94,25 +89,26 @@ Santi menjawab dalam bahasa yang Anda ketik atau ucapkan: Inggris, Vietnam, atau
 
 ## 7. Menu Santi
 
-Ketuk **⋯** di samping **Suara** untuk:
+Ketuk **⋯** di kanan atas untuk:
 
 - **Bahasa**: bahasa yang dipakai Santi dengan Anda, di semua perangkat dan di notifikasi.
-- **Workspace**: berpindah workspace, **Sambungkan ulang** yang bermasalah, atau **Tambah workspace**.
 - **Yang diingat Santi**: semua yang diingat Santi tentang bisnis Anda, masing-masing dengan **Lupakan**.
 - **Notifikasi**: **Aktif** atau **Mati** untuk notifikasi Santi, termasuk ringkasan pagi pukul 7:00 waktu Anda.
-- **Undang orang** (hanya admin): buat link undangan untuk email seseorang, lalu salin atau bagikan.
+- **Akses Santi** (hanya admin Santi): masukkan nama dan email Santara AI orang itu, lalu ketuk **Nyalakan akses**. Setiap orang punya sakelar untuk menyalakan atau mematikan Santi; yang belum pernah memakainya tertulis **Belum masuk**. Tidak ada yang perlu dikirim: mereka cukup membuka Santi dan lanjut dengan Santara AI.
 - **Hapus percakapan**: Santi melupakan semua yang dibicarakan di sini, di semua perangkat. Hal penting disimpan sebagai ingatan.
 - **Keluar dari Santi**: Santi berhenti di ponsel ini. Akun Santara AI Anda tetap masuk.
+
+Nama workspace Anda ada di kiri atas. Ketuk untuk membuka **Ruang kerja**: berpindah workspace, **Sambungkan ulang** yang bermasalah, atau **Tambah ruang kerja**.
 
 Saat Anda membuka Santi setelah lama tidak dipakai, Santi mulai dengan apa yang berubah, ringkasan hari ini, dan pengingat yang sudah jatuh tempo.
 
 ## 8. Pertanyaan umum
 
 **Saya tidak melihat tombol Tanya Santi.**
-Santi hanya untuk undangan. Selama belum terhubung, tombol **Tanya Santi** disembunyikan. Ketuk **Santi** di header untuk menghubungkan.
+Tombol ini muncul jika Tanya Santi aktif untuk workspace Anda. Jika dimatikan, tombol baru muncul setelah Anda menghubungkan Santi: ketuk **Santi** di header untuk menghubungkan.
 
 **Saya mengetuk tombol bulat yang melayang tetapi muncul obrolan lain.**
-Tombol itu selalu membuka [Tanya Santara](/id/mobile/ai-assistant/), asisten bawaan Santara. Untuk membuka Santi, pakai sakelar **Santara | Santi** di bagian atas, atau **Tanya Santi** pada sebuah item.
+Tombol itu, sama seperti **Tanya Santi** pada sebuah item, membuka obrolan [Tanya Santi](/id/mobile/ai-assistant/), asisten bawaan Santara AI. Untuk membuka agen Santi, pakai sakelar **Santara | Santi** di bagian atas.
 
 **"Suara tidak tersedia di perangkat ini."**
 Suara memerlukan aplikasi Santara AI lengkap dengan akses mikrofon dan pengenalan suara. Jika Anda menolaknya, izinkan **mikrofon dan pengenalan suara** di Pengaturan ponsel.
