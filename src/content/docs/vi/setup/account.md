@@ -91,6 +91,22 @@ Thông báo khóa hiện đang hiển thị bằng tiếng Anh ngay cả khi ph�
 tiếng Việt hoặc tiếng Indonesia. Nghĩa của nó đúng như mô tả ở trên.
 :::
 
+## Đăng nhập bằng Google
+
+**Đăng nhập bằng Google**, nằm dưới biểu mẫu email ở trang đăng nhập và trang đăng ký, đăng nhập
+bằng tài khoản Google của bạn — không cần mật khẩu hay mã, vì Google đã xác nhận email của bạn.
+
+- Nếu đã có tài khoản Santara AI dùng email đó, bạn vào đúng tài khoản ấy.
+- Nếu chưa có, một tài khoản mới được tạo, không có mật khẩu. Bạn luôn đăng nhập được bằng Google
+  hoặc bằng mã gửi qua email, hoặc đặt mật khẩu qua **Quên mật khẩu?**.
+- Chỉ dùng được với tài khoản Google có email đã được Google xác minh.
+
+## Đăng nhập bằng mã
+
+Ở trang đăng nhập, **Gửi mã đăng nhập qua email** gửi mã sáu chữ số vào hộp thư của bạn thay vì hỏi
+mật khẩu. Email cũng có nút để đăng nhập chỉ với một lần bấm. Mã có hiệu lực 15 phút; **Gửi lại mã**
+gửi mã mới. Cách này chỉ dùng được với tài khoản đã xác minh email.
+
 ## Duy trì đăng nhập
 
 Một phiên kéo dài **30 ngày** và tự gia hạn khi bạn dùng sản phẩm, nên hằng ngày bạn không bị hỏi

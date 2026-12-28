@@ -56,7 +56,8 @@ melihat apa — lihat [Tim dan peran](/id/setup/team/). Petugas kebersihan hanya
 Pemilik mendapat laporan, bukan kotak masuk Anda.
 
 :::tip[Ikuti urutan yang disarankan produk]
-[Checklist persiapan](/id/start/quickstart/) di bagian atas workspace terdiri dari tiga langkah —
-hubungkan channel, impor listing, periksa harga dan detail. Mengerjakannya berurutan membuat data
-mendarat dengan benar sejak awal.
+Workspace baru dibuka di [penyiapan terpandu](/id/start/guided-setup/): menanyakan situs pemesanan
+yang Anda pakai dan menyusun langkahnya dengan urutan yang benar — kamar, malam yang sudah terisi,
+menghubungkan, memeriksa booking. Mengerjakannya berurutan membuat data mendarat dengan benar sejak
+awal.
 :::

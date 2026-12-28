@@ -13,6 +13,11 @@ Everyone uses their **own** Santara AI login, so Santi only ever sees and does w
 workspace allows. A cleaner can start and finish their own cleans; they can't block dates or read
 revenue.
 
+:::note[Want your guests' messages instead?]
+This page is about you chatting with Santi. To receive and answer **guests** who write to your own
+WhatsApp number, see [Connect WhatsApp](/channels/whatsapp/).
+:::
+
 :::note[Private chats only]
 On WhatsApp, Santi works in your **private chat** with it. It doesn't take part in WhatsApp groups —
 for a team group, use [LINE](/help/santi-line/), [Telegram](/help/santi-telegram/) or

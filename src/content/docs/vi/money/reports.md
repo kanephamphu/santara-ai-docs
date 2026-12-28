@@ -112,7 +112,8 @@ vận hành để đưa vào hệ thống đó.
 
 ## Gói nào có tính năng này
 
-Báo cáo nằm trong gói **Operator** và mọi gói cao hơn. Với **Host**, trang mở ra một bảng khóa giải
+Báo cáo nằm trong gói **Full Package**, và trong các gói **Operator** cũ. Với **Connect** và
+**Connect + Messaging** (và gói **Host** cũ), trang mở ra một bảng khóa giải
 thích bản nâng cấp mang lại gì. Xem [Gói và thanh toán](/vi/setup/billing/).
 
 ## Công suất, ADR và RevPAR

@@ -19,12 +19,14 @@ Ini jalur singkatnya. Setiap langkah punya halaman sendiri bila Anda butuh detai
 ## 1. Buat workspace
 
 Daftar, lalu masukkan **kode 6 digit** yang kami kirim lewat email. Setelah itu ada survei singkat —
-beberapa pertanyaan tentang cara Anda mengelola properti — lalu tur produk keliling layar utama. Tur
-berakhir di **Pengaturan → Saluran**, tempat langkah 2 dimulai. Anda bisa mengulang tur kapan saja
-dari checklist **Persiapan** di **Hari ini**; checklist itu mencatat kemajuan Anda, jadi boleh
-ditinggal dan dilanjutkan nanti.
+beberapa pertanyaan tentang cara Anda mengelola properti dan situs pemesanan yang Anda pakai — lalu
+[penyiapan terpandu](/id/start/guided-setup/) terbuka: menanyakan dari mana pemesanan Anda datang dan
+membawa Anda melewati langkah di bawah dengan urutan yang benar, dengan Santi di samping setiap layar.
+Kartu **Penyiapan awal** di **Hari ini** mencatat kemajuan Anda, jadi boleh ditinggal dan dilanjutkan
+nanti. Tur keliling layar utama dimulai setelah Anda punya properti; **Tunjukkan sekilas** untuk
+mengulangnya.
 
-Workspace Anda dimulai dengan **uji coba gratis 90 hari**. Apa yang termasuk dan kapan berakhir:
+Workspace Anda dimulai dengan **uji coba gratis 1 bulan (30 hari)**. Apa yang termasuk dan kapan berakhir:
 [Tagihan](/id/setup/billing/).
 
 Dua jam yang perlu diatur sekarang:

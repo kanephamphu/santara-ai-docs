@@ -6,8 +6,10 @@ sidebar:
 ---
 
 Mỗi hội thoại với khách là một luồng, từ mọi kênh đã kết nối. Trả lời bạn gửi ở đây sẽ đi ra qua đúng
-kênh khách đã đặt — khách thấy nó trong ứng dụng Airbnb, Booking.com hay Expedia, như họ mong đợi. Chỉ ba kênh đó
-nhận được trả lời; xem [Các kênh được hỗ trợ](/vi/channels/#các-kênh-được-hỗ-trợ).
+kênh khách đã đặt — khách thấy nó trong ứng dụng Airbnb, Booking.com hay Expedia, như họ mong đợi. Đó là ba kênh
+bán phòng nhận được trả lời; xem [Các kênh được hỗ trợ](/vi/channels/#các-kênh-được-hỗ-trợ). Tin nhắn từ số
+WhatsApp của bạn cũng về được đây và trả lời theo cùng cách — xem
+[Kết nối WhatsApp](/vi/channels/whatsapp/).
 
 ![Hộp thư, với một luồng đã ghim đang cần phản hồi mở ở giữa, nút Đánh dấu đã xử lý ở đầu luồng, và chi tiết đặt phòng cùng tóm tắt AI bên cạnh.](/screens/messages.vi.png)
 
@@ -176,6 +178,55 @@ Chất lượng câu trả lời phụ thuộc vào những gì bất động s�
 giờ nhận phòng và địa chỉ sẽ cho ra câu trả lời mơ hồ. Hãy điền tại
 [Bất động sản](/vi/setup/properties/) và câu trả lời sẽ cụ thể hơn.
 
+## Yêu cầu từ Airbnb
+
+Khi khách Airbnb hỏi về ngày ở hoặc xin đặt phòng, một thẻ màu vàng nằm phía trên cuộc trò chuyện, và
+dòng của hội thoại có một nhãn ghi loại yêu cầu cùng thời gian còn lại — *Yêu cầu đặt phòng · 19h*.
+Hội thoại có yêu cầu đang mở được đưa lên đầu danh sách, yêu cầu gần hết hạn nhất đứng trước.
+
+| Yêu cầu | Nghĩa là | Bạn trả lời bằng |
+| --- | --- | --- |
+| **Yêu cầu thông tin** | Khách hỏi về các ngày này nhưng chưa đặt | **Chấp thuận trước** hoặc **Ưu đãi đặc biệt** |
+| **Yêu cầu đặt phòng** | Khách xin đặt; Airbnb cho bạn 24 giờ để trả lời | **Chấp nhận** hoặc **Từ chối** |
+| **Yêu cầu thay đổi** | Khách muốn đổi một đặt phòng đã có | **Chấp nhận** hoặc **Từ chối** |
+
+Thẻ cho thấy ngày ở, số đêm, số khách, số tiền và đồng hồ đếm ngược — **Trả lời trong 5h 12m**.
+Bên dưới, **Theo giá của bạn** là số tiền các ngày đó sẽ có theo giá của chính bạn: giá trung bình mỗi
+đêm, số đêm và phí dọn dẹp. Nếu có đêm nào đã có khách hoặc đã khóa trên lịch, một dòng đỏ báo: *Đã có
+đặt phòng hoặc bị chặn trong lịch của bạn … Chấp nhận có thể gây trùng phòng.*
+
+### Trả lời một yêu cầu thông tin
+
+- **Chấp thuận trước** mời khách đặt theo giá niêm yết. Ô **Giữ các ngày này khỏi Đặt ngay trong lúc
+  khách quyết định** được tích sẵn, trừ khi bạn bỏ tích.
+- **Ưu đãi đặc biệt** hỏi **Tổng cho cả kỳ lưu trú**, điền sẵn giá của bạn cho các ngày đó. Gồm mọi
+  đêm và phí dọn dẹp, không gồm thuế hay tiền đặt cọc; phí dịch vụ Airbnb được trừ từ số tiền này.
+  Bấm **Gửi ưu đãi**.
+
+Dù chọn cách nào, khách sau đó có 24 giờ để đặt. Không thể từ chối một yêu cầu thông tin: nếu không
+muốn nhận, cứ để không trả lời.
+
+### Chấp nhận hoặc từ chối một yêu cầu
+
+**Chấp nhận** hỏi lại một lần — *Chấp nhận và đặt kỳ lưu trú này?* — vì chấp nhận sẽ đặt phòng và trừ
+tiền khách. Với yêu cầu thay đổi, câu hỏi là *Áp dụng thay đổi này cho đặt phòng?*
+
+**Từ chối** một yêu cầu đặt phòng hỏi **Lý do** — **Không còn trống ngày**, **Không phù hợp**, **Chờ
+đặt phòng tốt hơn** hoặc **Không yên tâm với yêu cầu này** — và **Tin nhắn cho khách (không bắt
+buộc)**. Từ chối vì hết ngày trống sẽ giữ các ngày đó bị chặn trên Airbnb cho đến khi bạn mở lại. Yêu
+cầu thay đổi thì từ chối không cần lý do.
+
+Sau khi trả lời, thẻ cho biết kết quả: **Đã chấp thuận trước — khách có 24 giờ để đặt**, **Đã gửi ưu
+đãi**, **Đã chấp nhận**, **Đã từ chối**, hoặc **Đã trả lời trên Airbnb** khi bạn trả lời ngay trong
+Airbnb. Yêu cầu không ai trả lời sẽ thành **Đã hết hạn**.
+
+Chỉ người được sửa đặt phòng mới thấy các nút. Trên điện thoại, thẻ thu lại thành một thanh một dòng
+phía trên cuộc trò chuyện; bấm **Trả lời** để mở.
+
+Yêu cầu từ [trang đặt phòng](/vi/setup/booking-site-requests/) của riêng bạn cũng đến theo cách này,
+ghi **Yêu cầu đặt phòng · trang của bạn**. Chấp nhận sẽ xác nhận kỳ lưu trú, hoặc gửi khách đường dẫn
+thanh toán nếu bạn nhận thanh toán trực tuyến; từ chối sẽ báo cho khách qua email.
+
 ## Tự động trả lời
 
 **Tự động trả lời** là tab thứ ba của Tin nhắn, cạnh **Tin nhắn khách** và **Nhóm**. Nó để Santi
@@ -214,7 +265,7 @@ thoại này đến 07:00, sau 5 phút** — kèm **Đổi** để mở tab. M�
 **Gửi ngay**, **Sửa** và **Huỷ**. **Thử** trong tab chạy một tin nhắn mẫu của khách qua quy tắc của
 bạn mà không gửi gì.
 
-Tự động trả lời chỉ hoạt động trên các kênh nhận được trả lời — Airbnb, Booking.com và Expedia.
+Tự động trả lời chỉ hoạt động trên Airbnb, Booking.com và Expedia.
 
 ## Phàn nàn trở thành ticket
 

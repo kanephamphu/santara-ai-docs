@@ -82,11 +82,13 @@ klaster** tidak, dan isinya hanya pekerjaan klaster itu.
 English, Bahasa Indonesia, dan Tiếng Việt — untuk antarmuka, ringkasan harian, dan dokumentasi ini.
 
 **Ada aplikasi mobile?**
-Ada — di App Store untuk iPhone dan iPad, serta di Google Play untuk Android. Lihat
+Ada — di [App Store](https://apps.apple.com/app/id6829604736) untuk iPhone dan iPad, serta di
+[Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) untuk Android. Lihat
 [Memulai & masuk](/id/mobile/getting-started/).
 
 **Channel apa saja yang didukung?**
 54 channel penjualan, ditambah situs booking Anda sendiri. Airbnb dan Booking.com punya alur
 koneksi sendiri; Agoda, Expedia, Trip.com, Traveloka, dan lainnya terhubung dari daftar channel di
-**Pengaturan → Saluran**. Balasan ke tamu dikirim di Airbnb, Booking.com, dan Expedia. Lihat
+**Pengaturan → Saluran**. Balasan ke tamu dikirim di Airbnb, Booking.com, dan
+Expedia, serta di [WhatsApp](/id/channels/whatsapp/) setelah nomor Anda terhubung. Lihat
 [Channel](/id/channels/).

@@ -66,6 +66,24 @@ sampai ke channel — *Tersinkron ke saluran*, atau sinkronisasi tertunda atau g
 - **Fasilitas** dan deskripsi kamar.
 - **Pemetaan channel**.
 
+### Seluruh tempat
+
+Properti dengan beberapa kamar juga bisa menjual **seluruh tempat**: satu kamar ditandai **Seluruh
+tempat** di pengaturannya, dan tamu yang memesannya mendapat seluruh properti. Pemesanan di kamar itu
+menutup semua kamar lain pada malam-malam tersebut, dan pemesanan di kamar lain mana pun menutupnya —
+jadi tempat itu tidak pernah terjual dua kali. Kalender menandai malam-malam itu *Dipesan di* … *—
+seluruh tempat tidak bisa disewakan malam-malam ini*.
+
+Satu properti hanya punya satu seluruh tempat. Airbnb ikut menentukannya: listing yang disebut Airbnb
+sebagai rumah utuh harus menjadi seluruh tempat, dan yang disebut kamar pribadi atau bersama tidak
+bisa. Saat Anda mengimpor listing rumah utuh ke bangunan yang sudah ada, Santara AI menjadikannya
+seluruh tempat dan memberitahukannya.
+
+Booking.com belum bisa dipetakan ke seluruh tempat. Saat penyiapan Booking.com menemukannya, Anda
+diminta melewatinya: memetakannya ke satu kamar, atau membuat kamar untuknya, akan membuat seluruh
+tempat dan kamar-kamarnya terjual pada malam yang sama. Untuk bantuan menjualnya di sana, hubungi
+dukungan.
+
 ## Informasi menginap: wifi, kode pintu, akses
 
 Semuanya ada di **dua** level. Atur di properti dan semua kamar mewarisi; atur di kamar dan kamar itu

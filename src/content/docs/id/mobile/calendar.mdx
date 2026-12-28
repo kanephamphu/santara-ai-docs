@@ -9,11 +9,11 @@ Pemesanan dari Airbnb, Booking.com, Vrbo, dan saluran langsung Anda berkumpul di
 
 ## 1. Kalender
 
-Tab **Kalender** punya dua tampilan: **Harian** dan **Properti**.
+Tab **Kalender** punya dua tampilan. Di ponsel: **Harian** dan **Properti**. Di tablet, atau layar selebar 768 poin atau lebih, **Harian** diganti **Linimasa**, yang terbuka lebih dulu.
 
 ### Tampilan Harian
 
-**Harian** menampilkan setiap kamar untuk satu tanggal. Setiap kamar menunjukkan **Kosong**, atau masa inap yang sedang berjalan — **Menginap** dengan nama tamu dan ikon saluran.
+**Harian** menampilkan setiap kamar untuk satu tanggal. Setiap kamar menunjukkan **Kosong**, atau masa inap yang sedang berjalan — **Menginap** dengan nama tamu dan ikon saluran. Pada hari tamu tiba atau pergi, kamar menampilkan label **Masuk** atau **Keluar** untuk tamu itu.
 
 ![Tampilan Harian: setiap kamar dan apakah kosong atau terisi hari ini](/screens/id/calendar.id.png)
 
@@ -27,9 +27,20 @@ Tab **Kalender** punya dua tampilan: **Harian** dan **Properti**.
 
 ![Tampilan Properti: satu bulan sebuah properti, dengan harga per malam dan pemesanan](/screens/id/listing.id.png)
 
+Malam yang ditutup untuk dijual menampilkan **Tutup** berwarna merah sebagai ganti harga.
+
+### Tampilan Linimasa
+
+**Linimasa** menampilkan setiap kamar sebagai baris dan malam sebagai kolom, seperti kalender di web:
+
+- **‹** dan **›** berpindah per minggu, dan **Hari ini** kembali ke minggu ini.
+- Pilih berapa minggu yang tampil di layar: **2 minggu**, **3 minggu**, atau **4 minggu**.
+- **Tampilkan** menyalakan atau mematikan **Harga**, **Pendapatan**, dan **Upsell** di grid.
+- Chip di atas grid merangkum yang akan datang, seperti berapa kamar terisi malam ini.
+
 ### Properti ditampilkan
 
-Jika kamar Anda banyak, ketuk **Properti ditampilkan** (ikon mata, dengan hitungan seperti **6/6**) dan centang hanya kamar atau properti yang ingin Anda lihat di kalender.
+Jika properti Anda banyak, ketuk **Properti ditampilkan** (ikon mata, dengan hitungan seperti **6/6**) dan centang hanya properti yang ingin Anda lihat di kalender. **Tampilkan semua** dan **Sembunyikan semua** mencentang atau mengosongkan semuanya sekaligus.
 
 ### Filter
 
@@ -47,7 +58,25 @@ Kalender memuat tanggal sambil Anda bergerak, jadi Anda bisa mundur atau maju se
 
 ### Tanggal terpilih
 
-Untuk bertindak pada tanggal, bukan pemesanan, pilih tanggal di tampilan **Properti**: dari **Tanggal terpilih** Anda bisa membuat **Reservasi baru** atau membuka **Tarif & ketersediaan** untuk mengubah harga, minimum menginap, atau **Hentikan penjualan** untuk malam-malam itu.
+Untuk bertindak pada tanggal, bukan pemesanan, ketuk malam yang kosong, lalu malam berikutnya untuk memperpanjang pilihan — di tampilan **Properti** di ponsel, atau di baris sebuah kamar di **Linimasa**. Di **Tanggal terpilih** Anda bisa membuat **Reservasi baru** atau membuka **Tarif & ketersediaan**. Tombol yang muncul tergantung peran Anda.
+
+### Tarif & ketersediaan
+
+**Tarif & ketersediaan** terbuka untuk malam yang Anda pilih:
+
+- **Dari** dan **Sampai** — tanggalnya.
+- **Harga per malam** — harga yang diterbitkan ke saluran yang terhubung.
+- **Kamar yang dijual** — berapa unit yang masih bisa dipesan pada malam itu.
+- **Dijual** — **Buka** atau **Ditutup**, atau biarkan seperti sekarang.
+- **Aturan menginap** — **Menginap minimum (malam)**, **Menginap maksimum**, **Tidak ada check-in**, dan **Tidak ada check-out**.
+
+Ketuk **Tambahkan ke tertunda**: belum ada yang dikirim. Bilah kuning di atas kalender menghitung perubahan yang belum disimpan:
+
+- **Tinjau** mendaftar semuanya, masing-masing dengan ✕ untuk menghapusnya.
+- **Buang semua** membuang semuanya tanpa mengirim apa pun.
+- **Simpan semua** mengirimnya ke saluran Anda dan memberi tahu berapa perubahan yang tersimpan.
+
+Jika sebuah bangunan gagal disimpan, perubahannya tetap di daftar dengan pesan galat, jadi Anda bisa mencoba lagi.
 
 ## 2. Reservasi
 
@@ -60,7 +89,7 @@ Di ponsel, buka **Lainnya** → **Reservasi**. Di tablet, **Reservasi** adalah t
 - **Urutkan** berdasarkan **Tanggal check-in** (bawaan), **Tanggal check-out**, **Pendapatan**, **Nama tamu**, **Properti**, atau **Status**; tombol di sebelahnya beralih antara naik dan turun.
 - Empat tab, masing-masing dengan hitungan: **Mendatang**, **Sedang menginap**, **Selesai**, dan **Dibatalkan**.
 
-Setiap baris menunjukkan tamu, properti dan kamar, tanggal dan jumlah malam, ikon saluran, jumlah uang, dan statusnya — **Dikonfirmasi** atau **Menunggu**. Ketuk sebuah baris untuk membuka [detail pemesanan](#3-detail-pemesanan).
+Setiap baris menunjukkan tamu, properti dan kamar, tanggal dan jumlah malam, ikon saluran, jumlah uang, dan label status — **Tiba hari ini**, **Check-out hari ini**, atau **Sedang menginap** untuk masa inap yang sedang berjalan, selain itu **Dikonfirmasi**, **Menunggu**, atau **Dibatalkan**. Masa inap yang membuat kamar terpesan melebihi kapasitasnya juga mendapat label **Kelebihan pesanan**. Ketuk sebuah baris untuk membuka [detail pemesanan](#3-detail-pemesanan).
 
 ![Daftar Reservasi, dengan pencarian, filter saluran, urutan, dan tab status](/screens/id/reservations.id.png)
 
@@ -77,6 +106,8 @@ Ketuk pemesanan di kalender, atau sebuah baris di **Reservasi**, dan detailnya m
 - **Saluran** dan **Status**
 
 ![Detail pemesanan: tamu, masa inap, pembayaran, dan saluran](/screens/id/booking.id.png)
+
+Di tablet, detail terbuka di tengah layar. Di **Reservasi** pada tablet, pemesanan terbuka di panel di samping daftar (menutupi daftar saat tegak), berisi check-in dan check-out, detail tamu, percakapan dan pembersihan, serta **Kirim pesan ke tamu**, **Ubah reservasi**, dan **Batalkan reservasi** di bagian bawah.
 
 Di bawah detailnya:
 

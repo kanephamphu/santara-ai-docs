@@ -5,19 +5,19 @@ sidebar:
   order: 4
 ---
 
-Tab **Tasks (Công việc)** là nơi đội ngũ dọn dẹp và bảo trì kiểm tra danh sách việc phải làm trong ngày hôm nay và ngày mai. Màn hình này được chia thành 3 khu vực (tab) chính để bạn dễ dàng quản lý:
+Tab **Tasks (Công việc)** là nơi đội ngũ dọn dẹp và bảo trì kiểm tra danh sách việc phải làm hôm nay. Quản lý thấy ba tab — **Dọn phòng**, **Sự cố** và **Nhân viên mặc định**; nhân viên dọn phòng thấy **Dọn phòng** và **Sự cố**; kỹ thuật viên và tài xế chỉ thấy sự cố của mình, không có tab:
 
 ## 1. Cleans (Dọn dẹp)
 
 Dựa vào lịch khách đi/đến, hệ thống sẽ tự động sinh ra các Turnover Tasks (Nhiệm vụ dọn phòng) trước ngày checkout. 
 
-Ở đầu màn hình, ba con số tóm tắt ngày: **Cần dọn hôm nay**, **Chưa phân công** và **Đã xong hôm nay**. Bên dưới, bạn thu hẹp danh sách:
+**Dọn phòng** chỉ hiện các ca dọn của hôm nay. Quản lý thấy ba con số ở đầu màn hình: **Cần dọn hôm nay**, **Chưa phân công** (mọi ca dọn từ hôm nay trở đi còn thiếu người) và **Đã xong hôm nay**. Nhấn **Chưa phân công** để chỉ xem các ca đó, hoặc nhấn số khác để xem lại tất cả. Bên dưới, bạn thu hẹp danh sách:
 
-- **Thời gian** — ngày đang xem, ví dụ **Hôm nay**.
+- **Thời gian** — luôn là **Hôm nay**.
 - **Theo ngày** hoặc **Theo tòa nhà** — nhóm các ca dọn theo ngày hoặc theo chỗ nghỉ.
 - **Chưa phân công** — chỉ hiện các ca dọn chưa có người nhận.
 
-Mỗi thẻ hiện phòng, chỗ nghỉ và khách, loại dọn (**Dọn sau trả phòng** sau khi khách đi, hoặc **Chỉ chuẩn bị** trước khi khách đến) và trạng thái, ví dụ **Chờ nhân viên dọn phòng**. Chọn người dọn ngay trên thẻ, rồi dùng ba nút bên cạnh:
+Mỗi thẻ hiện phòng, chỗ nghỉ và khách, loại dọn (**Dọn sau trả phòng** sau khi khách đi, **Dọn toàn bộ** khi khách này đi và khách sau đến, hoặc **Chỉ chuẩn bị** trước khi khách đến) và trạng thái, ví dụ **Chờ nhân viên dọn phòng**. Quản lý chọn người dọn ngay trên thẻ; người khác chỉ thấy ai đang nhận. Sau đó dùng ba nút bên cạnh:
 
 - **✓ Đánh dấu xong** — bấm khi phòng đã dọn xong. Sau đó nút đổi thành **Đã xong · Hoàn tác**, phòng khi bạn lỡ bấm nhầm.
 - **📷 Thêm ảnh** — mở **Bằng chứng & ghi chú**, nơi bạn đính kèm ảnh và ghi chú làm bằng chứng dọn phòng. Mỗi công việc được đính kèm **tối đa 10 ảnh** (PNG, JPEG, WebP hoặc GIF, mỗi ảnh tối đa 5 MB). Ảnh không bắt buộc, nhưng giúp giải quyết thắc mắc về sau.
@@ -31,7 +31,9 @@ Nhân viên dọn phòng chỉ thấy các ca dọn được giao cho mình.
 
 Tab này quản lý các vé (ticket) sự cố bảo trì. Nếu khách phàn nàn hoặc nhân viên phát hiện bóng đèn cháy, điều hòa hỏng, họ có thể mở một Sự cố ngay trên app.
 
-Nhấn **Phiếu mới** để tạo: tiêu đề, **Loại** (Phàn nàn, Bảo trì, Đưa đón sân bay hoặc Khác), **Ưu tiên** (Thấp đến Khẩn cấp), người phụ trách, hạn xử lý và khoảng lên lịch tùy chọn. Phiếu đi qua **Cần làm**, **Đang xử lý**, **Hoàn tất** và **Đã hủy**; chuyển giữa **Bảng** và **Danh sách**, và lọc bằng **Tìm phiếu**, **Mọi mức ưu tiên** và **Quá hạn**. Phiếu đã quá hạn cho biết trễ bao lâu, ví dụ **Trễ 1 ngày**, kèm ngày hạn tô đỏ. Mở một phiếu để đổi trạng thái, xem **Lịch sử**, hoặc nhấn **Tạo chi tiết bằng AI** để có kế hoạch xử lý. Chi tiết hơn ở trang web: [Sự cố (phiếu xử lý)](/vi/daily/tickets/).
+Nhấn **Phiếu mới** để tạo (tài xế không tạo được): **Cần làm gì?**, loại (**Phàn nàn**, **Bảo trì**, **Dọn dẹp**, **Ra vào**, **Khác** hoặc **Đưa đón sân bay**), **Chỗ ở · Phòng**, **Ai làm**, **Hạn hoàn thành** (**Hôm nay** hoặc **Ngày mai**; phiếu đưa đón sân bay hỏi **Giờ đón** thay vào đó) và **Mức độ gấp** (Thấp đến Khẩn cấp). **Thêm ghi chú hoặc đánh dấu trên lịch** để thêm mô tả và khoảng lên lịch. Rồi nhấn **Tạo phiếu**.
+
+Phiếu đi qua **Cần làm**, **Đang xử lý**, **Hoàn tất** và **Đã hủy**. **Bảng** có cột cho ba trạng thái đầu, phiếu đã hủy nằm sau **Hiện đã hủy**; **Danh sách** giữ phiếu đã xong và đã hủy sau **Hiện mục đã xong & đã hủy**. Chuyển giữa **Bảng** và **Danh sách**, và lọc bằng **Tìm phiếu**, **Mọi mức ưu tiên** và **Quá hạn**. Phiếu đã quá hạn cho biết trễ bao lâu, ví dụ **Trễ 1 ngày**, kèm ngày hạn tô đỏ. Mở một phiếu để **Bắt đầu**, **Đánh dấu xong** hoặc **Mở lại** (quản lý và người được giao), xem **Lịch sử**, hoặc nhấn **Tạo chi tiết bằng AI** để có kế hoạch xử lý. Chi tiết hơn ở trang web: [Sự cố (phiếu xử lý)](/vi/daily/tickets/).
 
 ![Quản lý Sự cố và Bảo trì](/screens/vi/issues.vi.png)
 

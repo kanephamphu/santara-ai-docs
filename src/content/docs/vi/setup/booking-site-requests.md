@@ -38,6 +38,20 @@ Chọn chế độ yêu cầu cho từng bất động sản ở mục **Bất �
 chọn đúng cho một villa mà bạn muốn xét nhóm khách, và là lựa chọn sai cho bất cứ thứ gì cạnh tranh
 bằng sự tiện lợi.
 
+### Sàng lọc khách
+
+**Sàng lọc khách**, ở tab Yêu cầu, đặt những gì mọi khách phải cung cấp trước khi đặt, và những lượt
+đặt ngay bạn muốn tự duyệt:
+
+- **Bắt buộc số điện thoại** và **Khách phải đồng ý nội quy**.
+- **Câu hỏi cho khách** — **Thêm câu hỏi**, và đánh dấu **Bắt buộc** nếu khách phải trả lời.
+- **Gửi các lượt ở này để tôi duyệt** — **Ở một đêm, nhận phòng thứ Sáu hoặc thứ Bảy**, **Nhóm từ**
+  bao nhiêu khách trở lên, và **Nhận phòng trong vòng** bao nhiêu giờ. Chỉ áp dụng cho chỗ ở đặt
+  ngay: khách thấy cùng mức giá và gửi yêu cầu thay vì đặt ngay.
+
+Yêu cầu được gửi để duyệt sẽ ghi lý do — *Ở 1 đêm cuối tuần*, *Nhóm đông* hoặc *Đặt sát ngày* — và
+hiện câu trả lời của khách cùng việc khách **Đã đồng ý nội quy** hay chưa.
+
 ### Tiền
 
 Yêu cầu đặt phòng **không được thanh toán trực tuyến** — không có khoản nào bị tính khi khách hỏi, và

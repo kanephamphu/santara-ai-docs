@@ -2,7 +2,7 @@
 title: Your first week
 description: What to look at each morning, what to do once a week, and what you can safely leave alone.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Once you are live, the product settles into a rhythm. This is it.

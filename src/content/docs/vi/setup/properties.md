@@ -64,6 +64,22 @@ kênh*, hay đang chờ hoặc bị lỗi.
 - **Tiện nghi** và mô tả riêng của phòng.
 - **Ánh xạ kênh**.
 
+### Nguyên căn
+
+Chỗ nghỉ có nhiều phòng cũng có thể bán **nguyên căn**: một phòng được đánh dấu **Nguyên căn** trong
+cài đặt của nó, khách đặt phòng này sẽ có toàn bộ chỗ ở. Lượt đặt nguyên căn đóng mọi phòng khác trong
+những đêm đó, và lượt đặt ở bất kỳ phòng nào khác cũng đóng nguyên căn — nên chỗ nghỉ không bao giờ bị
+bán hai lần. Lịch ghi rõ những đêm đó là *Đã đặt ở* … *— không cho thuê nguyên căn được những đêm này*.
+
+Mỗi chỗ nghỉ chỉ có một nguyên căn. Airbnb quyết định một phần thay bạn: tin đăng Airbnb ghi là cả căn
+nhà thì phải là nguyên căn, còn tin đăng ghi là phòng riêng hay phòng chung thì không thể là nguyên
+căn. Khi bạn nhập một tin đăng cả căn nhà vào một tòa nhà đã có, Santara AI đặt nó làm nguyên căn và
+báo cho bạn.
+
+Booking.com chưa ghép được với nguyên căn. Khi phần thiết lập Booking.com nhận ra một nguyên căn, nó
+khuyên bạn bỏ qua: ghép vào một phòng, hay tạo một phòng cho nó, sẽ khiến nguyên căn và các phòng của
+nó có thể bị bán cùng một đêm. Muốn bán nguyên căn trên đó, hãy liên hệ hỗ trợ.
+
 ## Thông tin lưu trú: wifi, mã cửa, lối vào
 
 Chúng tồn tại ở **cả hai** cấp. Đặt ở bất động sản thì mọi phòng thừa hưởng; đặt ở phòng thì phòng đó

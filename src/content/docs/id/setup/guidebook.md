@@ -44,7 +44,8 @@ bagian atas. Halaman ini tidak muncul di mesin pencari.
 
 Semua isinya berasal dari yang sudah Anda isi: jam, Wi-Fi, dan kode dari
 [informasi menginap](/id/setup/properties/#informasi-menginap-wifi-kode-pintu-akses), fasilitas dari
-kamar, dan layanan tambahan dari [pengaturan upsell](/id/money/upsells/).
+kamar, tawaran dari [pengaturan upsell](/id/money/upsells/), dan tambahan berbayar dari
+[Ekstra untuk tamu](/id/money/upsells/#ekstra-untuk-tamu).
 
 ## Cara tamu mengonfirmasi pemesanan
 

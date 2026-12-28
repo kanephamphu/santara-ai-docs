@@ -2,7 +2,7 @@
 title: Được mời làm co-host hoặc quản lý
 description: Bạn vận hành bất động sản của người khác hằng ngày. Bạn làm được gì, điều gì thuộc về chủ sở hữu, và con đường ngắn nhất để hữu ích ngay ngày đầu.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 Bạn được thêm vào một workspace với vai trò **co-host**. Trên thực tế, điều đó nghĩa là bạn vận hành
