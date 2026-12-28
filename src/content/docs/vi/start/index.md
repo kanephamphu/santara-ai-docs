@@ -54,6 +54,7 @@ gì — xem [Đội ngũ và vai trò](/vi/setup/team/). Nhân viên dọn phòn
 nhận bảng kê, không phải hộp thư của bạn.
 
 :::tip[Làm theo thứ tự sản phẩm gợi ý]
-[Danh sách thiết lập](/vi/start/quickstart/) ở đầu workspace gồm ba bước — kết nối kênh, nhập listing,
-kiểm tra giá và chi tiết. Làm đúng thứ tự thì dữ liệu vào đúng ngay từ đầu.
+Workspace mới mở ra [thiết lập có hướng dẫn](/vi/start/guided-setup/): hỏi bạn dùng trang đặt phòng nào
+và xếp các bước đúng thứ tự — phòng, những đêm đã có khách, kết nối, kiểm tra đặt phòng. Làm đúng thứ
+tự thì dữ liệu vào đúng ngay từ đầu.
 :::

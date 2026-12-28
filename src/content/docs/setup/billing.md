@@ -1,6 +1,6 @@
 ---
 title: Plans and billing
-description: A 3-month (90-day) free trial with a three-listing limit, two tiers, pricing per listing that falls as you grow, and 0% commission on channel bookings and upsells.
+description: A 1-month (30-day) free trial, three plans priced per listing — Connect, Connect + Messaging and Full Package — annual billing, and 0% commission on channel bookings and upsells.
 sidebar:
   order: 7
 ---
@@ -8,31 +8,28 @@ sidebar:
 **Settings → Billing**. The figures on that screen are authoritative for your workspace — this page
 explains the shape of them.
 
-![Billing on a workspace with no card yet: Start your 3-month free trial, an optional promo code, Start free trial, and What you pay below.](/screens/billing.en.png)
+![Billing on a workspace with no card yet: the free trial, an optional promo code, Start free trial, and What you pay below.](/screens/billing.en.png)
 
 ## The trial
 
-Three months free — **90 days** — and **a card is required**. Nothing is charged on the day you
-add it, and cancelling before day 91 costs nothing.
+One month free — **30 days** — and **a card is required**. Nothing is charged on the day you
+add it, and cancelling before the trial ends costs nothing.
 
-A workspace with no card opens **Settings → Billing** on **Start your 3-month free trial**. Enter
+A workspace with no card opens **Settings → Billing** on **Start your 1-month free trial**. Enter
 a promotion code under **Have a code? (optional)** if you have one, then press **Start free
 trial**: Stripe opens its own secure card form, and nothing is charged today. **What you pay**,
 below it, shows what the plan will cost each month.
 
-:::caution[The trial has two limits, not one]
-It ends at **90 days or 3 listings, whichever comes first.** Connecting a fourth listing ends the
-trial there and then and charges your card for the plan your listing count falls into.
+Before you confirm, the card step sums up the terms: **Today** (nothing is charged), **Free trial
+until** a date, **After that** — the plan and its monthly amount — and **Listings in the trial**.
 
-Importing is usually the first thing anyone does, so a host with eight listings is billed during
-onboarding rather than on day 91. That is intended — but it surprises people who read only the
-three months. The screen tells you the amount and asks before it charges.
-:::
+There is **no listing limit** in the trial: connect as many listings as you run, and the first
+charge still waits until the trial ends.
 
 ### How many days are left
 
 **Personal settings** (the account menu at the foot of the sidebar) opens with a **Your package**
-card: the plan you are on and, during the trial, a ring that counts down the days — *Free trial: N of 90
+card: the plan you are on and, during the trial, a ring that counts down the days — *Free trial: N of 30
 days left*. It turns amber in the last two days. The card is shown only to people who can
 see billing, so a cleaner never sees it.
 
@@ -65,72 +62,58 @@ Airbnb, or linked from Booking.com.
 Only **active** listings are billed. The Billing screen shows the count it is charging against your
 total.
 
-## The two tiers
+## The three plans
 
-You choose the tier. It decides what the product *does*, and it never changes on its own as you
-grow.
+Every plan is **one flat price per listing, per month** — no base fee and no bands. One listing or
+fifty, each costs the same. You choose the plan; it never changes on its own as you grow.
 
-| | **Host** | **Operator** |
-| --- | --- | --- |
-| **Price** | $9.99 per listing, at any size | Falls per listing as you grow — see the bands below |
-| **The schedule and calendar** | Yes | Yes |
-| **Channel sync** | Yes | Yes |
-| **Cleaning and maintenance** | Yes | Yes |
-| **AI insights and the tomorrow preview** | — | Yes |
-| **Unified inbox and guest profiles** | — | Yes |
-| **Pricing insights** | — | Yes |
-| **Upsells** | — | Yes |
-
-Host's number never moves: 30 listings on Host is $299.70 a month. That is the whole proposition —
-one figure, times however many listings you run.
-
-### The Operator bands
-
-Within Operator, the **band** follows your listing count. Nothing here is chosen; it is arithmetic.
-
-| Band | Listings | Base | Each additional listing |
+| | **Connect** | **Connect + Messaging** | **Full Package** |
 | --- | --- | --- | --- |
-| **Operator** | 1–10 | $29/mo, covering the first listing | $25 |
-| **Portfolio** | 11–40 | $254/mo, covering the first ten | $18 |
-| **Enterprise** | 41+ | from $794/mo, covering the first forty | $12 |
+| **Price** | $5 per listing a month | $10 per listing a month | $19 per listing a month |
+| **Channel sync and the calendar** | Yes | Yes | Yes |
+| **Messages and the Daily Brief** | Read-only | Reply to guests yourself, with templates and review replies | Everything, plus AI replies and auto replies |
+| **Dynamic pricing and upsells** | — | — | Yes |
+| **The direct booking website** | — | — | Yes |
+| **Reports and owner statements** | — | — | Yes |
+| **Ask Santi and tickets** | — | — | Yes |
+| **Cleaning and maintenance** | — | — | Yes |
+| **Acting on the Daily Brief, and MCP access** | — | — | Yes |
 
-The bands are **continuous**: each base is exactly the previous band's price at that listing count
-($29 + 9 × $25 = $254; $254 + 30 × $18 = $794). Nothing jumps when you cross a boundary — the
-eleventh listing simply costs less than the tenth.
+The [pricing page](https://www.santara.ai/pricing/) and **Settings → Billing** show the current
+figures.
 
-**Enterprise is quote-only.** It carries an SLA and dedicated onboarding, and Portfolio is
-arithmetically cheaper at every count, so there is no listing count at which a self-serve checkout
-could honestly sell it. Above forty listings, [talk to us](/help/support/).
+### Plans we no longer sell
 
-## Markets with their own price
+Workspaces that subscribed before 30 November 2026 may be on **Host**, **Operator**,
+**Portfolio** or **Enterprise**, or on a country's own price, such as Vietnam's. You keep that plan,
+its price and its features for as long as you stay on it. The Billing screen marks it
+**Legacy plan** and shows what you would pay on current pricing — see
+[Grandfathered and agreed pricing](#grandfathered-and-agreed-pricing).
 
-Some countries have their own price book — Vietnam first. It is the simplest one we publish: **one
-flat rate per listing, per month, in the local currency.** No base fee, no tiers, no bands. One
-listing or fifty, every listing costs the same, and the plan carries the **whole product** —
-everything in the Operator column above.
+## Changing plan
 
-The rate for your country is on the [pricing page](https://www.santara.ai/pricing/), which shows the
-price for where you are, and — once you subscribe — on **Settings → Billing**. It is billed in the
-local currency, not in dollars converted at checkout.
+Change it from **Settings → Billing** with **Move to Connect**, **Move to Connect + Messaging** or
+**Move to Full Package**. Only the **workspace owner** can:
 
-**Which book you are on is set when the workspace is created**, from the country you signed up
-from — so it follows the operator rather than the properties. A manager based outside Vietnam is
-on the global schedule above even if every listing is Vietnamese, and the reverse holds too. It
-does not switch afterwards: a card can only ever be charged in one currency, so moving between
-books means a new subscription rather than a setting — [talk to us](/help/support/) if you are on
-the wrong one.
-
-## Choosing between Host and Operator
-
-Change it from **Settings → Billing**, and only the **workspace owner** can:
-
-- **Host → Operator** takes effect **immediately**. Your card is charged today for the change, with
-  your unused Host time credited.
-- **Operator → Host** takes effect **at your next renewal**. Nothing is charged and nothing is
-  refunded, and you keep the Operator features until then.
+- **Moving up** takes effect **immediately**. Your card is charged today for the change, with
+  your unused time credited.
+- **Moving down** takes effect **at your next renewal**. Nothing is charged and nothing is
+  refunded, and you keep your current features until then.
 
 The asymmetry is deliberate: gaining features should not wait, and losing them should not happen
 mid-month by accident.
+
+## Annual billing
+
+On **Connect** and **Full Package**, **Switch to annual billing** pays for 12 months upfront at the
+price of 10 — the screen shows the yearly amount and what you save.
+
+- Switching charges your card today for the year, with the unused part of this month credited.
+  During the free trial nothing is charged now: the first year is billed when the trial ends.
+- **Switch to monthly billing** turns your unused annual time into account credit, which pays your
+  monthly bills until it runs out. Nothing is refunded to your card.
+
+The switch is not available while a discount is running or a cancellation is pending.
 
 ## Commission
 
@@ -154,8 +137,9 @@ change to your invoice.
 4. You confirm, and the card is charged then and there.
 
 If the card is declined, **nothing is charged and no listing is added**. If you have no card saved
-yet, you are sent to add one first. If you are still in the trial and this is the listing that
-passes the allowance, the dialog says so plainly — it ends the trial and starts the plan that day.
+yet, you are sent to add one first. If you have already paid for more listings this period than you use, the
+screen says so — **Already paid for this period** — and you can add them at no extra charge until
+renewal.
 
 A **promotion code** can be applied at checkout. Codes do not stack with a discount already on your
 plan.

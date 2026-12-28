@@ -84,6 +84,30 @@ phòng đến từ kênh bán, website đặt phòng của bạn hay được nh
 Đổi ngày không gửi email; thay đổi đó hiện trong [chuông](#thông-báo). Chỉ chủ workspace hoặc admin mới
 tắt được cảnh báo này.
 
+### Phiếu xử lý từ tin nhắn của khách
+
+Thẻ **Phiếu xử lý** có một công tắc, **Tạo phiếu xử lý từ tin nhắn của khách**. Khi bật, Santi đọc từng
+tin nhắn mới của khách, tạo [phiếu xử lý](/vi/daily/tickets/) khi có gì cần sửa, gộp các tin nhắn tiếp
+theo vào cùng phiếu, và gợi ý đánh dấu hoàn thành khi khách báo đã ổn. Không phiếu nào bị đóng nếu đội
+của bạn chưa xác nhận. Khi tắt, phiếu xử lý chỉ được gợi ý từ từ khóa đơn giản trên trang Phiếu xử lý.
+
+### Tin nhắn theo thời điểm
+
+Khi bạn mở hội thoại của khách vào một thời điểm quan trọng của kỳ lưu trú, Santi soạn sẵn tin nhắn để
+bạn xem lại. **Không bao giờ tự gửi.** **Soạn sẵn tin nhắn theo thời điểm** là công tắc chung; bên dưới,
+mỗi thời điểm có công tắc riêng:
+
+- **Xác nhận đặt phòng**
+- **3 ngày trước khi đến**
+- **Ngày đến**
+- **Hỏi thăm ngày thứ 2**
+- **Sáng trả phòng**
+- **Xin đánh giá**
+
+Khi tắt, không tin nhắn nào được soạn sẵn, và bạn vẫn tự viết trả lời như bình thường.
+
+Chỉ chủ sở hữu hoặc quản trị viên mới đổi được hai thẻ này.
+
 Còn có **tên và ảnh đại diện** của workspace — logo hiển thị ở thanh bên và ở trình chuyển workspace,
 thứ khiến hai workspace không trông giống hệt nhau khi liếc qua.
 

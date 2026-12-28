@@ -184,6 +184,58 @@ Kualitas balasan bergantung pada apa yang diketahui properti. Properti tanpa kat
 check-in, dan alamat menghasilkan balasan yang kabur. Isi di [Properti](/id/setup/properties/) dan
 balasannya menjadi spesifik.
 
+## Permintaan dari Airbnb
+
+Saat tamu Airbnb bertanya tentang tanggal atau meminta memesan, kartu kuning muncul di atas percakapan,
+dan baris percakapan itu diberi label jenis permintaan serta sisa waktunya — *Permintaan pemesanan ·
+19h*. Percakapan dengan permintaan terbuka dinaikkan ke atas daftar, yang paling dekat tenggatnya
+lebih dulu.
+
+| Permintaan | Artinya | Jawaban Anda |
+| --- | --- | --- |
+| **Pertanyaan** | Tamu bertanya tentang tanggal ini tapi belum memesan | **Setujui lebih dulu** atau **Penawaran khusus** |
+| **Permintaan pemesanan** | Tamu meminta memesan; Airbnb memberi Anda 24 jam untuk menjawab | **Terima** atau **Tolak** |
+| **Permintaan perubahan** | Tamu ingin mengubah pemesanan yang sudah ada | **Terima** atau **Tolak** |
+
+Kartu menunjukkan tanggal, jumlah malam, tamu, jumlah uang, dan hitung mundur — **Jawab dalam 5h
+12m**. Di bawahnya, **Dengan tarif Anda** adalah harga tanggal itu menurut tarif Anda sendiri:
+rata-rata per malam, jumlah malam dan biaya kebersihan. Bila ada malam yang sudah dipesan atau diblokir
+di kalender, baris merah memberitahukannya: *Sudah dipesan atau diblokir di kalender Anda … Menerima
+bisa menyebabkan pemesanan ganda.*
+
+### Menjawab pertanyaan
+
+- **Setujui lebih dulu** mengundang tamu memesan dengan harga listing. **Tahan tanggal ini dari Pesan
+  Instan selama tamu memutuskan** tercentang kecuali Anda menghapus centangnya.
+- **Penawaran khusus** meminta **Total untuk seluruh masa inap**, diisi awal dengan harga Anda untuk
+  tanggal itu. Termasuk semua malam dan biaya kebersihan, tanpa pajak atau deposit; biaya layanan
+  Airbnb dipotong dari jumlah ini. **Kirim penawaran**.
+
+Apa pun pilihannya, tamu lalu punya 24 jam untuk memesan. Pertanyaan tidak bisa ditolak: bila tidak
+ingin menerima, biarkan tidak dijawab.
+
+### Menerima atau menolak permintaan
+
+**Terima** bertanya sekali lagi — *Terima dan pesan masa inap ini?* — karena menerima akan memesan
+masa inap dan menagih tamu. Pada permintaan perubahan, pertanyaannya *Terapkan perubahan ini ke
+pemesanan?*
+
+**Tolak** pada permintaan pemesanan meminta **Alasan** — **Tanggal tidak tersedia**, **Kurang cocok**,
+**Menunggu pemesanan yang lebih baik** atau **Tidak nyaman dengan permintaan ini** — dan **Pesan untuk
+tamu (opsional)**. Menolak karena tanggal tidak tersedia membuat tanggal itu tetap diblokir di Airbnb
+sampai Anda membukanya lagi. Permintaan perubahan ditolak tanpa alasan.
+
+Setelah dijawab, kartu menunjukkan hasilnya: **Disetujui lebih dulu — tamu punya 24 jam untuk
+memesan**, **Penawaran khusus terkirim**, **Diterima**, **Ditolak**, atau **Dijawab di Airbnb** bila
+Anda menjawab langsung di Airbnb. Permintaan yang tidak dijawab berakhir **Kedaluwarsa**.
+
+Hanya orang yang bisa mengubah pemesanan yang mendapat tombolnya. Di ponsel, kartu mengecil menjadi
+bilah satu baris di atas percakapan; **Jawab** membukanya.
+
+Permintaan dari [situs pemesanan](/id/setup/booking-site-requests/) Anda sendiri tiba dengan cara
+yang sama, bertanda **Permintaan pemesanan · situs Anda**. Menerimanya mengonfirmasi masa inap, atau
+mengirim tautan pembayaran bila Anda menerima pembayaran online; menolak memberi tahu tamu lewat email.
+
 ## Balas otomatis
 
 **Balas otomatis** adalah tab ketiga di Pesan, di samping **Pesan tamu** dan **Tim**. Fitur ini

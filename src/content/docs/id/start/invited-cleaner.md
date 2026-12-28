@@ -2,7 +2,7 @@
 title: Diundang sebagai petugas kebersihan
 description: Anda ditambahkan ke workspace orang lain untuk mengerjakan pembersihan. Ini seluruh produk bagi Anda — empat layar dan satu tombol.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Seseorang yang mengelola penyewaan liburan menambahkan Anda ke workspace-nya. Sisa manual ini

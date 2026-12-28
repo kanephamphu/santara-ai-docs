@@ -1,6 +1,6 @@
 ---
 title: Paket dan penagihan
-description: Uji coba gratis 3 bulan (90 hari) dengan batas tiga listing, dua tingkat, harga per listing yang turun seiring pertumbuhan, dan komisi 0% atas booking kanal dan upsell.
+description: Uji coba gratis 1 bulan (30 hari), tiga paket per listing — Connect, Connect + Messaging dan Full Package — tagihan tahunan, dan komisi 0% atas booking kanal dan upsell.
 sidebar:
   order: 7
 ---
@@ -8,33 +8,30 @@ sidebar:
 **Pengaturan → Tagihan**. Angka di layar itu otoritatif untuk workspace Anda — halaman ini
 menjelaskan bentuknya.
 
-![Tagihan di workspace yang belum punya kartu: Mulai uji coba gratis 3 bulan, kode promo opsional, Mulai uji coba gratis, dan Yang Anda bayar di bawahnya.](/screens/billing.id.png)
+![Tagihan di workspace yang belum punya kartu: uji coba gratis, kode promo opsional, Mulai uji coba gratis, dan Yang Anda bayar di bawahnya.](/screens/billing.id.png)
 
 ## Uji coba
 
-Tiga bulan gratis — **90 hari** — dan **kartu wajib ada**. Tidak ada tagihan pada hari Anda
-menambahkannya, dan membatalkan sebelum hari ke-91 tidak berbiaya.
+Satu bulan gratis — **30 hari** — dan **kartu wajib ada**. Tidak ada tagihan pada hari Anda
+menambahkannya, dan membatalkan sebelum uji coba berakhir tidak berbiaya.
 
-Workspace yang belum punya kartu membuka **Pengaturan → Tagihan** pada **Mulai uji coba gratis 3
+Workspace yang belum punya kartu membuka **Pengaturan → Tagihan** pada **Mulai uji coba gratis 1
 bulan**. Jika punya kode promo, masukkan di **Punya kode? (opsional)**, lalu tekan **Mulai uji coba
 gratis**: Stripe membuka formulir kartu amannya sendiri, dan tidak ada tagihan hari ini. **Yang Anda
 bayar**, di bawahnya, menunjukkan biaya bulanannya.
 
-:::caution[Uji coba punya dua batas, bukan satu]
-Uji coba berakhir pada **90 hari atau 3 listing, mana yang lebih dulu.** Menghubungkan listing
-keempat mengakhiri uji coba saat itu juga dan menagih kartu Anda untuk paket sesuai jumlah listing
-Anda.
+Sebelum Anda mengonfirmasi, langkah kartu merangkum ketentuannya: **Hari ini** (tidak ada
+tagihan), **Uji coba hingga** sebuah tanggal, **Setelah itu** — paket dan jumlah bulanannya — dan
+**Properti dalam uji coba**.
 
-Mengimpor biasanya adalah hal pertama yang dilakukan siapa pun, jadi host dengan delapan listing
-ditagih saat onboarding, bukan pada hari ke-91. Itu memang disengaja — tetapi mengejutkan orang yang
-hanya membaca angka tiga bulannya. Layar menampilkan jumlahnya dan bertanya sebelum menagih.
-:::
+**Tidak ada batas listing** selama uji coba: hubungkan sebanyak listing yang Anda kelola, dan
+tagihan pertama tetap menunggu sampai uji coba berakhir.
 
 ### Berapa hari yang tersisa
 
 **Pengaturan personal** (menu akun di bagian bawah sidebar) dibuka dengan kartu **Paket Anda**:
 paket yang Anda pakai dan, selama uji coba, lingkaran yang menghitung mundur harinya — *Uji coba
-gratis: sisa N dari 90 hari*. Warnanya berubah kuning di dua hari terakhir. Kartu ini hanya tampil
+gratis: sisa N dari 30 hari*. Warnanya berubah kuning di dua hari terakhir. Kartu ini hanya tampil
 bagi orang yang boleh melihat penagihan, jadi petugas kebersihan tidak pernah melihatnya.
 
 ### Saat uji coba berakhir tanpa kartu
@@ -67,73 +64,59 @@ Airbnb, atau ditautkan dari Booking.com.
 Hanya listing **aktif** yang ditagih. Layar Tagihan menampilkan jumlah yang ditagih dibanding total
 Anda.
 
-## Dua tingkat
+## Tiga paket
 
-Anda yang memilih tingkatnya. Tingkat menentukan apa yang *dilakukan* produk, dan tidak pernah
-berubah sendiri seiring pertumbuhan Anda.
+Setiap paket adalah **satu harga tetap per listing, per bulan** — tanpa biaya dasar dan tanpa band.
+Satu listing atau lima puluh, masing-masing harganya sama. Anda memilih paketnya; paket tidak
+berubah sendiri saat Anda bertambah besar.
 
-| | **Host** | **Operator** |
-| --- | --- | --- |
-| **Harga** | $9,99 per listing, di ukuran berapa pun | Turun per listing seiring pertumbuhan — lihat band di bawah |
-| **Jadwal dan kalender** | Ya | Ya |
-| **Sinkronisasi channel** | Ya | Ya |
-| **Kebersihan dan perawatan** | Ya | Ya |
-| **Wawasan AI dan pratinjau besok** | — | Ya |
-| **Kotak masuk terpadu dan profil tamu** | — | Ya |
-| **Wawasan harga** | — | Ya |
-| **Upsell** | — | Ya |
-
-Angka Host tidak pernah bergerak: 30 listing di Host adalah $299,70 sebulan. Itulah seluruh
-tawarannya — satu angka, dikalikan berapa pun listing yang Anda jalankan.
-
-### Band Operator
-
-Di dalam Operator, **band** mengikuti jumlah listing Anda. Tidak ada yang dipilih di sini; ini
-aritmetika.
-
-| Band | Listing | Dasar | Setiap listing tambahan |
+| | **Connect** | **Connect + Messaging** | **Full Package** |
 | --- | --- | --- | --- |
-| **Operator** | 1–10 | $29/bln, mencakup listing pertama | $25 |
-| **Portfolio** | 11–40 | $254/bln, mencakup sepuluh pertama | $18 |
-| **Enterprise** | 41+ | mulai $794/bln, mencakup empat puluh pertama | $12 |
+| **Harga** | $5 per listing per bulan | $10 per listing per bulan | $19 per listing per bulan |
+| **Sinkronisasi kanal dan kalender** | Ya | Ya | Ya |
+| **Pesan dan Daily Brief** | Hanya baca | Membalas tamu sendiri, dengan template dan balasan ulasan | Semuanya, ditambah balasan AI dan balasan otomatis |
+| **Harga dinamis dan upsell** | — | — | Ya |
+| **Situs booking langsung** | — | — | Ya |
+| **Laporan dan laporan pemilik** | — | — | Ya |
+| **Tanya Santi dan tiket** | — | — | Ya |
+| **Kebersihan dan perawatan** | — | — | Ya |
+| **Bertindak dari Daily Brief, dan akses MCP** | — | — | Ya |
 
-Band-nya **kontinu**: setiap dasar persis sama dengan harga band sebelumnya pada jumlah listing itu
-($29 + 9 × $25 = $254; $254 + 30 × $18 = $794). Tidak ada lonjakan saat melewati batas — listing
-kesebelas hanya lebih murah daripada yang kesepuluh.
+[Halaman harga](https://www.santara.ai/pricing/) dan **Pengaturan → Tagihan** menampilkan angka
+terbaru.
 
-**Enterprise hanya lewat penawaran.** Ia membawa SLA dan onboarding khusus, dan Portfolio secara
-aritmetika lebih murah di setiap jumlah, jadi tidak ada jumlah listing di mana pembayaran mandiri
-bisa menawarkannya dengan jujur. Di atas empat puluh listing, [bicaralah dengan kami](/id/help/support/).
+### Paket yang tidak dijual lagi
 
-## Pasar dengan harga sendiri
+Workspace yang berlangganan sebelum 30 November 2026 mungkin memakai **Host**, **Operator**,
+**Portfolio** atau **Enterprise**, atau harga khusus sebuah negara, seperti harga Vietnam. Anda tetap
+memakai paket itu, harganya dan fiturnya selama Anda tidak berpindah. Layar Tagihan menandainya
+**Paket lama** dan menunjukkan berapa yang akan Anda bayar dengan harga saat ini — lihat
+[Paket lama dan harga kesepakatan](#paket-lama-dan-harga-kesepakatan).
 
-Beberapa negara punya daftar harga sendiri — dimulai dari Vietnam. Ini yang paling sederhana dari
-semua yang kami terbitkan: **satu tarif rata per listing, per bulan, dalam mata uang lokal.** Tanpa
-biaya dasar, tanpa tingkatan, tanpa band. Satu listing atau lima puluh, setiap listing berharga sama,
-dan paketnya mencakup **seluruh produk** — semua yang ada di kolom Operator di atas.
+## Mengganti paket
 
-Tarif untuk negara Anda ada di [halaman harga](https://www.santara.ai/id/harga/), yang menampilkan harga
-untuk lokasi Anda, dan — setelah berlangganan — di **Settings → Billing**. Ditagih dalam mata uang
-lokal, bukan dolar yang dikonversi saat pembayaran.
+Ganti dari **Pengaturan → Tagihan** dengan **Pindah ke Connect**, **Pindah ke Connect + Messaging**
+atau **Pindah ke Full Package**. Hanya **pemilik workspace** yang bisa:
 
-**Daftar harga mana yang berlaku ditentukan saat workspace dibuat**, dari negara tempat Anda
-mendaftar — jadi mengikuti operatornya, bukan propertinya. Pengelola yang berbasis di luar Vietnam
-tetap pada jadwal global di atas meski seluruh listing-nya di Vietnam, dan sebaliknya juga berlaku.
-Setelah itu tidak berubah sendiri: sebuah kartu hanya bisa ditagih dalam satu mata uang, jadi
-berpindah daftar harga berarti langganan baru, bukan sekadar pengaturan — [hubungi kami](/id/help/support/)
-jika Anda berada di daftar yang keliru.
+- **Naik paket** berlaku **segera**. Kartu Anda ditagih hari ini untuk perubahannya, dan waktu yang
+  belum terpakai dikreditkan.
+- **Turun paket** berlaku **pada perpanjangan berikutnya**. Tidak ada tagihan dan tidak ada
+  pengembalian dana, dan Anda tetap memakai fitur saat ini sampai saat itu.
 
-## Memilih antara Host dan Operator
+Ketidaksamaan ini disengaja: mendapat fitur tidak perlu menunggu, dan kehilangan fitur tidak boleh
+terjadi di tengah bulan tanpa sengaja.
 
-Ubah dari **Pengaturan → Tagihan**, dan hanya **pemilik workspace** yang bisa:
+## Tagihan tahunan
 
-- **Host → Operator** berlaku **seketika**. Kartu Anda ditagih hari itu untuk perubahannya, dengan
-  sisa waktu Host diperhitungkan sebagai kredit.
-- **Operator → Host** berlaku **pada perpanjangan berikutnya**. Tidak ada tagihan dan tidak ada
-  pengembalian dana, dan Anda tetap memakai fitur Operator sampai saat itu.
+Pada **Connect** dan **Full Package**, **Pindah ke tagihan tahunan** membayar 12 bulan di muka
+seharga 10 bulan — layar menunjukkan jumlah setahun dan berapa yang Anda hemat.
 
-Ketidaksimetrisan ini disengaja: mendapatkan fitur tidak perlu menunggu, dan kehilangan fitur tidak
-boleh terjadi di tengah bulan secara tidak sengaja.
+- Setelah pindah, kartu Anda ditagih hari ini untuk setahun, dengan sisa bulan ini dikreditkan.
+  Selama uji coba gratis belum ada tagihan: tahun pertama ditagih saat uji coba berakhir.
+- **Pindah ke tagihan bulanan** mengubah sisa waktu tahunan menjadi kredit akun, yang membayar
+  tagihan bulanan sampai habis. Tidak ada pengembalian ke kartu.
+
+Perpindahan ini tidak tersedia selama ada diskon yang berjalan atau pembatalan yang tertunda.
 
 ## Komisi
 
@@ -158,9 +141,9 @@ perubahan diam-diam pada tagihan.
 4. Anda mengonfirmasi, dan kartu ditagih saat itu juga.
 
 Kalau kartu ditolak, **tidak ada yang ditagih dan tidak ada listing yang ditambahkan**. Kalau Anda
-belum menyimpan kartu, Anda diarahkan menambahkannya dulu. Kalau Anda masih dalam uji coba dan
-inilah listing yang melewati batasnya, dialognya menyatakannya terus terang — uji coba berakhir dan
-paket mulai hari itu.
+belum menyimpan kartu, Anda diarahkan menambahkannya dulu. Kalau periode ini Anda sudah membayar lebih banyak
+listing daripada yang dipakai, layar menyebutnya — **Sudah dibayar untuk periode ini** — dan Anda bisa
+menambahkannya tanpa biaya tambahan sampai perpanjangan.
 
 **Kode promo** bisa diterapkan saat pembayaran. Kode tidak bisa ditumpuk dengan diskon yang sudah
 ada di paket Anda.

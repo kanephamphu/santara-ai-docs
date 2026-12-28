@@ -1,6 +1,6 @@
 ---
 title: Upsell
-description: Late check-out, kedatangan awal, dan malam tambahan yang ditemukan dari kalender dan ditawarkan sebelum tamu memikirkannya.
+description: Late check-out, kedatangan awal, dan malam tambahan yang ditemukan dari kalender dan ditawarkan sebelum tamu memikirkannya — plus ekstra berbayar yang dipesan tamu dari buku panduan.
 sidebar:
   order: 3
 ---
@@ -67,6 +67,40 @@ check-in lebih awal, check-out lebih lambat, atau tambah satu malam sendiri, dar
 kamarnya. Permintaan masuk ke sini dengan status **Diterima**, pada harga yang ditampilkan buku panduan,
 dan tim mendapat notifikasi. Permintaan itu sudah lolos pemeriksaan kalender yang sama dengan tawaran
 yang terdeteksi, tetapi pemesanan tidak berubah sampai Anda menyesuaikan masa inapnya.
+
+## Ekstra untuk tamu
+
+Tab **Ekstra** (**Ekstra untuk tamu**) adalah daftar tambahan berbayar yang dipesan tamu sendiri dari
+[buku panduan](/id/setup/guidebook/), sebelum tiba atau selama menginap: biaya hewan peliharaan,
+jemputan bandara, sarapan, pembersihan di tengah masa inap, paket sambutan. Tambahkan sekali dan item
+itu muncul di setiap buku panduan yang berlaku.
+
+**Tambah ekstra** meminta:
+
+| Kolom | Pilihan |
+| --- | --- |
+| **Nama** dan **Deskripsi (opsional)** | Yang dibaca tamu |
+| **Harga** dan **Mata uang** | |
+| **Ditagih** | **Per menginap**, **Per malam menginap**, atau **Per item (tamu memilih jumlah)** |
+| **Konfirmasi** | **Langsung dikonfirmasi**, atau **Saya setujui setiap pesanan** |
+| **Tamu dapat memesan** | **Sebelum tiba**, **Selama menginap**, atau **Sebelum atau selama menginap** |
+| **Properti** | **Semua properti**, atau yang Anda pilih |
+| **Tampilkan ke tamu** | Hapus centang untuk menyembunyikan item tanpa menghapusnya |
+
+Menghapus ekstra tetap menyimpan pesanan lamanya. Hanya anggota dengan akses ke semua properti yang
+bisa mengubah daftarnya.
+
+**Pesanan** menunjukkan apa yang dipesan tamu, terbaru lebih dulu, dengan masa inapnya dan **Catatan
+dari tamu** bila ada. Setiap pesanan baru mengirim notifikasi ke tim, *Tamu memesan ekstra*. Item yang
+Anda setujui sendiri tiba sebagai **Menunggu Anda**: **Setujui** atau **Tolak**.
+
+Cara tamu membayar tergantung [situs booking](/id/setup/booking-site/) Anda:
+
+- **Dengan Stripe terhubung**, tamu membayar dengan kartu saat memesan — atau, untuk item yang perlu
+  persetujuan, setelah Anda menyetujuinya. Uangnya masuk ke akun Stripe Anda. Pengembalian dana
+  dilakukan di Stripe; pesanan yang sudah dibayar tidak bisa ditolak di sini.
+- **Tanpa Stripe**, pesanan tetap diterima dan tamu membayar langsung ke Anda. Tekan **Tandai lunas**
+  saat uangnya sudah Anda terima.
 
 ## Pengaturan
 

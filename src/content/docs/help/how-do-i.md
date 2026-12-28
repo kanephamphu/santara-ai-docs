@@ -17,6 +17,9 @@ than in general.
 | I want to… | Do this |
 | --- | --- |
 | Set the whole thing up from scratch | [Quickstart](/start/quickstart/) — four steps, about half an hour |
+| Add all my bookings from a spreadsheet | [Upload a spreadsheet](/start/guided-setup/#upload-a-spreadsheet) |
+| Move over from another channel manager | [Moving from another tool](/start/guided-setup/#moving-from-another-tool) |
+| Learn the setup with short videos and a quiz | [The Academy](/start/guided-setup/#the-academy) |
 | Understand the words on every screen | [How Santara AI is put together](/start/concepts/) |
 | Try it without connecting a channel | [Create properties by hand](/setup/properties/#creating-one-by-hand) |
 | Know what changes when I connect Airbnb | Nothing, until you press Go live — [Going live](/channels/going-live/) |
@@ -29,6 +32,7 @@ than in general.
 | --- | --- |
 | Block dates for maintenance or my own stay | Click or drag across the nights, then Selling → Closed — [Block or unblock dates](/daily/calendar/#block-or-unblock-dates) |
 | Stop selling a room for a season | Close the range in the calendar. **Do not disconnect the channel** |
+| Move a direct booking to other dates | Drag it on the calendar, then **Move stay** — [Moving a stay](/daily/calendar/#moving-a-stay) |
 | Open dates I closed by mistake | Select them again, Selling → Open — [Block or unblock dates](/daily/calendar/#block-or-unblock-dates) |
 | Understand why a night shows as unavailable | [Blocks that came from the channel](/daily/calendar/#blocks-that-came-from-the-channel) |
 | Sell two identical apartments as one listing | Set the room's unit count — [Availability and unit count](/daily/calendar/#availability-and-unit-count) |
@@ -50,6 +54,7 @@ than in general.
 | Find out whether pricing is actually working | [Did it work?](/money/pricing/#did-it-work) |
 | Keep using PriceLabs | Choose **PriceLabs** for the room under **Who sets prices** — [If you already use PriceLabs](/money/pricing/#if-you-already-use-pricelabs) |
 | Charge more for extra guests | It is on the rate plan — [Rate plans](/money/rates/#rate-plans) |
+| Turn Airbnb's own promotions on or off, or skip dates | [Airbnb promotions](/money/pricing/#airbnb-promotions) |
 
 ## Bookings and guests
 
@@ -60,9 +65,14 @@ than in general.
 | Cancel a booking | Same place — and cancel on the channel too if it came from one |
 | Find one stay fast when a guest phones | Press <kbd>⌘K</kbd> and paste the confirmation code — [Finding things](/help/finding-things/) |
 | Ask Santi about a booking | Hover over the stay on the calendar and press **Ask Santi** — [Reading it](/daily/calendar/#reading-it) |
-| See everything about a repeat guest | [What a guest record holds](/daily/guests/#what-a-guest-record-holds) |
+| See how many bookings and how much revenue are in view | Open **Numbers** below the Reservations list — [Numbers](/daily/bookings/#numbers) |
+| See everything about a repeat guest | [A guest's profile](/daily/guests/#a-guests-profile) |
 | Find the Guests page | Messages → **View guests** at the foot of the panel beside a thread — [Guests](/daily/guests/) |
-| Know whether a guest needs careful handling | [The guest score](/daily/guests/#the-guest-score) |
+| See who is arriving, staying or needs me this week | [Current stays](/daily/guests/#current-stays) |
+| Merge two records of the same guest | [Duplicates](/daily/guests/#duplicates) |
+| Declare foreign guests to the police or immigration | [Guest registration](/daily/guest-registration/) |
+| Have a guest sign a rental agreement | [The rental agreement](/daily/guest-registration/#the-rental-agreement) |
+| Email an offer to past guests | [Guest campaigns](/daily/guest-campaigns/) |
 | Understand which revenue number I am looking at | [Money definitions](/daily/bookings/#money-definitions) |
 
 ## Guests, messages and reviews
@@ -70,6 +80,7 @@ than in general.
 | I want to… | Do this |
 | --- | --- |
 | Reply to a guest | [Replying](/daily/messages/#replying) — the AI drafts, you send |
+| Pre-approve, send a special offer or accept an Airbnb request | The card above the thread — [Airbnb requests](/daily/messages/#airbnb-requests) |
 | Ask Santi about a guest thread | **Ask Santi** in the thread header — [The inbox](/daily/messages/#the-inbox) |
 | Clear the inbox in one go | **Mark all handled** above the list — [Clearing the list in one go](/daily/messages/#clearing-the-list-in-one-go) |
 | Turn off the new-message sound | Account menu → **Personal settings** → **Notifications on this device** → **Message sound** — [The sound](/daily/messages/#unread-the-tab-title-and-the-sound) |
@@ -82,6 +93,7 @@ than in general.
 | Review a guest on Airbnb | [Reviewing a guest (Airbnb)](/daily/reviews/#reviewing-a-guest-airbnb) — it cannot be undone |
 | Sell a late checkout or an extra night | [Upsells](/money/upsells/) |
 | Send all ready upsell offers at once | **Send all** on Upsells — [Sending several at once](/money/upsells/#sending-several-at-once) |
+| Sell airport pickups, breakfast or other extras | The **Extras** tab of Upsells — [Guest extras](/money/upsells/#guest-extras) |
 | Change upsell prices, times or the message | The **Settings** tab of Upsells — [Settings](/money/upsells/#settings) |
 
 ## Cleaning and maintenance
@@ -113,6 +125,8 @@ than in general.
 | Take one listing off Santara AI | [Remove one listing](/channels/listings/#remove-one-listing) |
 | Stop syncing entirely | [Disconnect an account](/channels/listings/#disconnect-an-account) |
 | Find out why a listing will not go live | [If it does not work](/channels/going-live/#if-it-does-not-work) |
+| Answer guests who write on LINE | [LINE Official Account](/channels/line/) |
+| Let a partner marketplace book my property, or answer its requests | [Santara AI partners](/channels/partners/) |
 
 ## Properties and rooms
 
@@ -128,6 +142,7 @@ than in general.
 | Let a guest see the door code without messaging it | [How a guest confirms their booking](/setup/guidebook/#how-a-guest-confirms-their-booking) |
 | Stop a lost or photographed sticker from working | [Replace its code](/setup/guidebook/#qr-stickers) |
 | Recommend restaurants and sights near the property | [Local places](/setup/guidebook/#local-places) — AI can draft them |
+| Sell a building both room by room and as a whole | [The whole place](/setup/properties/#the-whole-place) |
 
 ## Direct bookings
 
@@ -139,6 +154,11 @@ than in general.
 | See who used the contact form | [Enquiries](/setup/booking-site-requests/#enquiries) |
 | Refund a direct booking | **Refund per policy** or **Refund in full** on the booking — [Money](/setup/booking-site-requests/#money) |
 | Write a page or a blog post for the site | [Pages and blog posts](/setup/booking-site/#pages-and-blog-posts) |
+| Give guests a promo code or a long-stay discount | **Pricing** tab of Booking Site — [Discounts and promo codes](/setup/booking-site/#discounts-and-promo-codes) |
+| Add privacy, terms and cancellation pages | **Generate starter pages** — [Legal pages](/setup/booking-site/#legal-pages) |
+| Choose the links in my site's menu | The **Navigation** panel — [Navigation](/setup/booking-site/#navigation) |
+| Approve weekend one-nighters or big groups myself | [Guest screening](/setup/booking-site-requests/#guest-screening) |
+| Add a virtual tour of a listing to my site | [Virtual walkthrough](/setup/booking-site/#virtual-walkthrough) |
 
 ## Money and reporting
 
@@ -177,6 +197,10 @@ than in general.
 | Delete my account | Sign in at [santara.ai/delete-account](https://www.santara.ai/delete-account/) — [Deleting your account](/setup/account/#deleting-your-account) |
 | Get the mobile app | App Store for iPhone and iPad, Google Play for Android — [The app](/setup/mobile/#the-app) |
 | Run two portfolios that never mix | Two workspaces — [Switching workspaces](/setup/workspace/#switching-workspaces) |
+| Sign in without my password | **Email me a sign-in code** — [Signing in with a code](/setup/account/#signing-in-with-a-code) |
+| Have Santi prepare messages at key moments of a stay | [Timed messages](/setup/workspace/#timed-messages) |
+| Stop Santi opening tickets from guest messages | [Tickets from guest messages](/setup/workspace/#tickets-from-guest-messages) |
+| Sign in with my Google account | [Signing in with Google](/setup/account/#signing-in-with-google) |
 
 ## Billing
 
@@ -185,7 +209,7 @@ than in general.
 | See what I will be charged | [Plans and billing](/setup/billing/) |
 | Understand what a "listing" costs | [What you are billed for](/setup/billing/#what-you-are-billed-for) |
 | Add a listing beyond what my plan covers | [Adding a listing mid-month](/setup/billing/#adding-a-listing-mid-month) |
-| Change plan | [Choosing between Host and Operator](/setup/billing/#choosing-between-host-and-operator) |
+| Change plan | [Changing plan](/setup/billing/#changing-plan) |
 | Update my card | **Manage payment method** — [Managing payment](/setup/billing/#managing-payment) |
 | See or download invoices | The **Invoices** list on the Billing screen — [Managing payment](/setup/billing/#managing-payment) |
 | Refer another host | **Refer & earn** in the account menu — [Refer & earn](/setup/billing/#refer--earn) |
