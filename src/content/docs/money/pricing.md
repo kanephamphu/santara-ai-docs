@@ -13,9 +13,10 @@ anything goes out.
 Nothing is priced automatically until a room is set to **Automatic (Santara AI)** and its property
 has an area. A room on **Manual — I set prices** keeps whatever price it has.
 
-The **Pricing** screen has three tabs — **Calendar**, **Channel prices** and **Who sets prices** —
-and is part of the **Operator** plan (and of the single plan in
-[markets with their own price](/setup/billing/#markets-with-their-own-price)). See
+The **Pricing** screen has the tabs **Calendar**, **Channel prices**, **Taxes & fees**, **Airbnb
+promotions** and **Who sets prices** —
+and is part of the **Full Package** plan (and of the older plans that included pricing — see
+[Plans we no longer sell](/setup/billing/#plans-we-no-longer-sell)). See
 [Plans and billing](/setup/billing/).
 
 To set one night by hand — or a minimum stay, or how many units are sellable — see
@@ -142,6 +143,23 @@ adjustment. The channel takes its cut from the adjusted price, so covering an 18
 more than +18%; **Use +N%** applies the break-even figure. An adjustment applies to every property on
 that channel connection, and Airbnb's is set on Airbnb. The channel chips under each plan in the grid
 open the same adjustment.
+
+## Airbnb promotions
+
+The **Airbnb promotions** tab shows the promotions Airbnb itself offers each linked Airbnb listing.
+Airbnb sets the discount; you choose which ones are on, and the dates they don't apply.
+
+- **New listing promotion** — helps a new listing get its first bookings.
+- **Discount for highly rated guests** — only guests with strong reviews see it.
+- **Mobile-only discount** — shown to guests booking in the Airbnb app.
+
+Each shows its discount (*N% off*) and whether it is **On**, **Off** or **Expired**. **Turn on** and
+**Turn off** change it on Airbnb. Under **Not on these dates**, **Add date** and **Save dates** keep a
+promotion off on chosen nights — up to 30 dates a year, counted on the tab. With no dates it applies
+on every date.
+
+A listing Airbnb offers nothing for says so. If it says the listing isn't fully linked on Airbnb yet,
+finish linking it — see [Airbnb](/channels/airbnb/).
 
 ## When it runs
 

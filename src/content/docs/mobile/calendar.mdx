@@ -9,11 +9,11 @@ Bookings from Airbnb, Booking.com, Vrbo and your direct channel come together in
 
 ## 1. Calendar
 
-The **Calendar** tab has two views: **Day** and **Listing**.
+The **Calendar** tab has two views. On a phone they are **Day** and **Listing**. On a tablet, or any screen at least 768 points wide, **Day** is replaced by **Timeline**, which opens first.
 
 ### Day view
 
-**Day** lists every room for one date. Each room shows **Free**, or the stay in it — **Staying** with the guest's name and the channel icon.
+**Day** lists every room for one date. Each room shows **Free**, or the stay in it — **Staying** with the guest's name and the channel icon. On a day when a guest arrives or leaves, the room shows an **In** or **Out** pill for that guest instead.
 
 ![Day view: every room and whether it is free or taken today](/screens/en/calendar.en.png)
 
@@ -27,9 +27,20 @@ The **Calendar** tab has two views: **Day** and **Listing**.
 
 ![Listing view: one listing's month, with nightly prices and bookings](/screens/en/listing.en.png)
 
+A night closed to sale shows **Closed** in red instead of a price.
+
+### Timeline view
+
+**Timeline** shows every room as a row and the nights as columns, like the web calendar:
+
+- **‹** and **›** move a week at a time, and **Today** comes back to this week.
+- Choose how many weeks fit on screen: **2 weeks**, **3 weeks** or **4 weeks**.
+- **Show** turns **Prices**, **Revenue** and **Upsell** on or off in the grid.
+- Chips above the grid sum up what is ahead, such as how many rooms are booked tonight.
+
 ### Listings shown
 
-If you have many rooms, tap **Listings shown** (the eye icon, with a count such as **6/6**) and tick only the rooms or properties you want on the calendar.
+If you have many listings, tap **Listings shown** (the eye icon, with a count such as **6/6**) and tick only the listings you want on the calendar. **Show all** and **Hide all** tick or clear them all at once.
 
 ### Filters
 
@@ -47,7 +58,25 @@ The calendar loads dates as you go, so you can go as far back or ahead as you li
 
 ### Selected dates
 
-To act on dates rather than a booking, select dates in **Listing** view: from **Selected dates** you can start a **New reservation** or open **Rates & availability** to change the price, minimum stay or **Stop sell** for those nights.
+To act on dates rather than a booking, tap a free night, then a later night to stretch the selection — in **Listing** view on a phone, or on a room's row in **Timeline**. Under **Selected dates** you can start a **New reservation** or open **Rates & availability**. Which of the two you see depends on your role.
+
+### Rates & availability
+
+**Rates & availability** opens for the nights you picked:
+
+- **From** and **To** — the dates.
+- **Price per night** — the price that publishes to your connected channels.
+- **Rooms to sell** — how many units can still be booked on those nights.
+- **Selling** — **Open** or **Closed**, or keep what the nights have now.
+- **Stay rules** — **Min stay (nights)**, **Max stay**, **No check-ins** and **No check-outs**.
+
+Tap **Add to pending**: nothing is sent yet. An amber bar above the calendar counts your unsaved changes:
+
+- **Review** lists them, each with an ✕ to remove it.
+- **Discard all** drops them all without sending anything.
+- **Save all** sends them to your channels and says how many changes were saved.
+
+If a building fails to save, its changes stay in the list with the error, so you can try again.
 
 ## 2. Reservations
 
@@ -60,7 +89,7 @@ On a phone, open **More** → **Reservations**. On a tablet, **Reservations** is
 - **Sort** orders the list by **Check-in date** (the default), **Check-out date**, **Revenue**, **Guest name**, **Property** or **Status**; the button beside it switches between ascending and descending.
 - Four tabs, each with a count: **Upcoming**, **In house**, **Past** and **Cancelled**.
 
-Each row shows the guest, the property and room, the dates and nights, the channel icon, the amount, and the status — **Confirmed** or **Pending**. Tap a row to open its [booking details](#3-booking-details).
+Each row shows the guest, the property and room, the dates and nights, the channel icon, the amount, and a status pill — **Arriving today**, **Departing today** or **In house** for a current stay, otherwise **Confirmed**, **Pending** or **Cancelled**. A stay that books a room past what it can hold also gets an **Overbooked** badge. Tap a row to open its [booking details](#3-booking-details).
 
 ![The Reservations list, with search, channel filter, sort and status tabs](/screens/en/reservations.en.png)
 
@@ -77,6 +106,8 @@ Tap a booking on the calendar, or a row in **Reservations**, and its details sli
 - **Channel** and **Status**
 
 ![Booking details: the guest, the stay, the payout and the channel](/screens/en/booking.en.png)
+
+On a tablet the details open in the middle of the screen. In **Reservations** on a tablet, the booking opens in a panel beside the list (over it in portrait), with check-in and check-out, the guest's details, the conversation and the clean, and **Message guest**, **Edit booking** and **Cancel booking** at the bottom.
 
 Below the details:
 

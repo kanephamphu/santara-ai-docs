@@ -84,7 +84,8 @@ English, Bahasa Indonesia and Tiếng Việt — for the interface, the daily br
 documentation.
 
 **Is there a mobile app?**
-Yes — on the App Store for iPhone and iPad, and on Google Play for Android. See
+Yes — on the [App Store](https://apps.apple.com/app/id6829604736) for iPhone and iPad, and on
+[Google Play](https://play.google.com/store/apps/details?id=ai.santara.mobile) for Android. See
 [Getting started & login](/mobile/getting-started/).
 
 **Which channels are supported?**

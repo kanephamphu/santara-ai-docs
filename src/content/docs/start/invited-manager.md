@@ -2,7 +2,7 @@
 title: Invited as a co-host or manager
 description: You run somebody else's properties day to day. What you can do, what stays with the owner, and the shortest path to being useful on day one.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 You have been added to a workspace as a **co-host**. In practice that means you run the operation

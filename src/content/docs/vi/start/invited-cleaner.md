@@ -2,7 +2,7 @@
 title: Được mời làm nhân viên dọn phòng
 description: Bạn được thêm vào workspace của người khác để dọn phòng. Đây là toàn bộ sản phẩm dành cho bạn — bốn màn hình và một nút bấm.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Một người kinh doanh cho thuê lưu trú ngắn hạn đã thêm bạn vào workspace của họ. Phần còn lại của

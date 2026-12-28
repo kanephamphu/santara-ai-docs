@@ -2,7 +2,7 @@
 title: Tuần đầu tiên của bạn
 description: Mỗi sáng xem gì, mỗi tuần làm gì, và những gì có thể yên tâm để yên.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Khi đã lên sóng, sản phẩm đi vào một nhịp. Đây là nhịp đó.

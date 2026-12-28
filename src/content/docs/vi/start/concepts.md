@@ -2,7 +2,7 @@
 title: Santara AI được cấu trúc thế nào
 description: Workspace, bất động sản, phòng, rate plan, listing, kết nối. Sáu từ giải thích mọi màn hình trong sản phẩm.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Gần như mọi câu hỏi "cái này nằm ở đâu?" đều được sáu từ này trả lời. Đáng bỏ ra năm phút.

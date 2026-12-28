@@ -116,7 +116,8 @@ pembukuan — ia catatan operasional yang mengisi sistem pembukuan.
 
 ## Paket yang menyertakannya
 
-Laporan termasuk dalam paket **Operator** dan setiap paket di atasnya. Di **Host**, halaman ini
+Laporan termasuk dalam paket **Full Package**, dan dalam paket **Operator** lama. Di **Connect**
+dan **Connect + Messaging** (dan paket **Host** lama), halaman ini
 terbuka sebagai panel terkunci yang menjelaskan apa yang ditambahkan oleh upgrade. Lihat
 [Paket dan penagihan](/id/setup/billing/).
 

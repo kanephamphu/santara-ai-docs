@@ -586,6 +586,28 @@ async function dismissHealth(waitMs = 1500) {
   }
 }
 
+/*
+ * A capture workspace whose trial has ended (components/billing/subscription-banner.tsx) shows a
+ * "Your subscription has ended" dialog and a red banner above every page. Like the health strip,
+ * that is about the capture workspace, not the screen being documented: press "Later" (it only
+ * writes localStorage) and hide the banner in this browser. Nothing changes on the server.
+ */
+async function dismissExpired(waitMs = 1500) {
+  const later = page.getByRole("button", { name: /^(Later|Để sau|Nanti)$/i });
+  try {
+    await later.first().waitFor({ state: "visible", timeout: waitMs });
+    await later.first().click();
+    await later.first().waitFor({ state: "hidden", timeout: 5_000 });
+  } catch {
+    // No dialog: the workspace's plan is active, or it was dismissed earlier.
+  }
+  await page.evaluate(() => {
+    for (const el of document.querySelectorAll('[role="status"]')) {
+      if (el.querySelector('a[href="/dashboard/settings/billing"]') && el.className.includes("rose")) el.style.display = "none";
+    }
+  });
+}
+
 // THE TOUR MOUNTS AFTER THE PAGE SETTLES, not with it. Dismissing immediately after login found
 // nothing and every screenshot came back with a coach mark over the metric tiles; this waits for
 // it to appear once, and the deferral then holds for the rest of the run.
@@ -732,6 +754,7 @@ for (const locale of LOCALES) {
     // transition.
     await page.waitForTimeout(1200);
     await dismissHealth(300);
+    await dismissExpired();
 
     /*
      * NEVER PHOTOGRAPH A SKELETON. "networkidle" is not "loaded": a cold `next dev` route, the

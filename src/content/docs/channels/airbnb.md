@@ -47,7 +47,9 @@ Once Airbnb shares the account's listings you get a list with a photo of each. F
 - Choose where it goes under **Import into**:
   - **New property — created from this listing** — the usual choice for a whole-home listing.
   - **An existing property** — then pick **Which room?**, if that property has more than one. Use
-    this when several Airbnb listings are bedrooms of the same villa. When a listing looks like a
+    this when several Airbnb listings are bedrooms of the same villa.
+    A listing that rents the whole building goes on **The whole place (all rooms)** — see
+    [The whole place](/setup/properties/#the-whole-place). When a listing looks like a
     property you already have, Santara AI suggests it — press **Use it** to accept.
 - A listing already connected elsewhere is marked *already connected* and cannot be picked twice.
 

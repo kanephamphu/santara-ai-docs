@@ -2,7 +2,7 @@
 title: Invited as a cleaner
 description: You were added to somebody's workspace to do the cleans. This is the whole product for you — four screens and one button.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Somebody who runs holiday rentals added you to their workspace. The rest of this manual is written

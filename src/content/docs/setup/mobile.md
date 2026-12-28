@@ -35,10 +35,10 @@ The [Mobile App Guide](/mobile/getting-started/) section of this manual walks th
 | [Calendar & Reservations](/mobile/calendar/) | The calendar, the reservations list, booking details, rates and availability |
 | [Settings & Menu](/mobile/settings/) | The More menu, workspaces, appearance, your account |
 | [Notifications](/mobile/notifications/) | The bell and push notifications |
-| [Ask Santara](/mobile/ai-assistant/) | The built-in assistant |
+| [Ask Santi](/mobile/ai-assistant/) | The built-in assistant |
 | [Santi](/mobile/santi/) | The AI agent, by text or voice |
 
-The tabs you see depend on your role: a cleaner gets **Today**, **Tasks** and **More** only.
+The tabs you see depend on your role: a cleaner gets **Today**, **Tasks** and **More** only, with **Reservations** inside **More** to read the stays.
 
 ## In a phone browser: the web app
 

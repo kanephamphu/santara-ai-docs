@@ -2,7 +2,7 @@
 title: Ulasan
 description: Ulasan tamu dari semua channel di satu tempat, balasan Anda diterbitkan langsung, dan ulasan yang Anda tulis tentang tamu.
 sidebar:
-  order: 8
+  order: 10
 ---
 
 Setiap ulasan yang tamu tinggalkan, dari setiap channel terhubung yang meneruskan ulasan, dalam satu

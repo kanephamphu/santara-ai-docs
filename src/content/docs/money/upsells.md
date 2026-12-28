@@ -1,6 +1,6 @@
 ---
 title: Upsells
-description: Late checkouts, early arrivals and extra nights found in the calendar and offered before the guest thinks to ask.
+description: Late checkouts, early arrivals and extra nights found in the calendar and offered before the guest thinks to ask — plus paid extras guests order from the guidebook.
 sidebar:
   order: 3
 ---
@@ -65,6 +65,40 @@ early check-in, a late checkout or one more night themselves, from the QR sticke
 request lands here already **Accepted**, at the price the guidebook showed them, and the team is
 notified. It passed the same calendar check as a detected offer, but nothing on the booking changes
 until you adjust the stay.
+
+## Guest extras
+
+The **Extras** tab, **Guest extras**, is a menu of paid add-ons that guests order themselves from the
+[guidebook](/setup/guidebook/), before they arrive or during the stay: a pet fee, an airport pickup,
+breakfast, a mid-stay clean, a welcome package. Add an item once and it shows on every guidebook it
+applies to.
+
+**Add extra** asks for:
+
+| Field | Choices |
+| --- | --- |
+| **Name** and **Description (optional)** | What the guest reads |
+| **Price** and **Currency** | |
+| **Charged** | **Per stay**, **Per night of the stay**, or **Per item (guest picks how many)** |
+| **Confirmation** | **Confirmed instantly**, or **I approve each order** |
+| **Guests can order** | **Before arrival**, **During the stay**, or **Before or during the stay** |
+| **Properties** | **All properties**, or the ones you pick |
+| **Show to guests** | Untick to hide an item without deleting it |
+
+Deleting an extra keeps its past orders. Only members with access to every property can change the
+list.
+
+**Orders** shows what guests ordered, newest first, with the stay and any **Note from guest**. Every
+new order sends the team a notification, *Guest ordered an extra*. An item you approve yourself
+arrives as **Waiting for you**: **Approve** or **Decline**.
+
+How the guest pays depends on your [booking site](/setup/booking-site/):
+
+- **With Stripe connected**, guests pay by card when they order — or, for an item you approve, once you
+  approve it. The money goes to your Stripe account. Refunds are made in Stripe; a paid order cannot
+  be declined here.
+- **Without it**, the order is still taken and the guest pays you directly. Press **Mark paid** when
+  you have the money.
 
 ## Settings
 
