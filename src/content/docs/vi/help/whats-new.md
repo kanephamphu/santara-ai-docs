@@ -14,6 +14,12 @@ không?".
 
 ## Tháng 12 năm 2026
 
+### Tin nhắn WhatsApp của khách về mục Tin nhắn
+
+Kết nối số WhatsApp Business của bạn, khách nhắn tới số đó sẽ hiện trong **Tin nhắn**. Bạn trả lời, trích
+dẫn tin, thả cảm xúc và gửi ảnh ngay tại đó. Số vẫn dùng được trên điện thoại. Xem
+[Kết nối WhatsApp](/vi/channels/whatsapp/).
+
 ### Đăng nhập bằng Google, tham quan ảo, đối tác và khuyến mãi Airbnb
 
 - **[Đăng nhập bằng Google](/vi/setup/account/#đăng-nhập-bằng-google)** — không cần mật khẩu hay mã.

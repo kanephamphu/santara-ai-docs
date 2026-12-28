@@ -14,6 +14,12 @@ tanggal **Terakhir diperbarui** di bagian bawah, yang merupakan jawaban lebih ri
 
 ## Desember 2026
 
+### Pesan WhatsApp tamu di Pesan
+
+Hubungkan nomor WhatsApp Business Anda, dan tamu yang menulis ke nomor itu muncul di **Pesan** — tempat
+Anda membalas, mengutip pesan, memberi reaksi, dan mengirim foto. Nomor Anda tetap berfungsi di ponsel.
+Lihat [Hubungkan WhatsApp](/id/channels/whatsapp/).
+
 ### Masuk dengan Google, tur virtual, mitra dan promosi Airbnb
 
 - **[Masuk dengan Google](/id/setup/account/#masuk-dengan-google)** — tanpa kata sandi atau kode.

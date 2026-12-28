@@ -13,6 +13,12 @@ own **Last updated** date at the foot, which is the finer-grained answer to "has
 
 ## December 2026
 
+### Guests' WhatsApp messages in Messages
+
+Connect your WhatsApp Business number and guests who write to it show up in **Messages**, where you
+reply, quote a message, react and send photos. Your number keeps working on your phone. See
+[Connect WhatsApp](/channels/whatsapp/).
+
 ### Google sign-in, virtual walkthroughs, partners and Airbnb promotions
 
 - **[Sign in with Google](/setup/account/#signing-in-with-google)** — no password or code needed.

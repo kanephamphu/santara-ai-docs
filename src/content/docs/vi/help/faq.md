@@ -89,4 +89,5 @@ Có — trên [App Store](https://apps.apple.com/app/id6829604736) cho iPhone v�
 **Hỗ trợ những kênh nào?**
 54 kênh bán phòng, cùng website đặt phòng của bạn. Airbnb và Booking.com có luồng kết nối riêng;
 Agoda, Expedia, Trip.com, Traveloka và các kênh còn lại kết nối từ danh sách kênh trong **Cài đặt → Kênh**.
-Trả lời khách được gửi trên Airbnb, Booking.com và Expedia. Xem [Kênh](/vi/channels/).
+Trả lời khách được gửi trên Airbnb, Booking.com và Expedia, và trên
+[WhatsApp](/vi/channels/whatsapp/) khi bạn đã kết nối số. Xem [Kênh](/vi/channels/).

@@ -36,6 +36,7 @@ trình ba bước sẽ mở ra.
 | **Airbnb** | Kết nối, chọn tin đăng, nhập. Santara AI tạo chỗ nghỉ và phòng từ tin đăng của bạn — [Kết nối Airbnb](/vi/channels/airbnb/) |
 | **Booking.com** | Chọn chỗ nghỉ, kết nối và ánh xạ (Hotel ID của bạn), nhập dữ liệu — [Kết nối Booking.com](/vi/channels/booking-com/) |
 | **Mọi kênh khác** — Agoda, Expedia, Trip.com, Traveloka, Tiket.com, Hostelworld và nhiều kênh khác | Chọn chỗ nghỉ, kết nối và ánh xạ, nhập dữ liệu — [Kết nối kênh khác](/vi/channels/other-channels/) |
+| **WhatsApp** | Đăng nhập bằng Facebook và chọn số của bạn. Chỉ dùng cho tin nhắn khách, không có đặt phòng hay giá — [Kết nối WhatsApp](/vi/channels/whatsapp/) |
 | **Đối tác Santara AI** — các ô có huy hiệu *Đối tác Santara AI*, ví dụ RUDI | Bật những chỗ nghỉ đối tác được đặt hoặc được xem, hoặc kết nối để nhận yêu cầu của họ — [Đối tác Santara AI](/vi/channels/partners/) |
 | **Website đặt phòng của bạn** | Có sẵn trong Santara AI, không cần kết nối — [Website đặt phòng trực tiếp của bạn](/vi/setup/booking-site/) |
 
@@ -51,9 +52,11 @@ bạn giao cho nó — xem [Nếu bạn đã dùng PriceLabs](/vi/money/pricing/
 Mọi kênh đều dùng chung lịch, giá và ràng buộc, và đều đưa về đặt phòng, lượt hủy và khách. Có hai
 điểm khác nhau theo kênh:
 
-- **Tin nhắn khách.** Chỉ trả lời được trên **Airbnb, Booking.com và Expedia** — những kênh chuyển
-  tin nhắn khách qua kết nối. Với kênh khác, hãy trả lời khách trong hộp thư của chính kênh đó.
-  Khách nhắn tới [LINE Official Account](/vi/channels/line/) của bạn cũng về cùng hộp thư.
+- **Tin nhắn khách.** Trong các kênh bán phòng, chỉ trả lời được trên **Airbnb, Booking.com và
+  Expedia** — những kênh chuyển tin nhắn khách qua kết nối. Với kênh bán phòng khác, hãy trả lời khách
+  trong hộp thư của chính kênh đó. Khách nhắn qua WhatsApp sẽ nhận trả lời ngay tại đó khi bạn đã
+  [kết nối số của mình](/vi/channels/whatsapp/), và khách nhắn tới
+  [LINE Official Account](/vi/channels/line/) của bạn cũng về cùng hộp thư.
 - **Đánh giá** được đưa về, và trả lời được, ở những kênh có chuyển đánh giá.
 
 ![Cài đặt → Kênh → Thêm kênh, trước khi kết nối bất cứ thứ gì: Các kênh khả dụng, có ô tìm kiếm và các bộ lọc Tất cả, OTA, Công cụ doanh thu, Nhắn tin, và nút Kết nối trên mỗi ô.](/screens/channels.vi.png)

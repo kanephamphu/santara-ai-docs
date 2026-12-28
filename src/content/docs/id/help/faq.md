@@ -89,5 +89,6 @@ Ada — di [App Store](https://apps.apple.com/app/id6829604736) untuk iPhone dan
 **Channel apa saja yang didukung?**
 54 channel penjualan, ditambah situs booking Anda sendiri. Airbnb dan Booking.com punya alur
 koneksi sendiri; Agoda, Expedia, Trip.com, Traveloka, dan lainnya terhubung dari daftar channel di
-**Pengaturan → Saluran**. Balasan ke tamu dikirim di Airbnb, Booking.com, dan Expedia. Lihat
+**Pengaturan → Saluran**. Balasan ke tamu dikirim di Airbnb, Booking.com, dan
+Expedia, serta di [WhatsApp](/id/channels/whatsapp/) setelah nomor Anda terhubung. Lihat
 [Channel](/id/channels/).
