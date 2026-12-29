@@ -87,13 +87,14 @@ mengizinkannya lebih dulu.
 2. Pilih **New Connector → Custom** dan tempel `https://mcp.santara.ai/mcp`.
 3. Santara AI terbuka: masuk, pilih workspace, lalu klik **Izinkan**.
 
-Grok mendaftarkan dirinya sendiri, jadi untuk saat ini aksesnya **hanya baca**: ia bisa menjawab
-pertanyaan, tetapi tidak bisa mengubah apa pun.
+Grok bisa menjawab pertanyaan dan bekerja untuk Anda, dengan aturan yang sama seperti ChatGPT dan
+Claude. Jika Anda menghubungkan Grok saat aksesnya masih hanya baca, putuskan lalu hubungkan lagi.
 
 ## Aplikasi AI lain
 
-Aplikasi apa pun yang mendukung MCP bisa dipakai — Claude Code, Cursor, VS Code, dan lainnya. Aplikasi
-ini mendaftarkan dirinya sendiri, jadi aksesnya juga **hanya baca**.
+Aplikasi apa pun yang mendukung MCP bisa dipakai. **Cursor** dan **VS Code** juga bisa bekerja untuk
+Anda, dengan aturan yang sama. Aplikasi lain mendaftarkan dirinya sendiri, jadi aksesnya **hanya baca**:
+bisa menjawab pertanyaan, tetapi tidak bisa mengubah apa pun.
 
 ```
 claude mcp add --transport http santara https://mcp.santara.ai/mcp
