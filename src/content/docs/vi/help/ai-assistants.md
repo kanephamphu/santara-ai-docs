@@ -86,13 +86,14 @@ phép trước.
 2. Chọn **New Connector → Custom** rồi dán `https://mcp.santara.ai/mcp`.
 3. Santara AI mở ra: đăng nhập, chọn không gian làm việc rồi bấm **Cho phép**.
 
-Grok tự đăng ký, nên hiện tại nó chỉ có quyền **chỉ đọc**: trả lời câu hỏi được nhưng không thay đổi
-gì.
+Grok trả lời câu hỏi và làm việc thay bạn được, theo cùng quy tắc với ChatGPT và Claude. Nếu bạn đã kết
+nối Grok khi nó còn ở chế độ chỉ đọc, hãy ngắt kết nối rồi kết nối lại.
 
 ## Ứng dụng AI khác
 
-Mọi ứng dụng hỗ trợ MCP đều dùng được — Claude Code, Cursor, VS Code và nhiều ứng dụng khác. Chúng tự
-đăng ký, nên cũng chỉ có quyền **chỉ đọc**.
+Mọi ứng dụng hỗ trợ MCP đều dùng được. **Cursor** và **VS Code** cũng làm việc thay bạn được, theo cùng
+quy tắc. Các ứng dụng khác tự đăng ký, nên chỉ có quyền **chỉ đọc**: trả lời câu hỏi được nhưng không
+thay đổi gì.
 
 ```
 claude mcp add --transport http santara https://mcp.santara.ai/mcp

@@ -84,13 +84,14 @@ them first.
 2. Choose **New Connector → Custom** and paste `https://mcp.santara.ai/mcp`.
 3. Santara AI opens: sign in, pick the workspace and click **Allow**.
 
-Grok registers itself automatically, so for now it gets **read-only** access: it can answer
-questions but not change anything.
+Grok can answer questions and do work for you, within the same rules as ChatGPT and Claude. If you
+connected Grok when it was read-only, disconnect it and connect again.
 
 ## Other AI apps
 
-Any app that speaks MCP works — Claude Code, Cursor, VS Code and more. They register themselves, so
-they also get **read-only** access.
+Any app that speaks MCP works. **Cursor** and **VS Code** can also do work for you, within the same
+rules. Other apps register themselves, so they get **read-only** access: they can answer questions but
+not change anything.
 
 ```
 claude mcp add --transport http santara https://mcp.santara.ai/mcp
